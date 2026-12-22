@@ -1,0 +1,3 @@
+exponent_one_checks    PASSED   exit 0, comparisons passed 51 of 51, last line: ALL CHECKS PASSED   (36 s)
+exponent_one_raising   PASSED   exit 0, comparisons passed 27 of 27, last line: ALL CHECKS PASSED   (12 s)
+ALL RUNS PASSED

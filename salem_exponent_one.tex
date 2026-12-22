@@ -1,0 +1,763 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\T}{\mathbb{T}}
+\newcommand{\PP}{\mathcal{P}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\lam}{\lambda_L}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\thisrepo}{https://github.com/elezior/salem-exponent-one}
+\newcommand{\thisdoi}{This preprint, all versions: doi:10.5281/zenodo.25514173.}
+
+\title[Salem's construction with exponent one]{Salem's construction with exponent one:\\
+reflections hidden in the lattice of a pair}
+\author{Timothy Alec Salem}
+\address{Independent researcher}
+\date{22 December 2026}
+\subjclass[2020]{11R06, 11H56, 20F55}
+\keywords{Salem numbers, Pisot numbers, Salem's construction, Lehmer's problem, Lorentzian lattices, reflections}
+\dedicatory{To the memory of my great-grandfather Rapha\"el Salem (1898--1963)}
+
+\begin{document}
+
+\begin{abstract}
+Let $P$ be the minimal polynomial of a Pisot number. By two recent preprints (S.~Chen; and, by another route,
+the author) the roots larger than $1$ of the polynomials $z^mP(z)\pm P^*(z)$ of Salem's construction are at
+least Lehmer's number when $m\ge2$. For $m=1$, which gives every Salem number, nothing of the kind is known.
+This note proves three statements. (1)~The numbers of the exponents $m\ge2$ are exactly the spectral radii of
+the isometries of even Lorentzian lattices whose axis crosses the mirror of a root which satisfies two explicit
+conditions. (2)~The number given by a pair $(P,1)$ is the spectral radius of an isometry $V$ of the lattice of
+the pair $(P,2)$; if the axis of $V$ crosses the mirror of a root orthogonal to the fixed vector of $V$, and
+one norm is at most $1$, then this number is also given by an exponent at least $2$, and so it is at least
+Lehmer's number. This contains the ``level lowering'' of an earlier note, where the root was a difference of
+two vectors of the orbit of $V$. (3)~An operation, \emph{raising}, turns a pair with exponent at least $2$ into
+pairs with exponent $1$ for the same number, and a root given by two congruences undoes it. For example, with
+Lehmer's polynomial $L$, the polynomials $P_k$ defined by
+$zP_k=z^{k-9}L+(z^{k-9}-1)\,z(z+1)(z^2+z+1)(1-z^5)$, $k\ge11$, are Pisot polynomials for which the exponent $1$
+gives Lehmer's number; for $k\ge17$ the earlier criterion never applies to them, the new one applies for
+$k=17,18,19,20,22,25,26,\dots$, and for $k=21,23,24,\dots$ the axis crosses no mirror of a root. None of this
+bounds the exponent $1$ in general. The statements were tested on $3406$ roots. This note is a preprint and has not been
+refereed.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+A \emph{Pisot number} is a real algebraic integer $\theta>1$ whose other conjugates lie in the open unit disc;
+a \emph{Salem number} is a real algebraic integer $\tau>1$ whose other conjugates lie in the closed unit disc,
+at least one of them on the unit circle. Let $P$ be the minimal polynomial of a Pisot number, of degree $k$,
+not of the form $z^2-qz+1$ (a \emph{Pisot polynomial}), $P^*(z)=z^kP(1/z)$, $\eps=\operatorname{sgn}P(0)$, and
+for $m\ge1$
+\[
+S_m(z)=z^mP(z)+\eps P^*(z).
+\]
+The polynomial $S_m$ has at most one root outside the closed unit disc; if it has one, this root $\tau$ is a
+Salem number or a reciprocal quadratic unit, and we say that the pair $(P,m)$ \emph{produces} $\tau$
+\cite{Salem45,BoydDuke,SalemLevel}. Every Salem number is produced by some pair $(P,1)$, and even by
+infinitely many (Boyd \cite{BoydDuke}; \cite[Corollary~17]{SalemLevel}). For the pairs with $m\ge2$ the
+following is stated in two recent preprints; $\lam=1.17628\ldots$ is Lehmer's number, the largest real root of
+$L(z)=z^{10}+z^9-z^7-z^6-z^5-z^4-z^3+z+1$ \cite{Lehmer}.
+
+\begin{theorem}[\cite{ChenTransverse,SalemExpTwo}]\label{thm:known}
+Every number produced by a pair $(P,m)$ with $m\ge2$ is at least $\lam$; equality holds for exactly $22$ pairs.
+\end{theorem}
+
+This statement was first announced, in a stronger form and for a more general object, by S.~Chen
+\cite{ChenTransverse}; the note \cite{SalemExpTwo} gives an independent proof, and it is on this proof that the
+present note relies. Both are preprints which have not been refereed, and so are the notes
+\cite{SalemLevel,SalemExp3,SalemLattices,SalemTwist,SalemTwoExp} used below. Nothing of the kind is known for
+$m=1$: this is Lehmer's problem for Salem numbers.
+
+The proof in \cite{SalemExpTwo} uses a lattice. A pair $(P,m)$ with $m\ge2$ which produces $\tau$ has an even
+lattice $\Lambda$ of signature $(r-1,1)$ with an isometry $U$ of spectral radius $\tau$ and a vector $v_0$ of
+norm $2$ (a \emph{root}) such that $\Lambda=\Z[U,U^{-1}]v_0$ \cite{SalemLattices}. With the reflection
+$s_0(x)=x-\ip x{v_0}v_0$, the isometry $V=s_0U$ of the same lattice has, up to a factor $z-1$, the
+characteristic polynomial $S_{m-1}$: \emph{removing one reflection lowers the exponent by one}. In particular
+the number produced by a pair $(P,1)$, when there is one, is the spectral radius of $V$ in the lattice of the
+pair $(P,2)$. The objects are recalled in Section~\ref{sec:recall}.
+
+\subsection*{The numbers of the exponents at least two}
+Let $\Lambda$ be an even lattice of signature $(n,1)$: a free $\Z$-module of finite rank with a non-degenerate
+symmetric bilinear form $\ip\cdot\cdot$ with integer values, even on the diagonal. Let $g$ be an isometry of
+$\Lambda$ with a real eigenvalue $\tau>1$. Then $\tau$ and $\tau^{-1}$ are simple eigenvalues, with isotropic
+eigenvectors $u_+$, $u_-$ in $\Lambda\otimes\R$, which we normalise by $\ip{u_+}{u_-}<0$; the other eigenvalues
+have modulus $1$ (Section~\ref{sec:proof1}). The \emph{axis} of $g$ is the set of the vectors
+$e^tu_++e^{-t}u_-$, $t\in\R$. For a root $\rho\in\Lambda$ we say that \emph{the axis crosses the mirror of
+$\rho$} if $t\mapsto\ip\rho{e^tu_++e^{-t}u_-}$ changes sign, that is, if
+\[
+\ip\rho{u_+}\,\ip\rho{u_-}<0 .
+\]
+
+\begin{theorem}\label{thm:dict}
+Let $\Lambda$, $g$, $\tau$ be as above and let $\rho\in\Lambda$ be a root. Let $M$ be the real span of the
+vectors $g^k\rho$, $k\in\Z$. Suppose that
+\begin{itemize}
+\item[(a)] the axis of $g$ crosses the mirror of $\rho$;
+\item[(b)] $g$ fixes no vector of $M$ other than $0$;
+\item[(c)] the vector $f_\rho\in M$ defined by $(g-1)f_\rho=\rho$ has norm $\ip{f_\rho}{f_\rho}\le1$.
+\end{itemize}
+Then there is exactly one pair $(P,m)$ with $m\ge2$ such that the lattice $(\Lambda_{P,m},U,v_0)$ of this pair
+is isometric to $\Z[g,g^{-1}]\rho$ by an isometry which carries $U$ to $g$ and $v_0$ to $\rho$. This pair
+produces $\tau$, and its mass at $1$ is $\frac12(1-\ip{f_\rho}{f_\rho})$.
+
+Conversely, for every pair $(P,m)$ with $m\ge2$ which produces a number, the lattice $\Lambda_{P,m}$ with
+$g=U$ and $\rho=v_0$ satisfies \emph{(a)}, \emph{(b)} and \emph{(c)}.
+\end{theorem}
+
+So the numbers produced with an exponent at least $2$ are exactly the spectral radii of the isometries of even
+Lorentzian lattices for which some root satisfies (a), (b), (c). With Theorem~\ref{thm:known}:
+
+\begin{corollary}\label{cor:lattice}
+In the situation of Theorem~\ref{thm:dict}, under \emph{(a)}, \emph{(b)}, \emph{(c)}, the spectral radius
+$\tau$ of $g$ is at least $\lam$, with equality exactly when the pair of the theorem is one of the $22$ pairs
+of Theorem~\ref{thm:known}.
+\end{corollary}
+
+No hypothesis is made on the chambers of the reflection group of $\Lambda$ or on the way in which $g$ acts on
+them. Neither (b) nor (c) can be removed from Theorem~\ref{thm:dict}: there are roots which satisfy (a) and
+(b) and not (c), and roots which satisfy (a) and not (b) (Section~\ref{sec:data}); by the converse they do not
+come from a pair, and Corollary~\ref{cor:lattice} says nothing on them.
+
+Theorem~A of \cite{ChenTransverse} asserts the inequality $\tau\ge\lam$ under (a) alone, and more generally
+when the axis crosses the mirror of a vector of any positive norm whose reflection preserves the lattice. I
+have not verified its proof, and nothing here uses it. If it is correct, the inequalities with $\lam$ of
+Corollary~\ref{cor:lattice} and of Theorem~\ref{thm:one} below hold without the conditions (b), (c), (iii);
+what the present statements add is that the number is then produced with an exponent at least $2$, by a pair
+which is determined, and a proof which rests on \cite{SalemExpTwo} only.
+
+\subsection*{The exponent one}
+Let $(P,2)$ produce $\tau_2$, with lattice $(\Lambda,U,v_0)$, and let $c$ be its mass at $1$ (Section
+\ref{sec:recall}). The pair $(P,1)$ produces a number $\tau_1$ exactly when $c<\frac12$; then $\tau_1<\tau_2$,
+and $V=s_0U$ has the spectral radius $\tau_1$ \cite{SalemTwoExp}. Every pair $(P,1)$ which produces a number is
+obtained in this way. Put
+\[
+\alpha_n=V^nv_0,\qquad \psi(n)=\ip{\alpha_0}{\alpha_n}\qquad(n\in\Z).
+\]
+The $\alpha_n$ are roots, $\alpha_0,\dots,\alpha_{r-1}$ form a basis of $\Lambda$, $\psi(-n)=\psi(n)$,
+$\psi(0)=2$, and the integers $\psi(n)$ are given by
+\begin{equation}\label{eq:psi}
+1+\sum_{n\ge1}\psi(n)x^n=\frac{S_2(x)}{(1-x)S_1(x)},\qquad \psi(n)=1+f_n(P,1)\le1,
+\end{equation}
+where $\frac12+\sum_{n\ge1}f_n(P,1)x^n=\frac12-xP/S_1$ \cite{SalemLattices,SalemTwoExp}. The isometry $V$ fixes
+a vector $f$ of $\Lambda\otimes\Q$ with $\ip f{\alpha_n}=-1$ for all $n$ and $\ip ff=1-2c>0$. For a Laurent
+polynomial $h(z)=\sum h_iz^i$ with integer coefficients write
+\[
+N(h)=\sum_{i,j}h_ih_j\,\psi(i-j),
+\]
+the norm of the vector $\sum h_i\alpha_i$; this vector is orthogonal to $f$ exactly when $h(1)=0$.
+
+\begin{theorem}\label{thm:one}
+Let $(P,2)$ produce $\tau_2$ with mass $c<\frac12$, so that $(P,1)$ produces a number $\tau_1$. Let
+$h\in\Z[z,z^{-1}]$ with $h(1)=0$, and $b(z)=h(z)/(z-1)$. Suppose that
+\begin{itemize}
+\item[(i)] $N(h)=2$;
+\item[(ii)] $h(\tau_1)\,h(1/\tau_1)<0$;
+\item[(iii)] $N(b)\le1+b(1)^2/(1-2c)$.
+\end{itemize}
+Then $\tau_1$ is produced by a pair $(P',m')$ with $m'\ge2$, namely the pair which Theorem~\ref{thm:dict}
+attaches to the isometry $V$ and the root $\rho=\sum h_i\alpha_i$; its mass at $1$ is
+$\frac12\bigl(1-N(b)+b(1)^2/(1-2c)\bigr)$. Consequently $\tau_1\ge\lam$.
+\end{theorem}
+
+Condition (i) says that $\rho$ is a root, (ii) that the axis of $V$ crosses its mirror, and (iii) is condition
+(c) of Theorem~\ref{thm:dict}. The three conditions are finite computations with the integers $\psi(n)$ and the
+sign of two real numbers. We call such a $\rho$ a \emph{hidden root} of the pair $(P,1)$.
+
+\begin{corollary}[level lowering, \cite{SalemTwoExp}]\label{cor:lower}
+In the situation of Theorem~\ref{thm:one}, if $f_n(P,1)=0$ for some $n\ge2$, then $h=1-z^n$ satisfies
+\emph{(i)}, \emph{(ii)}, \emph{(iii)}; so $\tau_1$ is produced by a pair $(P',m')$ with $m'\ge2$, and
+$\tau_1\ge\lam$.
+\end{corollary}
+
+That $\tau_1$ is then produced by a pair with $m'\ge2$ is Theorem~3 of \cite{SalemTwoExp}, where the root
+$\alpha_0-\alpha_n$ was not named; the inequality $\tau_1\ge\lam$ could not be stated there, Theorem
+\ref{thm:known} being open at the time. Theorem~\ref{thm:one} allows roots which are not differences of two
+vectors of the orbit, and they are needed: see Proposition~\ref{prop:raise} and Section~\ref{sec:data}.
+
+\begin{corollary}\label{cor:exception}
+Suppose that $\tau$ is a Salem number smaller than $\lam$, and let $P$ be any Pisot polynomial such that
+$(P,1)$ produces $\tau$. Then $f_n(P,1)\le-1$ for all $n\ge1$, and no Laurent polynomial $h$ with $h(1)=0$
+satisfies \emph{(i)}, \emph{(ii)} and \emph{(iii)}: in the lattice of $(P,2)$, the axis of $V$ crosses the
+mirror of no root $\rho$ orthogonal to $f$ with $\ip{f_\rho}{f_\rho}\le1$.
+\end{corollary}
+
+Such polynomials $P$ exist for every Salem number, so the corollary describes what every representation of a
+counterexample to Lehmer's conjecture for Salem numbers would look like. It does not exclude one.
+
+\subsection*{Raising a pair}
+The next statement produces pairs $(P,1)$ from a pair with an exponent at least $2$, and shows which root
+leads back. For a pair $(P_0,m_0)$, $m_0\ge2$, which produces $\tau$, let
+$F_0=\frac12-x^{m_0}P_0/S_{m_0}=\frac12+\sum_{j\ge1}f^0_jx^j$ be its function, $c_0$ its mass at $1$, and
+$S_0^\circ$ the characteristic polynomial of $U$ in its lattice ($S_0^\circ=S_{m_0}/(z-1)$ if $P_0(0)<0$ and
+$S_0^\circ=S_{m_0}$ if $P_0(0)>0$).
+
+\begin{proposition}[raising]\label{prop:raise}
+Let $(P_0,m_0)$, $m_0\ge2$, produce $\tau$, and let $n\ge2$ be an integer with $c_0\ge\frac12-\frac1{2n}$.
+\begin{itemize}
+\item[(a)] The series $F_0-\sum_{j\ge1,\ n\nmid j}x^j$ is the function $\frac12-xP/S_1$ of a pair $(P,1)$ with
+$|P(0)|=1$, which produces $\tau$. So $f_j(P,1)=f^0_j-1$ if $n\nmid j$, $f_j(P,1)=f^0_j$ if $n\mid j$, and
+$f_j(P,1)=0$ if and only if $n\mid j$ and $f^0_j=0$.
+\item[(b)] Let $h\in\Z[z]$ with $h\equiv z-1\pmod{S_0^\circ}$ and $h\equiv0\pmod{z^n-1}$. Then, for the pair
+$(P,2)$, $h$ satisfies \emph{(i)}, \emph{(ii)}, \emph{(iii)} of Theorem~\ref{thm:one}, and the pair which
+Theorem~\ref{thm:one} gives is $(P_0,m_0)$. Such an $h$ exists if and only if the resultant of $S_0^\circ$ and
+$1+z+\dots+z^{n-1}$ is $\pm1$.
+\end{itemize}
+\end{proposition}
+
+Part (a) is in the spirit of Boyd's proof that every Salem number is produced with the exponent $1$
+\cite{BoydDuke} and of \cite[Corollary~17]{SalemLevel}; part (b) is the point. Since $f^0_j\to-\infty$, only
+finitely many $f^0_j$ vanish; so for all large $n$ no coefficient $f_j(P,1)$ vanishes, and
+Corollary~\ref{cor:lower} does not apply to the raised pair, while (b) applies whenever the resultant is
+$\pm1$.
+
+\begin{example}\label{ex:family}
+Let $C(z)=z(z+1)(z^2+z+1)(1-z^5)$ and, for $k\ge11$ and $n=k-9$, let $P_k$ be defined by
+$zP_k(z)=z^nL(z)+(z^n-1)\,C(z)$, that is,
+\[
+P_k=z^{k-10}\,(z^{10}-2z^8-3z^7-2z^6-z^5+z^3+2z^2+2z+1)+(z^5-1)(z+1)(z^2+z+1).
+\]
+Then $P_k$ is the polynomial of Proposition~\ref{prop:raise}(a) for the pair $(z^3-z-1,\,8)$, which produces
+$\lam$ with $c_0=\frac12$ and $S_0^\circ=L$, and for $n=k-9$ (Section~\ref{sec:raise}). Hence, for every
+$k\ge11$: $P_k$ is a Pisot polynomial, $zP_k-P_k^*=(z^{k-9}-1)L$, and $(P_k,1)$ produces $\lam$; the mass of
+$(P_k,2)$ is $1/(2(k-8))$. Moreover:
+\begin{itemize}
+\item $f_j(P_k,1)=0$ if and only if $j$ is a multiple of $k-9$ and $j\le7$. So for $k\ge17$ no coefficient
+vanishes, and Corollary~\ref{cor:lower} does not apply.
+\item The resultant of $L$ and $1+z+\dots+z^{n-1}$ is $\pm1$ for $22$ values of $n\le200$:
+\[
+n=1,2,3,5,6,7,9,10,11,13,17,18,21,23,27,29,34,37,47,63,65,74 .
+\]
+For these $n\ge2$ the polynomial $h$ of Proposition~\ref{prop:raise}(b) is a hidden root of $(P_{n+9},1)$,
+and it leads back to the pair $(z^3-z-1,8)$; for the sixteen values $n\ge9$ of the list this is a case where
+Theorem~\ref{thm:one} applies and Corollary~\ref{cor:lower} does not.
+\item For $k=21,23,24$, and for thirteen other values of $k\le47$, the axis of $V$ crosses the mirror of no
+root of the lattice of $(P_k,2)$ (a complete enumeration, Section~\ref{sec:data}). So Lehmer's number itself
+has representations $(P,1)$ without any hidden root.
+\end{itemize}
+\end{example}
+
+\subsection*{What is not proved}
+Theorem~\ref{thm:one} gives a sufficient condition. It does not bound the numbers of the exponent $1$ in
+general, and it cannot: a number produced with an exponent at least $2$ may have representations $(P,1)$
+without hidden root (Example~\ref{ex:family}; this is also the case for $2431$ of the $2975$ pairs of the test
+family of Section~\ref{sec:data}), and a Salem number which is not produced with an exponent at least $2$ has
+no hidden root in any of its representations. The tests of Section~\ref{sec:data} are tests; the proofs do not
+depend on them, except for the statements of Example~\ref{ex:family} which are marked as computations.
+Theorem~\ref{thm:known}, on which the inequalities with $\lam$ rest, is a preprint with a chain of earlier
+preprints behind it, none of them refereed. Nothing in this note is formalised.
+
+I searched arXiv, Zenodo and GitHub (repositories, code, and the pull requests of the project
+\texttt{lefttosolve2/open-math-agents}) on 22 December 2026 for the statements of this note and did not find
+them. The closest text is \cite{ChenTransverse}. Its Theorem~C is an equivalence between the realisations of a
+Salem polynomial with a transverse integral mirror and the strict integral interlacers of its trace polynomial,
+which correspond to positive measures with integral moments. Its Section~8 passes from a pair $(P,m)$,
+$m\ge2$, to such a measure, and remarks that at the exponent one this is lost; for the $22$ rows of its list at
+$\lam$ it gives the inverse passage, verifies for each row by exact
+arithmetic a list of conditions, among which are the absence of the factor $z-1$ and a positivity at the point
+$1$ --- in the terms used here, (b) and (c) --- and deduces by a winding number argument that the recovered
+polynomial is a Pisot polynomial. What is added here is the general statement that (b) and (c) are exactly the
+conditions under which a crossed root comes from a pair (Theorem~\ref{thm:dict}), its application to the
+isometry $V$ (Theorem~\ref{thm:one}), and Proposition~\ref{prop:raise}.
+
+\section{The objects}\label{sec:recall}
+
+\subsection*{The class $\PP$} For $\zeta$ on the unit circle $\T$ and $a\in(0,1)$, $\tau=1/a$, put
+\[
+P_\zeta(x)=\frac{\zeta+x}{\zeta-x}=1+2\sum_{n\ge1}\bar\zeta^{\,n}x^n,\qquad
+e_a(x)=\frac1{x-a}-\frac x{1-ax}=-\tau\Bigl(1+\sum_{n\ge1}(\tau^n+\tau^{-n})x^n\Bigr).
+\]
+$\PP$ is the set of the functions
+\begin{equation}\label{eq:F}
+F=2\varrho\,e_a+\sum_{\zeta\in Z}m_\zeta P_\zeta,\qquad a\in(0,1),\quad \varrho>0,\quad m_\zeta=m_{\bar\zeta}>0,
+\end{equation}
+with $Z\subset\T$ finite and stable under complex conjugation, such that $F-\frac12\in x\Z[[x]]$
+\cite[Definition~12]{SalemLevel}. The number $\tau(F)=1/a$ is the \emph{pole} of $F$, $w(F)=1-F'(0)$ its
+\emph{weight}, and the coefficient of $P_1$ in \eqref{eq:F} ($0$ if $1\notin Z$) its \emph{mass at $1$}. The
+value at $0$ gives $\sum_{\zeta\in Z}m_\zeta=\frac12+2\varrho\tau$. If $F=\frac12+\sum_{n\ge1}r_nx^n$, and
+$r_0=1$, $r_{-n}=r_n$, then
+\begin{equation}\label{eq:r}
+r_n=2\sum_{\zeta\in Z}m_\zeta\zeta^n-2\varrho\tau\,(\tau^n+\tau^{-n})\qquad(n\in\Z).
+\end{equation}
+The \emph{level} of a pair $(P,m)$ is $1$ if $m\ge2$ and $1+|P(0)|$ if $m=1$.
+
+\begin{lemma}[{\cite[Lemma~13]{SalemLevel}}]\label{lem:P}
+\emph{(a)} If $(P,m)$ produces $\tau$, then $F_{P,m}:=\frac12-x^mP/S_m$ belongs to $\PP$, its pole is $\tau$
+and its weight is the level of $(P,m)$.
+
+\emph{(b)} Every $F\in\PP$ is equal to $F_{P,m}$ for exactly one pair $(P,m)$, and this pair produces
+$\tau(F)$.
+\end{lemma}
+
+In the proof of (b) the pair is obtained as follows: $(2F-1)/(2F+1)=-\eps\,x^mP/P^*$, the fraction on the right
+being in lowest terms. The \emph{mass at $1$} of a pair is that of its function. A pair either produces a
+number or is \emph{flat} (all the roots of $S_m$ on $\T$). By \cite[Lemma~2]{SalemLattices}: if $(P,m)$
+produces a number, the roots of $S_m$ on $\T$ are simple, and the mass at $1$ is $0$ if $\eps=+1$ and
+$1/(2(m-m_c))$ if $\eps=-1$, where $m_c=k-2P'(1)/P(1)$; a flat pair has $\eps=-1$ and $m\le m_c$. So $(P,m)$
+produces a number exactly when $\eps=+1$ or $m>m_c$. If $(P,m)$ produces a number, the coefficients of $x^n$,
+$n\ge1$, in $F_{P,m}$ are at most $0$ \cite[Theorem~4]{SalemLattices}.
+
+\subsection*{The lattice of a pair} Let $m\ge2$ and let $(P,m)$ produce $\tau$. Write
+$F_{P,m}=\frac12+\sum_{n\ge1}r_nx^n$ as above; then $r_1=0$, and
+\begin{equation}\label{eq:phi}
+\varphi(n):=-(r_{n+1}-2r_n+r_{n-1})=A\,(\tau^n+\tau^{-n})+\sum_{\zeta\in Z\setminus\{1\}}2w_\zeta\,\zeta^n,
+\end{equation}
+with $A=2\varrho(\tau-1)^2$ and $w_\zeta=m_\zeta|1-\zeta|^2$, are integers with $\varphi(0)=2$
+\cite[Lemma~3]{SalemLattices}. Let $S^\circ=S_m/(z-1)$ if $\eps=-1$ and
+$S^\circ=S_m$ if $\eps=+1$; it is monic, $S^\circ(0)=\pm1$, $S^\circ(1)\ne0$, and its roots are simple: they
+are $\tau$, $1/\tau$ and the points of $Z\setminus\{1\}$. By \cite[Theorem~7]{SalemLattices},
+$\Lambda_{P,m}=\Z[z,z^{-1}]/(S^\circ)$ with the form $\ip{z^i}{z^j}=\varphi(i-j)$ is an even lattice of
+signature $(r-1,1)$, $r=\deg S^\circ$, non-degenerate; multiplication by $z$ is an isometry $U$ with
+characteristic polynomial $S^\circ$ and spectral radius $\tau$; and $v_0=1$ is a root with
+$\Lambda_{P,m}=\Z[U,U^{-1}]v_0$. Let $s_0$ be the reflection in $v_0$ and $V=s_0U$. Then
+\cite[Proposition~9, Lemma~12]{SalemLattices}: the characteristic polynomial of $V$ is $S_{m-1}$ if $\eps=-1$
+and $(z-1)S_{m-1}$ if $\eps=+1$; the vector $f=(U-1)^{-1}v_0$ of $\Lambda_{P,m}\otimes\Q$ satisfies $Vf=f$,
+$\ip f{v_0}=-1$ and $\ip ff=1-2c$, where $c$ is the mass at $1$; and $\psi(n)=\ip{v_0}{V^nv_0}$ is given by
+$1+\sum_{n\ge1}\psi(n)x^n=S_m(x)/((1-x)S_{m-1}(x))$. For $m=2$ one has moreover $\psi(n)=1+f_n(P,1)$, and
+$c<\frac12$ if and only if $(P,1)$ produces a number $\tau_1$; then $\tau_1<\tau_2$ and $V$ has the spectral
+radius $\tau_1$ \cite[Proposition~1, Corollary~2]{SalemTwoExp}. By the formula for the mass, the mass of
+$(P,1)$ at $1$ is then $c/(1-2c)$.
+
+If $(P,1)$ produces a number, then so does $(P,2)$, by the criterion above. So every pair $(P,1)$ which
+produces a number is the pair attached in this way to the lattice of $(P,2)$.
+
+\section{Proof of Theorem~\ref{thm:dict}}\label{sec:proof1}
+
+\subsection*{Isometries with an eigenvalue larger than one}
+Let $E$ be a real quadratic space of signature $(n,1)$ and $g$ an isometry of $E$ with a real eigenvalue
+$\tau>1$, $gu_+=\tau u_+$. Then $\ip{u_+}{u_+}=\tau^2\ip{u_+}{u_+}$, so $u_+$ is isotropic. As $g^{-1}$ is the
+adjoint of $g$, $\tau$ is an eigenvalue of $g^{-1}$: there is $u_-\ne0$ with $gu_-=\tau^{-1}u_-$, and $u_-$ is
+isotropic. A totally isotropic subspace of $E$ has dimension at most $1$, so $\ip{u_+}{u_-}\ne0$, and we choose
+the sign of $u_-$ so that $\ip{u_+}{u_-}<0$. The plane spanned by $u_+,u_-$ has signature $(1,1)$; its
+orthogonal $E'$ is positive definite and stable under $g$, and $g$ is orthogonal on it. So $g$ is
+diagonalisable over $\C$, the eigenvalues $\tau^{\pm1}$ are simple, the others have modulus $1$, and the
+eigenspaces $E'_\zeta\subset E'\otimes\C$ are pairwise orthogonal for the Hermitian extension of the form.
+
+Scale $u_\pm$ so that $\ip{u_+}{u_-}=-1$, and let $\rho\in E$ with $\ip\rho\rho=2$. Write
+$\rho=\alpha u_++\beta u_-+\rho'$ with $\rho'\in E'$, and $\rho'=\sum_\zeta\rho'_\zeta$ with
+$\rho'_\zeta\in E'_\zeta$. Then $\ip\rho{u_+}=-\beta$, $\ip\rho{u_-}=-\alpha$, and for all $k\in\Z$
+\begin{equation}\label{eq:spectral}
+\ip\rho{g^k\rho}=A\,(\tau^k+\tau^{-k})+\sum_{\zeta\in Z}\nu_\zeta\,\zeta^k,\qquad A=-\alpha\beta,\quad
+\nu_\zeta=\|\rho'_\zeta\|^2,
+\end{equation}
+where $Z$ is the set of the $\zeta$ with $\rho'_\zeta\ne0$; it is finite and stable under conjugation, and
+$\nu_{\bar\zeta}=\nu_\zeta>0$. So the axis of $g$ crosses the mirror of $\rho$ if and only if $A>0$. The
+complex span of the vectors $g^k\rho$ is spanned by those of the vectors $u_+$, $u_-$, $\rho'_\zeta$
+($\zeta\in Z$) which occur in $\rho$; so $g$ has a fixed vector $\ne0$ in $M$ if and only if $1\in Z$.
+
+\subsection*{The function of a root}
+Assume (a) and (b): $A>0$ and $1\notin Z$. Put
+\[
+\varrho=\frac A{2(\tau-1)^2}>0,\qquad m_\zeta=\frac{\nu_\zeta}{2|1-\zeta|^2}>0\quad(\zeta\in Z),\qquad
+c'=\frac12+2\varrho\tau-\sum_{\zeta\in Z}m_\zeta ,
+\]
+and, with $a=1/\tau$,
+\begin{gather*}
+F=2\varrho\,e_a+\sum_{\zeta\in Z}m_\zeta P_\zeta+c'P_1=\frac12+\sum_{k\ge1}r_kx^k,\\
+r_k=-2\varrho\tau(\tau^k+\tau^{-k})+2\sum_{\zeta\in Z}m_\zeta\zeta^k+2c' .
+\end{gather*}
+(The constant term is $-2\varrho\tau+\sum m_\zeta+c'=\frac12$ by the choice of $c'$, and the sum over $Z$ is
+real because $Z$ and $m$ are stable under conjugation.) Extend $r_k$ to all $k\in\Z$ by the same formula; then
+$r_{-k}=r_k$ and $r_0=1$. As $\tau(\tau+\tau^{-1}-2)=(\tau-1)^2$ and $\zeta+\bar\zeta-2=-|1-\zeta|^2$,
+\begin{equation}\label{eq:second}
+r_{k+1}-2r_k+r_{k-1}=-A\,(\tau^k+\tau^{-k})-\sum_{\zeta\in Z}\nu_\zeta\zeta^k=-\ip\rho{g^k\rho}\qquad(k\in\Z).
+\end{equation}
+For $k=0$ this gives $2r_1-2=-2$, so $r_1=0$; and then all the $r_k$ are integers, because the numbers
+$\ip\rho{g^k\rho}$ are. So $F-\frac12\in x\Z[[x]]$ and $w(F)=1-r_1=1$.
+
+The vector $f_\rho\in M$ with $(g-1)f_\rho=\rho$ is
+$f_\rho=\frac\alpha{\tau-1}u_++\frac\beta{\tau^{-1}-1}u_-+\sum_{\zeta\in Z}\frac1{\zeta-1}\rho'_\zeta$, and
+\begin{equation}\label{eq:normf}
+\ip{f_\rho}{f_\rho}=\frac{-2\alpha\beta}{(\tau-1)(\tau^{-1}-1)}+\sum_{\zeta\in Z}\frac{\nu_\zeta}{|\zeta-1|^2}
+=-4\varrho\tau+2\sum_{\zeta\in Z}m_\zeta=1-2c' .
+\end{equation}
+
+\subsection*{End of the proof}
+Assume also (c). By \eqref{eq:normf}, $c'\ge0$, so $F$ is of the form \eqref{eq:F} (with the point $1$ added to
+$Z$ if $c'>0$) and belongs to $\PP$, with pole $\tau$, weight $1$ and mass $c'$ at $1$. By
+Lemma~\ref{lem:P}(b), $F=F_{P,m}$ for exactly one pair $(P,m)$; it produces $\tau$, and its level is the
+weight $1$ by Lemma~\ref{lem:P}(a), so $m\ge2$. By \eqref{eq:second} the sequence $\varphi$ of this pair is
+$\varphi(k)=\ip\rho{g^k\rho}$. Consider the map $b\mapsto b(g)\rho$ from $\Z[z,z^{-1}]$ onto
+$\Z[g,g^{-1}]\rho$. It carries the form $\ip{z^i}{z^j}=\varphi(i-j)$ to the form of $\Lambda$. Its kernel is
+the set of the $b$ with $b(g)\rho$ orthogonal to all the $g^j\rho$, because the form is non-degenerate on $M$
+(which contains $u_+$ and $u_-$, the rest being positive definite); that is, the radical of the form on
+$\Z[z,z^{-1}]$, which is the ideal $(S^\circ)$ because $\Lambda_{P,m}$ is non-degenerate. So the map induces
+an isometry of $\Lambda_{P,m}$ onto $\Z[g,g^{-1}]\rho$ which carries $U$ to $g$ and $v_0$ to $\rho$. A pair
+$(P,m)$, $m\ge2$, with these properties has the sequence $\varphi(k)=\ip\rho{g^k\rho}$ and $r_0=1$, $r_1=0$,
+hence the function $F$; so it is unique.
+
+Conversely, let $(P,m)$, $m\ge2$, produce $\tau$. In $\Lambda_{P,m}$ the expansion \eqref{eq:spectral} of
+$\varphi(k)=\ip{v_0}{U^kv_0}$ is unique, so by \eqref{eq:phi} $A=2\varrho(\tau-1)^2>0$: this is (a). The
+characteristic polynomial $S^\circ$ of $U$ does not vanish at $1$: this is (b). And
+$\ip ff=1-2c\le1$ for $f=(U-1)^{-1}v_0$, because $c\ge0$: this is (c). \qed
+
+\begin{proof}[Proof of Corollary~\ref{cor:lattice}]
+The pair $(P,m)$ of Theorem~\ref{thm:dict} produces $\tau$ and has $m\ge2$; apply Theorem~\ref{thm:known}.
+\end{proof}
+
+\begin{remark}\label{rem:c}
+When (a) and (b) hold and (c) fails, the function $F$ is still defined, with $c'<0$, and
+$F-\frac12\in x\Z[[x]]$, $F(1/x)=-F(x)$. The algebraic part of the proof of \cite[Lemma~13(b)]{SalemLevel}
+uses nothing else, and it gives a monic integer polynomial $P'$ with $P'(0)\ne0$, a sign $\eps'$ and $m'\ge2$
+with $F=\frac12-x^{m'}P'/(x^{m'}P'+\eps'P'^*)$, the polynomials $x^{m'}P'$ and $P'^*$ being coprime. But $P'$ is
+not a Pisot polynomial with $\eps'=\operatorname{sgn}P'(0)$: otherwise $(P',m')$ would be a pair which produces
+$\tau$ and, by Lemma~\ref{lem:P}(a), the coefficient $c'$ of $P_1$ in $F$ would be at least $0$. In all the
+cases computed in Section~\ref{sec:data} ($207$ roots) $P'$ has exactly two roots outside the unit circle; they
+are real, one smaller and one larger than $\tau$. When
+(b) fails, the sequence $r_k$ defined by $r_0=1$, $r_1=0$ and \eqref{eq:second} contains a term in $k^2$, and
+its series has a triple pole at $1$.
+\end{remark}
+
+\section{Proof of Theorem~\ref{thm:one} and of its corollaries}\label{sec:proof2}
+
+Let $(P,2)$ produce $\tau_2$ with mass $c<\frac12$, and keep the notation of the introduction. By
+Section~\ref{sec:recall}, $V$ is an isometry of the even lattice $\Lambda$ of signature $(r-1,1)$ with the
+eigenvalue $\tau_1>1$; let $u_\pm$ be its isotropic eigenvectors, $\ip{u_+}{u_-}=-1$.
+
+\emph{The basis.} We have $Vx=Ux-\ip{Ux}{v_0}v_0$, so by induction
+$\alpha_n\in U^nv_0+\Z v_0+\dots+\Z U^{n-1}v_0$ for $n\ge0$; as $v_0,\dots,U^{r-1}v_0$ is a basis of
+$\Lambda$, so is $\alpha_0,\dots,\alpha_{r-1}$. Since $Vf=f$ we have $\ip f{\alpha_n}=\ip f{v_0}=-1$ for all
+$n$; so $\sum h_i\alpha_i$ is orthogonal to $f$ if and only if $\sum h_i=0$.
+
+\emph{The fixed vectors.} The characteristic polynomial of $V$ is $S_1$ if $\eps=-1$ and $(z-1)S_1$ if
+$\eps=+1$. In the first case $S_1(1)=0$ and the roots of $S_1$ on $\T$ are simple, because $(P,1)$ produces a
+number; in the second $S_1(1)=2P(1)\ne0$. So $1$ is a simple eigenvalue of $V$, the fixed vectors of $V$ are
+the multiples of $f$, and, as $\ip ff\ne0$, $V$ fixes no vector $\ne0$ of the orthogonal $f^\perp$ of $f$,
+which is stable under $V$.
+
+\emph{The axis.} Write $v_0=\alpha_0'u_++\beta_0'u_-+v'$ with $v'$ orthogonal to $u_\pm$. By
+\eqref{eq:spectral} applied to $V$ and $v_0$, $\psi(k)=-\alpha_0'\beta_0'(\tau_1^k+\tau_1^{-k})+O(1)$. By
+\eqref{eq:psi}, Lemma~\ref{lem:P}(a) and \eqref{eq:r} for the pair $(P,1)$, $\psi(k)=1+f_k(P,1)$ with
+$f_k(P,1)=-2\varrho_1\tau_1(\tau_1^k+\tau_1^{-k})+O(1)$, $\varrho_1>0$. So $\alpha_0'\beta_0'>0$, that is
+$\ip{v_0}{u_+}\ip{v_0}{u_-}>0$: \emph{the axis of $V$ does not cross the mirror of $v_0$}. For
+$\rho=\sum h_i\alpha_i$ we get
+$\ip\rho{u_+}=\sum h_i\ip{v_0}{V^{-i}u_+}=h(1/\tau_1)\ip{v_0}{u_+}$ and
+$\ip\rho{u_-}=h(\tau_1)\ip{v_0}{u_-}$. Hence the axis of $V$ crosses the mirror of $\rho$ if and only if
+$h(\tau_1)h(1/\tau_1)<0$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:one}]
+Let $\rho=\sum h_i\alpha_i$. By (i) it is a root, and by (ii) the axis of $V$ crosses its mirror. As $h(1)=0$,
+$\rho$ lies in $f^\perp$, and so does the span $M$ of the $V^k\rho$; so $V$ fixes no vector $\ne0$ of $M$. The
+vector $b(V)v_0=\sum b_i\alpha_i$ satisfies $(V-1)\,b(V)v_0=h(V)v_0=\rho$ and $\ip{b(V)v_0}f=-b(1)$. Hence
+$x=b(V)v_0+\frac{b(1)}{1-2c}f$ lies in $f^\perp$ and $(V-1)x=\rho$. As $V-1$ is injective on $f^\perp$, and
+$f_\rho\in M\subset f^\perp$ has the same image, $x=f_\rho$, and
+\[
+\ip{f_\rho}{f_\rho}=N(b)-\frac{2b(1)^2}{1-2c}+\frac{b(1)^2}{1-2c}=N(b)-\frac{b(1)^2}{1-2c} .
+\]
+So (iii) is condition (c), and Theorem~\ref{thm:dict} applies to $\Lambda$, $V$ and $\rho$: the eigenvalue
+$\tau_1$ of $V$ is produced by a pair $(P',m')$ with $m'\ge2$ and mass $\frac12(1-\ip{f_\rho}{f_\rho})$. Then
+$\tau_1\ge\lam$ by Theorem~\ref{thm:known}.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:lower}]
+Let $h=1-z^n$. Then $N(h)=4-2\psi(n)=2-2f_n(P,1)=2$, and $h(\tau_1)h(1/\tau_1)=(1-\tau_1^n)(1-\tau_1^{-n})<0$.
+Here $b=-(1+z+\dots+z^{n-1})$, $b(1)=-n$ and, since $\psi(d)=1-|f_d(P,1)|$,
+$N(b)=2n+2\sum_{d=1}^{n-1}(n-d)\psi(d)=n^2+n-2\sum_{d=1}^{n-1}(n-d)|f_d(P,1)|$.
+So the number $c'=\frac12\bigl(1-N(b)+b(1)^2/(1-2c)\bigr)$ of Theorem~\ref{thm:one} is, with $c_1=c/(1-2c)$,
+\begin{align*}
+c'&=\frac12\Bigl(1-n-n^2+\frac{n^2}{1-2c}\Bigr)+\sum_{d=1}^{n-1}(n-d)|f_d(P,1)|\\
+&=n^2c_1+\frac{1-n}2+\sum_{d=1}^{n-1}(n-d)|f_d(P,1)| ,
+\end{align*}
+which is the formula of \cite[Theorem~3]{SalemTwoExp}. As $|f_1(P,1)|=|P(0)|\ge1$, the sum is at least $n-1$,
+so $c'\ge\frac{n-1}2>0$: this is (iii).
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:exception}]
+The pair $(P,2)$ produces a number, with mass less than $\frac12$ (Section~\ref{sec:recall}), so we are in the
+situation of Theorem~\ref{thm:one} with $\tau_1=\tau$. If $f_n(P,1)=0$ for some $n\ge2$,
+Corollary~\ref{cor:lower} gives $\tau\ge\lam$; and $f_1(P,1)=-|P(0)|\le-1$. As $f_n(P,1)\le0$ always, this
+proves the first assertion. The second one is Theorem~\ref{thm:one}.
+\end{proof}
+
+\section{Raising}\label{sec:raise}
+
+\begin{proof}[Proof of Proposition~\ref{prop:raise}]
+(a) Write $F_0=2\varrho e_a+\sum_{\zeta\in Z}m_\zeta P_\zeta$ as in \eqref{eq:F}; its weight is $1$, so
+$f^0_1=0$. Since $\frac12P_1=\frac12+\sum_{j\ge1}x^j$ and
+$\frac1{2n}\sum_{\zeta^n=1}P_\zeta=\frac12+\sum_{j\ge1,\,n\mid j}x^j$, the series of the statement is
+\[
+F=F_0-\tfrac12P_1+\frac1{2n}\sum_{\zeta^n=1}P_\zeta .
+\]
+In this sum the coefficient of $P_1$ is $c_0-\frac12+\frac1{2n}\ge0$, the coefficients of the other $P_\zeta$
+are positive, and they are invariant under conjugation. So $F$ is of the form \eqref{eq:F}, and
+$F-\frac12\in x\Z[[x]]$: $F\in\PP$, with pole $\tau$ and weight $1-(f^0_1-1)=2$. By Lemma~\ref{lem:P},
+$F=F_{P,m}$ for a pair which produces $\tau$ and has level $2$; so $m=1$ and $|P(0)|=1$.
+
+(b) The pair $(P,2)$ produces a number with mass less than $\frac12$ (Section~\ref{sec:recall}); let
+$\Lambda$, $V$, $\alpha_j$, $\psi$ be as in Theorem~\ref{thm:one}. Let $r^0(j)=f^0_{|j|}$ for $j\ne0$ and
+$r^0(0)=1$. By (a) and \eqref{eq:psi}, $\psi(j)=r^0(j)+u(j)$ for all $j\in\Z$, where $u(j)=1$ if $n\mid j$ and
+$u(j)=0$ otherwise. Now $u(j)=\frac1n\sum_{\zeta^n=1}\zeta^j$, and by \eqref{eq:r}
+$r^0(j)=\sum_{x\in Y}\gamma_xx^j$ with $Y=Z\cup\{\tau,1/\tau\}$, $\gamma_\zeta=2m_\zeta$,
+$\gamma_{\tau^{\pm1}}=-2\varrho\tau$. For $\rho=\sum h_i\alpha_i$ this gives
+\[
+\ip\rho{V^j\rho}=\sum_{i,l}h_ih_l\,\psi(j+l-i)=\sum_{x\in Y}\gamma_x\,x^j\,h(x)h(1/x)
++\frac1n\sum_{\zeta^n=1}\zeta^j\,|h(\zeta)|^2 .
+\]
+The last sum is $0$. The points of $Y$ other than $1$ are the roots of $S_0^\circ$, and $Y$ is stable under
+$x\mapsto1/x$; so $h(x)h(1/x)=(x-1)(x^{-1}-1)$ for $x\in Y$, $x\ne1$, and also for $x=1$, where both sides
+vanish. Hence
+\[
+\ip\rho{V^j\rho}=\sum_{x\in Y}\gamma_x\,(2x^j-x^{j+1}-x^{j-1})=2r^0(j)-r^0(j+1)-r^0(j-1)=\varphi_0(j)
+\qquad(j\in\Z),
+\]
+the sequence \eqref{eq:phi} of the pair $(P_0,m_0)$. In particular $N(h)=\varphi_0(0)=2$, which is (i). As
+$\tau$ and $1/\tau$ are roots of $S_0^\circ$, $h(\tau)h(1/\tau)=(\tau-1)(\tau^{-1}-1)<0$, which is (ii); and
+$h(1)=0$. So $\rho$ satisfies (a) and (b) of Theorem~\ref{thm:dict} for $V$, and the function $F$ of
+Section~\ref{sec:proof1} is defined. It has $r_0=1$, $r_1=0$ and the same second differences as $F_0$, so it
+is $F_0$; comparing the coefficients of $P_1$ we get $c'=c_0\ge0$, and by \eqref{eq:normf}
+$\ip{f_\rho}{f_\rho}=1-2c_0\le1$. This is (c), that is (iii) (proof of Theorem~\ref{thm:one}). The pair
+attached to $\rho$ is the pair with the function $F_0$, which is $(P_0,m_0)$.
+
+Let $\omega=1+z+\dots+z^{n-1}$. An $h$ as in (b) exists if and only if $z-1$ belongs to the ideal
+$(S_0^\circ,z^n-1)$ of $\Z[z]$. If the resultant of $S_0^\circ$ and $\omega$ is $\pm1$, then $1=uS_0^\circ+v\omega$
+with $u,v\in\Z[z]$, and multiplying by $z-1$ gives $z-1=u(z-1)S_0^\circ+v(z^n-1)$. Conversely, if
+$z-1=uS_0^\circ+v(z^n-1)$, then the monic polynomial $S_0^\circ$, which does not vanish at $1$, divides
+$(z-1)(1-v\omega)$, hence $1-v\omega$; so $\omega$ is invertible modulo $S_0^\circ$, and the resultant is
+$\pm1$.
+\end{proof}
+
+\begin{proof}[Proof of the statements of Example~\ref{ex:family}]
+The polynomial $C$ has degree $9$ and vanishes at $0$, and $L$ is reciprocal of degree $10$; moreover
+\[
+z^{10}C(1/z)=-C(z).
+\]
+So $P_k$ is monic of degree $k=n+9$, with $P_k(0)=-1$, and
+\[
+P_k^*=z^kP_k(1/z)=L+(z^n-1)C .
+\]
+Hence $zP_k-P_k^*=(z^n-1)L$, and
+\[
+\frac12-\frac{xP_k}{xP_k-P_k^*}=\frac12-\frac{x^n}{x^n-1}-\frac CL=\frac12+\sum_{j\ge1,\ n\mid j}x^j-\frac CL .
+\]
+The same computation with $n=1$, and the identity $z^8(z^3-z-1)=zL+(z-1)C$, give
+$F_0=\frac12+\sum_{j\ge1}x^j-C/L$ for the function $F_0$ of the pair $(z^3-z-1,8)$, for which
+$S_8=(z-1)L$, $m_c=7$ and $c_0=\frac12$. So the series above is $F_0-\sum_{n\nmid j}x^j$, the series of
+Proposition~\ref{prop:raise}(a); let $(P,1)$ be its pair. By the remark after Lemma~\ref{lem:P},
+$-\eps\,xP/P^*$ is the fraction $xP_k/P_k^*$ written in lowest terms. But $P_k$ and $P_k^*$ have no common root: such a root
+$z_0$ would be a root of $(z^n-1)L$, while $z_0P_k(z_0)=L(z_0)\ne0$ if $z_0^n=1$, and
+$z_0P_k(z_0)=(z_0^n-1)C(z_0)\ne0$ if $L(z_0)=0$, because $L$ is irreducible of degree $10$ and is not
+cyclotomic. So $P=P_k$ (both are monic, and $P^*(0)=P_k^*(0)=1$). The mass of $(P_k,1)$ is $c_0-\frac12+\frac1{2n}=\frac1{2n}$, and that of $(P_k,2)$ is
+$c$ with $c/(1-2c)=\frac1{2n}$, that is $c=1/(2(n+1))$.
+
+The coefficients $f^0_j$ vanish for $j\le7$, because $F_0-\frac12=O(x^8)$, and $f^0_8=f^0_9=-1$. For
+$j\ge10$, \eqref{eq:r} and $\sum m_\zeta=\frac12+2\varrho\tau$ give
+$f^0_j\le1-2\varrho\tau(\tau^{j/2}-\tau^{-j/2})^2<0$, since $2\varrho=0.3323\ldots$ for this pair. With
+Proposition~\ref{prop:raise}(a) this is the first item. The second item is Proposition~\ref{prop:raise}(b),
+the resultants being computed exactly (they are $1,1,1,9,1,1,1,9,1,1,1,81,1,169,841,9,\dots$ in absolute
+value). The third item is a computation.
+\end{proof}
+
+\section{Examples and tests}\label{sec:data}
+
+The programs and their outputs are in the repository named at the end. For an isometry $g$ with an eigenvalue
+$\tau>1$ of a lattice given by a Gram matrix, the roots whose mirror is crossed by the axis are listed
+completely by the program of \cite{SalemTwist} (an enumeration of short vectors for an auxiliary positive
+definite form; signs are decided with $70$ digits). The list is made \emph{in one period}: one root for each
+mirror which meets a half-open segment of the axis of length $\log\tau$; so $\rho$ and $-\rho$ are counted
+once, and so are $\rho$ and $g\rho$. For each root the sequence $\ip\rho{g^k\rho}$ is computed with integers,
+the function $F$ of Section~\ref{sec:proof1} is recovered as a rational function, the polynomial $P'$ of
+Remark~\ref{rem:c} is tested, and the number produced is compared exactly (the minimal polynomial of $\tau$
+divides $z^{m'}P'+\eps'P'^*$).
+
+\begin{example}\label{ex:nineteen}
+Let $P=P_{19}$ in Example~\ref{ex:family}:
+\[
+P=z^{19}-2z^{17}-3z^{16}-2z^{15}-z^{14}+z^{12}+2z^{11}+2z^{10}+z^9+z^8+2z^7+2z^6+z^5-z^3-2z^2-2z-1 .
+\]
+The pair $(P,2)$ produces $1.319870\ldots$, with mass $c=\frac1{22}$, and $(P,1)$ produces $\lam$. Here
+\[
+(\psi(n))_{1\le n\le22}=(0,0,0,0,0,0,0,-1,-1,0,-1,-2,-2,-3,-4,-4,-5,-6,-8,-8,-11,-13),
+\]
+and no $\psi(n)$ with $n\ge1$ is equal to $1$. Take $h=1-z-z^{10}+z^{21}$. Then
+\[
+N(h)=8+2\bigl(-\psi(1)-\psi(10)+\psi(21)+\psi(9)-\psi(20)-\psi(11)\bigr)=2,
+\]
+$h(\tau_1)h(1/\tau_1)=-0.3568\ldots$, $b=-1+z^{10}+z^{11}+\dots+z^{20}$, $b(1)=10$ and
+$N(b)=100\le1+100\cdot\frac{11}{10}=111$. So
+Theorem~\ref{thm:one} applies; the pair which it gives is $(z^8-z^6-2z^5-2z^4-2z^3-2z^2-2z-1,\,3)$, one of
+the $22$ pairs of Theorem~\ref{thm:known}, with mass $\frac{11}2$. The root of Proposition~\ref{prop:raise}(b)
+is another one: $h=(z^{10}-1)(-2-z+3z^2+z^3-z^4+2z^5+2z^6-z^7-2z^8)$, with $\ip{f_\rho}{f_\rho}=0$; it gives
+$(z^3-z-1,8)$. In one period the axis of $V$ crosses the mirrors of $10$ roots; all are orthogonal to $f$ and
+satisfy (iii); they give ten different pairs, all with $S^\circ=L$: seven with $m'=2$ and one for each of
+$m'=3,4,8$.
+\end{example}
+
+\subsection*{The known pairs of mass less than one half}
+Among the $576$ pairs $(P,2)$ with $203/200\le\tau_2\le13/10$ of \cite{SalemExp3} (by Theorem~\ref{thm:known}
+they are all the pairs with $\tau_2\le13/10$) and the $159$ pairs with $13/10<\tau_2\le33/25$ of
+\cite{SalemExpTwo}, $22$ have mass less than $\frac12$ (they are not the $22$ pairs of
+Theorem~\ref{thm:known}). For all of them $\tau_1$ is one of the $41$ numbers at most $13/10$ produced with an
+exponent at least $2$; it is $\lam$ for $13$ of them. In one period the axis of $V$ crosses the mirrors of
+$145$ roots in all. All these roots are orthogonal to $f$ and satisfy (iii), and each of them gives a pair
+$(P',m')$ with $P'$ a Pisot polynomial and the number $\tau_1$; the mass of $(P',m')$ computed from $P'$ is the
+number of Theorem~\ref{thm:one} in the $145$ cases. Here is the list; $n$ is the first index $n\ge2$ with
+$f_n(P,1)=0$ (none for $n\le400$ in three cases), and $2^7$ means seven roots with $m'=2$.
+\begin{center}
+\small
+\begin{tabular}{c|c|c|c|c|c|l}
+$\deg P$ & $c$ & $\tau_2$ & $\tau_1$ & $n$ & roots & exponents $m'$\\\hline
+$13$ & $1/10$ & $1.293486$ & $1.176281$ & $4$ & $1$ & $2$\\
+$20$ & $1/8$ & $1.293486$ & $1.176281$ & $3$ & $1$ & $2$\\
+$12$ & $1/8$ & $1.280638$ & $1.176281$ & $3$ & $10$ & $2^7,3,4,8$\\
+$15$ & $0$ & $1.280638$ & $1.176281$ & $2$ & $3$ & $2^3$\\
+$17$ & $0$ & $1.286396$ & $1.202617$ & $2$ & $5$ & $2^5$\\
+$11$ & $1/6$ & $1.261231$ & $1.176281$ & $2$ & $10$ & $2^7,3,4,8$\\
+$12$ & $0$ & $1.293486$ & $1.240726$ & $2$ & $6$ & $2^6$\\
+$14$ & $0$ & $1.267296$ & $1.216392$ & $2$ & $8$ & $2^7,3$\\
+$10$ & $0$ & $1.280638$ & $1.230391$ & $2$ & $6$ & $2^5,4$\\
+$10$ & $1/4$ & $1.280638$ & $1.176281$ & $2$ & $10$ & $2^7,3,4,8$\\
+$15$ & $1/14$ & $1.308409$ & $1.176281$ & $6$ & $10$ & $2^7,3,4,8$\\
+$14$ & $1/12$ & $1.302269$ & $1.176281$ & $5$ & $10$ & $2^7,3,4,8$\\
+$17$ & $0$ & $1.302269$ & $1.216392$ & $2$ & $5$ & $2^5$\\
+$19$ & $1/22$ & $1.319870$ & $1.176281$ & -- & $10$ & $2^7,3,4,8$\\
+$18$ & $1/20$ & $1.318198$ & $1.176281$ & -- & $10$ & $2^7,3,4,8$\\
+$17$ & $1/18$ & $1.315914$ & $1.176281$ & -- & $1$ & $2$\\
+$16$ & $1/16$ & $1.312773$ & $1.176281$ & $7$ & $10$ & $2^7,3,4,8$\\
+$18$ & $1/5$ & $1.318198$ & $1.176281$ & $3$ & $3$ & $2^3$\\
+$11$ & $1/6$ & $1.315914$ & $1.216392$ & $2$ & $12$ & $2^{10},3,7$\\
+$11$ & $1/6$ & $1.315914$ & $1.230391$ & $2$ & $11$ & $2^8,3,4,9$\\
+$23$ & $0$ & $1.318198$ & $1.200027$ & $3$ & $1$ & $2$\\
+$16$ & $0$ & $1.315914$ & $1.230391$ & $2$ & $2$ & $2^2$
+\end{tabular}
+\end{center}
+The nine rows with $c=1/(2(\deg P-8))$ and $\tau_1=1.176281$, $11\le\deg P\le19$, are the polynomials
+$P_{11},\dots,P_{19}$ of Example~\ref{ex:family}. In the $19$ cases with a vanishing coefficient, the pair of
+\cite[Theorem~3]{SalemTwoExp} is among the pairs found, and the series of the root $\alpha_0-\alpha_n$ is its
+function.
+
+\subsection*{A family}
+The Pisot polynomials of degree $2$ to $12$ whose coefficients other than the leading one are at most
+$40,9,5,4,3,2,2,1,1,1,1$ in absolute value (the family of \cite{SalemTwoExp}, $7245$ polynomials) give $5491$
+pairs $(P,2)$ of mass less than $\frac12$; the $2975$ of them with $\tau_1\le3$ were examined.
+\begin{itemize}
+\item For $2431$ pairs the axis of $V$ crosses the mirror of no root. For the other $544$ pairs it crosses, in
+one period, the mirrors of $1265$ roots in all; $1221$ are orthogonal to $f$ and $44$ are not.
+\item Of the $1221$ roots orthogonal to $f$, $1180$ satisfy (iii), and each of them gives a pair $(P',m')$,
+$2\le m'\le10$, with $P'$ a Pisot polynomial, the number $\tau_1$, and the mass of Theorem~\ref{thm:one}; $41$
+do not satisfy (iii), and for them $P'$ is not a Pisot polynomial (Remark~\ref{rem:c}).
+\item Each of the $544$ pairs has at least one hidden root. Among them are the $435$ pairs with a vanishing
+coefficient $f_n(P,1)$, $2\le n\le400$, and $109$ pairs without, for which Theorem~\ref{thm:one} gives what
+\cite{SalemTwoExp} could not. The smallest $\tau_1$ among these $109$ is $1.280638\ldots$, the root of
+$z^8-z^5-z^4-z^3+1$; it occurs for two of them,
+\[
+P=z^8-2z^7-2z^6+2z^4+2z^3+z^2-2z-1\quad\text{and}\quad P=z^8-2z^7-z^6-z^5-2z^4-2z^3-z-1 .
+\]
+\item Among the $2431$ pairs without crossed mirror there are $21$ for which $(P,1)$ produces this same
+number; one of them is
+\[
+P=z^8-2z^7-2z^6-2z^5-2z^4-2z^3-z^2-2z-1 .
+\]
+\end{itemize}
+For instance $P=z^5-4z^4+3z^3+z^2-3z+1$, with $\tau_1=2.786189\ldots$, has in one period: the root
+$\alpha_0-\alpha_2$ of Corollary~\ref{cor:lower} (up to the action of $V$) and two other hidden roots, with
+$\ip{f_\rho}{f_\rho}=0,0,1$; three roots orthogonal to $f$ which do not satisfy (iii), with
+$\ip{f_\rho}{f_\rho}=2,3,3$ and polynomials $P'$ of degree $5$ whose roots outside the unit circle are
+$1.5087\ldots$ and $3.5569\ldots$ for the first one, $2$ and $3.0543\ldots$ for the two others; and two roots
+which are not orthogonal to $f$.
+
+\subsection*{The family of Example~\ref{ex:family}}
+For $11\le k\le47$ the roots crossed by the axis of $V$ in the lattice of $(P_k,2)$, of rank $k+1$, were
+listed. For the $17$ values of $k$ for which the resultant of $L$ and $z^{k-9}-1$ is $\pm1$
+($k=11$, $12$, $14$, $15$, $16$, $18$, $19$, $20$, $22$, $26$, $27$, $30$, $32$, $36$, $38$, $43$, $46$) the
+axis crosses in one period the mirrors of $10$ roots; all are hidden roots, and they give the same ten pairs
+for every $k$: the ten pairs $(P',m')$ with $z^{m'}P'-P'^*=(z-1)L$ of Example~\ref{ex:nineteen}, among them
+$(z^3-z-1,8)$. For $k=13,17,25,29$, where the resultant is $\pm9$, there is one crossed root; it is a hidden
+root, and it gives the pair $(z^9-2z^7-3z^6-2z^5-z^4-z^3-2z^2-2z-1,\,2)$, one of the ten. For the $16$ other
+values of $k$ ($21$, $23$, $24$, $28$, $31$, $33$, $34$, $35$, $37$, $39$, $40$, $41$, $42$, $44$, $45$, $47$)
+the axis crosses no mirror of a root.
+
+The identities and the statements of Example~\ref{ex:family} were also checked by exact computation for
+$11\le k\le56$ (the coefficients $f_j(P_k,1)$ for $j\le3000$), and Proposition~\ref{prop:raise} was checked on
+$370$ cases: $75$ pairs $(P_0,m_0)$ (the three pairs with $m_0=3,4,8$ which give $\lam$ and every eighth pair
+of the list of $576$) and $2\le n\le6$. The polynomial $h$ exists in $142$ of these cases; whenever the rank is
+at most $24$ ($102$ cases) the pair $(P_0,m_0)$ is found again among the pairs of the roots listed by the
+enumeration.
+
+\subsection*{The lattices of the pairs themselves}
+Theorem~\ref{thm:dict} was also tested on the lattices $(\Lambda_{P,2},U)$ of the $538$ pairs of the list of
+$576$ whose rank is at most $30$, where (b) always holds. In one period the axis of $U$ crosses the mirrors of
+$2040$ roots. For $1874$ of them $\ip{f_\rho}{f_\rho}\le1$, and each gives a pair $(P',m')$ with $P'$ a
+Pisot polynomial which produces the same number as $(P,2)$, with the mass of Theorem~\ref{thm:dict}; all the
+exponents $m'$ from $2$ to $12$ occur ($1707$ roots with $m'=2$). For the $166$ others
+$\ip{f_\rho}{f_\rho}>1$ and $P'$ is not a Pisot polynomial.
+
+In the three tests, $145+1221+2040=3406$ roots satisfy (a) and (b), and for every one of them the computation
+agrees with Theorem~\ref{thm:dict} and Remark~\ref{rem:c}: $P'$ is a Pisot polynomial exactly when (c) holds.
+
+\section{Remarks and questions}
+
+\begin{remark}
+In the terms of \cite{ChenTransverse}, a root which satisfies (a) is a transverse integral mirror, and
+Theorem~A of that preprint, if its proof is correct, gives $\tau_1\ge\lam$ as soon as the axis of $V$ crosses
+the mirror of one root. Its last section asks whether every Salem polynomial has a strict integral interlacer
+after a cyclotomic supplement, which by its Theorem~C means a realisation with a transverse integral mirror.
+The lattice of $(P,2)$ with the isometry $V$ is a realisation of the Salem number $\tau_1$ produced by
+$(P,1)$, and every Salem number has infinitely many of them; but Section~\ref{sec:data} shows that the axis of
+$V$ often crosses no mirror of a root (a vector of norm $2$; the other vectors whose reflection preserves the
+lattice were not examined), even when the number is $\lam$.
+\end{remark}
+
+\begin{remark}
+In all the cases computed --- the $22$ pairs, the family of $2975$ pairs and the polynomials $P_k$ --- a pair
+$(P,1)$ for which the axis of $V$ crosses the mirror of some root has a hidden root. I do not know whether
+this is general. For the polynomials $P_k$, $11\le k\le47$, the number of roots crossed in one period was
+$10$, $1$ or $0$ according as the resultant of $L$ and $z^{k-9}-1$ was $\pm1$, $\pm9$ or larger in absolute
+value; I have no proof of this.
+\end{remark}
+
+\begin{remark}
+By Corollary~\ref{cor:exception}, Lehmer's conjecture for Salem numbers is equivalent to the following
+statement: \emph{if all the coefficients of the power series $xP/(xP+\eps P^*)$ are at least $1$, the number
+produced by $(P,1)$, if any, is at least $\lam$.} Indeed these coefficients are the integers $|f_n(P,1)|$, and
+every Salem number is produced by some pair $(P,1)$. I do not know how to use this.
+\end{remark}
+
+\begin{remark}
+The sign in the proof of Theorem~\ref{thm:one} explains why the pair $(P,1)$ is not itself of the kind of
+Theorem~\ref{thm:dict}: the axis of $V$ does not cross the mirror of $v_0$, and $v_0$ is not orthogonal to the
+fixed vector $f$. What Theorem~\ref{thm:one} looks for is another root of the same lattice which does better.
+\end{remark}
+
+\subsection*{Acknowledgements} The computations and the writing were carried out with the assistance of an AI
+system (Claude, Anthropic), under my direction; I take responsibility for the content. The work has not been
+refereed. Code, data and logs: \url{\thisrepo}. \thisdoi
+
+\begin{thebibliography}{99}
+\bibitem{BoydDuke} D. W. Boyd, \emph{Small Salem numbers}, Duke Math. J. \textbf{44} (1977), 315--328.
+\bibitem{ChenTransverse} S. Chen, \emph{One transverse integral reflection and the small Salem spectrum},
+preprint, Zenodo (19 December 2026), doi:10.5281/zenodo.25412357.
+\bibitem{Lehmer} D. H. Lehmer, \emph{Factorization of certain cyclotomic functions}, Ann. of Math. (2)
+\textbf{34} (1933), 461--479.
+\bibitem{Salem45} R. Salem, \emph{Power series with integral coefficients}, Duke Math. J. \textbf{12} (1945),
+153--172.
+\bibitem{SalemLevel} T. A. Salem, \emph{Salem's construction at a bounded level: limit points and the gap at
+$1$}, preprint, Zenodo (2026), doi:10.5281/zenodo.24662277.
+\bibitem{SalemExp3} T. A. Salem, \emph{Salem's construction with exponent at least three does not go below
+Lehmer's number}, preprint, Zenodo (2026), doi:10.5281/zenodo.25092717.
+\bibitem{SalemLattices} T. A. Salem, \emph{Salem's construction, root lattices and circulant polynomials},
+preprint, Zenodo (2026), doi:10.5281/zenodo.25122079.
+\bibitem{SalemTwist} T. A. Salem, \emph{Salem's construction with exponent two: reflections and the twist of a
+pair}, preprint, Zenodo (2026), doi:10.5281/zenodo.25377800.
+\bibitem{SalemTwoExp} T. A. Salem, \emph{Salem's construction: the exponents one and two of a Pisot
+polynomial}, preprint, Zenodo (2026), doi:10.5281/zenodo.25382987.
+\bibitem{SalemExpTwo} T. A. Salem, \emph{Salem's construction with exponent at least two does not go below
+Lehmer's number}, preprint, Zenodo (2026), doi:10.5281/zenodo.25512688.
+\end{thebibliography}
+
+\end{document}

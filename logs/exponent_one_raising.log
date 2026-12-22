@@ -1,0 +1,135 @@
+=== Part A: raising of known pairs of level one, n = 2..6
+   base pairs: 75, cases (base pair, n) with c_0 >= 1/2 - 1/(2n): 370   (8 s)
+   cases                                                                                    370
+   (a) pair (P, 1) with |P(0)| = 1, P a Pisot polynomial, same number (exact)               370
+   (a) coefficients f_j(P,1) = f0_j - [n does not divide j]                                 370
+   (a) mass of (P,1) = c_0 - 1/2 + 1/(2n)                                                   370
+   Res(S0, 1 + z + ... + z^(n-1)) = +-1                                                     142
+   h exists                                                                                 142
+   (b) <rho, V^j rho> = phi_0(j), 0 <= j < K                                                142
+   (b) (i) N(h) = 2                                                                         142
+   (b) (iii): N(b) - b(1)^2/(1-2c) = 1 - 2 c_0                                              142
+   (b) (ii): h(tau) h(1/tau) < 0                                                            142
+   (b) the pair of rho is (P_0, m_0)                                                        142
+   enumerations                                                                             238
+   enumeration: the pair (P_0, m_0) is among the pairs of the crossed roots (when h exists) 102
+   enumerations with h                                                                      102
+   EXPECT (a) holds in all cases                                             ok  (computed (370, 370, 370))
+   EXPECT h exists exactly when the resultant is +-1                         ok  (computed (142, 0))
+   EXPECT (b) holds whenever h exists                                        ok  (computed (142, 142, 142, 142, 142))
+   EXPECT enumeration finds the pair (P_0, m_0) whenever h exists            ok  (computed 102)
+=== Part B: the family z P_k = z^n L + (z^n - 1) C, n = k - 9, 11 <= k <= 56
+   C = [0, 1, 2, 2, 1, 0, -1, -2, -2, -1]  A = L + C = [1, 2, 2, 1, 0, -1, -2, -3, -2, 0, 1]  B = -C/z = [-1, -2, -2, -1, 0, 1, 2, 2, 1]
+   EXPECT C is anti-reciprocal of degree 10                                  ok  (computed [0, 1, 2, 2, 1, 0, -1, -2, -2, -1, 0])
+   EXPECT z^8 (z^3 - z - 1) = z L + (z - 1) C                                ok  (computed True)
+   EXPECT S_8 of (z^3 - z - 1, 8) = (z - 1) L                                ok  (computed True)
+   2 rho = 0.332339; the bound f0_j <= 1 - 2 rho tau (tau^(j/2) - tau^(-j/2))^2 is negative from j = 10 on
+   EXPECT f0_j = 0 for 1 <= j <= 7 and f0_j <= -1 for 8 <= j <= 4000         ok  (computed (True, True))
+   EXPECT the bound applies from an index below 4000                         ok  (computed True)
+   k = 11  n =  2  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: [2, 4, 6]  crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 12  n =  3  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: [3, 6]     crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 13  n =  4  |Res(L, z^n - 1)| = 9      h exists: False vanishing f_j: [4]        crossed roots 1, orthogonal to f 1, with (iii) 1, exponents {2: 1}
+   k = 14  n =  5  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: [5]        crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 15  n =  6  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: [6]        crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 16  n =  7  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: [7]        crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 17  n =  8  |Res(L, z^n - 1)| = 9      h exists: False vanishing f_j: none       crossed roots 1, orthogonal to f 1, with (iii) 1, exponents {2: 1}
+   k = 18  n =  9  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 19  n = 10  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 20  n = 11  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 21  n = 12  |Res(L, z^n - 1)| = 81     h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 22  n = 13  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 23  n = 14  |Res(L, z^n - 1)| = 169    h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 24  n = 15  |Res(L, z^n - 1)| = 841    h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 25  n = 16  |Res(L, z^n - 1)| = 9      h exists: False vanishing f_j: none       crossed roots 1, orthogonal to f 1, with (iii) 1, exponents {2: 1}
+   k = 26  n = 17  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 27  n = 18  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 28  n = 19  |Res(L, z^n - 1)| = 1369   h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 29  n = 20  |Res(L, z^n - 1)| = 9      h exists: False vanishing f_j: none       crossed roots 1, orthogonal to f 1, with (iii) 1, exponents {2: 1}
+   k = 30  n = 21  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 31  n = 22  |Res(L, z^n - 1)| = 529    h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 32  n = 23  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 33  n = 24  |Res(L, z^n - 1)| = 81     h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 34  n = 25  |Res(L, z^n - 1)| = 2401   h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 35  n = 26  |Res(L, z^n - 1)| = 625    h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 36  n = 27  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 37  n = 28  |Res(L, z^n - 1)| = 1521   h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 38  n = 29  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 39  n = 30  |Res(L, z^n - 1)| = 841    h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 40  n = 31  |Res(L, z^n - 1)| = 1024   h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 41  n = 32  |Res(L, z^n - 1)| = 8649   h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 42  n = 33  |Res(L, z^n - 1)| = 4489   h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 43  n = 34  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 44  n = 35  |Res(L, z^n - 1)| = 5041   h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 45  n = 36  |Res(L, z^n - 1)| = 729    h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 46  n = 37  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       crossed roots 10, orthogonal to f 10, with (iii) 10, exponents {2: 7, 3: 1, 4: 1, 8: 1}
+   k = 47  n = 38  |Res(L, z^n - 1)| = 1369   h exists: False vanishing f_j: none       crossed roots 0, orthogonal to f 0, with (iii) 0, exponents {}
+   k = 48  n = 39  |Res(L, z^n - 1)| = 6241   h exists: False vanishing f_j: none       
+   k = 49  n = 40  |Res(L, z^n - 1)| = 9      h exists: False vanishing f_j: none       
+   k = 50  n = 41  |Res(L, z^n - 1)| = 6889   h exists: False vanishing f_j: none       
+   k = 51  n = 42  |Res(L, z^n - 1)| = 169    h exists: False vanishing f_j: none       
+   k = 52  n = 43  |Res(L, z^n - 1)| = 29929  h exists: False vanishing f_j: none       
+   k = 53  n = 44  |Res(L, z^n - 1)| = 4761   h exists: False vanishing f_j: none       
+   k = 54  n = 45  |Res(L, z^n - 1)| = 841    h exists: False vanishing f_j: none       
+   k = 55  n = 46  |Res(L, z^n - 1)| = 2209   h exists: False vanishing f_j: none       
+   k = 56  n = 47  |Res(L, z^n - 1)| = 1      h exists: True  vanishing f_j: none       
+   k                                                                                        46
+   P_k = z^(k-10) A + B                                                                     46
+   z P_k - P_k^* = (z^n - 1) L                                                              46
+   P_k is a Pisot polynomial (numerical test of the roots)                                  46
+   gcd(P_k, P_k^*) = 1                                                                      46
+   mass of (P_k, 2) = 1/(2(k-8))                                                            46
+   vanishing coefficients f_j(P_k,1), j <= 3000: exactly the multiples of n which are <= 7  46
+   cases                                                                                    46
+   (a) pair (P, 1) with |P(0)| = 1, P a Pisot polynomial, same number (exact)               46
+   (a) coefficients f_j(P,1) = f0_j - [n does not divide j]                                 46
+   (a) mass of (P,1) = c_0 - 1/2 + 1/(2n)                                                   46
+   Res(S0, 1 + z + ... + z^(n-1)) = +-1                                                     18
+   h exists                                                                                 18
+   (b) <rho, V^j rho> = phi_0(j), 0 <= j < K                                                18
+   (b) (i) N(h) = 2                                                                         18
+   (b) (iii): N(b) - b(1)^2/(1-2c) = 1 - 2 c_0                                              18
+   (b) (ii): h(tau) h(1/tau) < 0                                                            18
+   (b) the pair of rho is (P_0, m_0)                                                        18
+   enumerations                                                                             37
+   enumeration: the pair (P_0, m_0) is among the pairs of the crossed roots (when h exists) 17
+   enumerations with h                                                                      17
+   the polynomial of (a) is P_k                                                             46
+   EXPECT P_k = z^(k-10) A + B                                               ok  (computed 46)
+   EXPECT z P_k - P_k^* = (z^n - 1) L                                        ok  (computed 46)
+   EXPECT P_k is a Pisot polynomial (numerical test of the roots)            ok  (computed 46)
+   EXPECT gcd(P_k, P_k^*) = 1                                                ok  (computed 46)
+   EXPECT mass of (P_k, 2) = 1/(2(k-8))                                      ok  (computed 46)
+   EXPECT vanishing coefficients f_j(P_k,1), j <= 3000: exactly the multiple ok  (computed 46)
+   EXPECT the polynomial of (a) is P_k                                       ok  (computed 46)
+   EXPECT (a) pair (P, 1) with |P(0)| = 1, P a Pisot polynomial, same number ok  (computed 46)
+   EXPECT (b) holds whenever h exists                                        ok  (computed (18, 18, 18, 18))
+   enumeration for 11 <= k <= 47:
+      10 crossed roots: k = [11, 12, 14, 15, 16, 18, 19, 20, 22, 26, 27, 30, 32, 36, 38, 43, 46]
+       1 crossed root : k = [13, 17, 25, 29]
+       no crossed root: k = [21, 23, 24, 28, 31, 33, 34, 35, 37, 39, 40, 41, 42, 44, 45, 47]
+   EXPECT every k has 10, 1 or 0 crossed roots                               ok  (computed 37)
+   EXPECT 10 roots exactly when |Res(L, z^n - 1)| = 1, 1 root exactly when it is 9 ok  (computed ([11, 12, 14, 15, 16, 18, 19, 20, 22, 26, 27, 30, 32, 36, 38, 43, 46], [13, 17, 25, 29]))
+   EXPECT all the crossed roots are orthogonal to f and satisfy (iii)        ok  (computed True)
+   EXPECT the ten pairs are the same for every k with 10 roots               ok  (computed True)
+   EXPECT the pair is the same for every k with 1 root, and it is one of the ten ok  (computed (True, True))
+      the ten pairs (m', P' ascending):
+         m' = 2  P' = [-2, -5, -7, -7, -7, -7, -6, -3, 0, 1]  S_m' = (z - 1) L: True
+         m' = 2  P' = [-1, -3, -5, -6, -6, -5, -4, -2, 0, 1]  S_m' = (z - 1) L: True
+         m' = 2  P' = [-1, -2, -3, -4, -4, -3, -3, -2, 0, 1]  S_m' = (z - 1) L: True
+         m' = 2  P' = [-1, -2, -3, -3, -3, -3, -3, -2, 0, 1]  S_m' = (z - 1) L: True
+         m' = 2  P' = [-1, -2, -2, -1, -1, -2, -3, -2, 0, 1]  S_m' = (z - 1) L: True
+         m' = 2  P' = [-1, -2, -1, 1, 1, -1, -3, -2, 0, 1]  S_m' = (z - 1) L: True
+         m' = 2  P' = [-1, -1, 0, 1, 1, 0, -2, -2, 0, 1]  S_m' = (z - 1) L: True
+         m' = 3  P' = [-1, -2, -2, -2, -2, -2, -1, 0, 1]  S_m' = (z - 1) L: True
+         m' = 4  P' = [-1, -1, -1, -1, -1, -1, 0, 1]  S_m' = (z - 1) L: True
+         m' = 8  P' = [-1, -1, 0, 1]  S_m' = (z - 1) L: True
+      the pair for the k with one root: [(2, (-1, -2, -2, -1, -1, -2, -3, -2, 0, 1))]
+   EXPECT k with 10 roots (11 <= k <= 47)                                    ok  (computed [11, 12, 14, 15, 16, 18, 19, 20, 22, 26, 27, 30, 32, 36, 38, 43, 46])
+   EXPECT k with 1 root (11 <= k <= 47)                                      ok  (computed [13, 17, 25, 29])
+   EXPECT number of k without crossed root (11 <= k <= 47)                   ok  (computed 16)
+   EXPECT n <= 200 with |Res(L, z^n - 1)| = 1                                ok  (computed [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 17, 18, 21, 23, 27, 29, 34, 37, 47, 63, 65, 74])
+   n <= 200 with |Res(L, z^n - 1)| = 1: [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 17, 18, 21, 23, 27, 29, 34, 37, 47, 63, 65, 74]
+   |Res(L, z^n - 1)| for n = 1..24: [1, 1, 1, 9, 1, 1, 1, 9, 1, 1, 1, 81, 1, 169, 841, 9, 1, 1, 1369, 9, 1, 529, 1, 81]
+   n = 10: h = [2, 1, -3, -1, 1, -2, -2, 1, 2, 0, -2, -1, 3, 1, -1, 2, 2, -1, -2]
+time: 11 s
+ALL CHECKS PASSED

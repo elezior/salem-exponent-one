@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint below."
+title: "Salem's construction with exponent one: reflections hidden in the lattice of a pair. Paper, programs and logs"
+type: software
+authors:
+  - family-names: Salem
+    given-names: Timothy Alec
+url: "https://github.com/elezior/salem-exponent-one"
+repository-code: "https://github.com/elezior/salem-exponent-one"
+doi: 10.5281/zenodo.25514173
+license: Apache-2.0
+version: "1"
+date-released: 2026-12-22
+keywords:
+  - Salem numbers
+  - Pisot numbers
+  - Salem's construction
+  - Lehmer's problem
+  - Lorentzian lattices
+  - reflections
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: Salem
+      given-names: Timothy Alec
+  title: "Salem's construction with exponent one: reflections hidden in the lattice of a pair"
+  year: 2026
+  month: 12
+  doi: 10.5281/zenodo.25514173
+  url: "https://doi.org/10.5281/zenodo.25514173"
+  notes: "Preprint, Zenodo"

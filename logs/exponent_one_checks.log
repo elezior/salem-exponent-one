@@ -1,0 +1,115 @@
+=== Part 1: the 22 known pairs (P, 2) of mass < 1/2 with tau_2 <= 33/25
+   deg P 13  c = 1/10  tau_2 = 1.293486  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 4    crossed roots:  1  m' (number of roots): {2: 1}  distinct pairs: 1
+   deg P 20  c = 1/8   tau_2 = 1.293486  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 3    crossed roots:  1  m' (number of roots): {2: 1}  distinct pairs: 1
+   deg P 12  c = 1/8   tau_2 = 1.280638  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 3    crossed roots: 10  m' (number of roots): {2: 7, 3: 1, 4: 1, 8: 1}  distinct pairs: 10
+   deg P 15  c = 0     tau_2 = 1.280638  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 2    crossed roots:  3  m' (number of roots): {2: 3}  distinct pairs: 3
+   deg P 17  c = 0     tau_2 = 1.286396  tau_1 = 1.202617           first n with f_n = 0: 2    crossed roots:  5  m' (number of roots): {2: 5}  distinct pairs: 4
+   deg P 11  c = 1/6   tau_2 = 1.261231  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 2    crossed roots: 10  m' (number of roots): {2: 7, 3: 1, 4: 1, 8: 1}  distinct pairs: 10
+   deg P 12  c = 0     tau_2 = 1.293486  tau_1 = 1.240726           first n with f_n = 0: 2    crossed roots:  6  m' (number of roots): {2: 6}  distinct pairs: 6
+   deg P 14  c = 0     tau_2 = 1.267296  tau_1 = 1.216392           first n with f_n = 0: 2    crossed roots:  8  m' (number of roots): {2: 7, 3: 1}  distinct pairs: 8
+   deg P 10  c = 0     tau_2 = 1.280638  tau_1 = 1.230391           first n with f_n = 0: 2    crossed roots:  6  m' (number of roots): {2: 5, 4: 1}  distinct pairs: 6
+   deg P 10  c = 1/4   tau_2 = 1.280638  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 2    crossed roots: 10  m' (number of roots): {2: 7, 3: 1, 4: 1, 8: 1}  distinct pairs: 10
+   deg P 15  c = 1/14  tau_2 = 1.308409  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 6    crossed roots: 10  m' (number of roots): {2: 7, 3: 1, 4: 1, 8: 1}  distinct pairs: 10
+   deg P 14  c = 1/12  tau_2 = 1.302269  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 5    crossed roots: 10  m' (number of roots): {2: 7, 3: 1, 4: 1, 8: 1}  distinct pairs: 10
+   deg P 17  c = 0     tau_2 = 1.302269  tau_1 = 1.216392           first n with f_n = 0: 2    crossed roots:  5  m' (number of roots): {2: 5}  distinct pairs: 4
+   deg P 19  c = 1/22  tau_2 = 1.319870  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: None crossed roots: 10  m' (number of roots): {2: 7, 3: 1, 4: 1, 8: 1}  distinct pairs: 10
+   deg P 18  c = 1/20  tau_2 = 1.318198  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: None crossed roots: 10  m' (number of roots): {2: 7, 3: 1, 4: 1, 8: 1}  distinct pairs: 10
+   deg P 17  c = 1/18  tau_2 = 1.315914  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: None crossed roots:  1  m' (number of roots): {2: 1}  distinct pairs: 1
+   deg P 16  c = 1/16  tau_2 = 1.312773  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 7    crossed roots: 10  m' (number of roots): {2: 7, 3: 1, 4: 1, 8: 1}  distinct pairs: 10
+   deg P 18  c = 1/5   tau_2 = 1.318198  tau_1 = 1.176281 (Lehmer)  first n with f_n = 0: 3    crossed roots:  3  m' (number of roots): {2: 3}  distinct pairs: 3
+   deg P 11  c = 1/6   tau_2 = 1.315914  tau_1 = 1.216392           first n with f_n = 0: 2    crossed roots: 12  m' (number of roots): {2: 10, 3: 1, 7: 1}  distinct pairs: 11
+   deg P 11  c = 1/6   tau_2 = 1.315914  tau_1 = 1.230391           first n with f_n = 0: 2    crossed roots: 11  m' (number of roots): {2: 8, 3: 1, 4: 1, 9: 1}  distinct pairs: 11
+   deg P 23  c = 0     tau_2 = 1.318198  tau_1 = 1.200027           first n with f_n = 0: 3    crossed roots:  1  m' (number of roots): {2: 1}  distinct pairs: 1
+   deg P 16  c = 0     tau_2 = 1.315914  tau_1 = 1.230391           first n with f_n = 0: 2    crossed roots:  2  m' (number of roots): {2: 2}  distinct pairs: 2
+   {'pairs': 22, 'pairs with <v_0,u+><v_0,u-> > 0': 22, 'crossed roots': 145, 'crossed roots with h(tau) h(1/tau) < 0': 145, 'crossed roots orthogonal to f': 145, 'roots with (iii)': 145, "agreement: (iii) exactly when P' is a Pisot polynomial and m' >= 2": 145, 'pairs found': 145, 'pairs found, same number (exact)': 145, "m' = 2": 114, "mass of (P', m') = (1 - n)/2 (exact)": 145, 'pairs with a vanishing coefficient': 19, '... the pair of the level lowering = pair of alpha_0 - alpha_n, and it is among the pairs found': 19, "pairs with tau_1 = Lehmer's number (exact)": 13, "m' = 3": 11, "m' = 8": 8, "m' = 4": 10, "m' = 7": 1, "m' = 9": 1}
+   EXPECT pairs of mass < 1/2                                                ok  (computed 22)
+   EXPECT the axis of V does not cross the mirror of v_0                     ok  (computed 22)
+   EXPECT crossed roots in one period                                        ok  (computed 145)
+   EXPECT min and max number of crossed roots of a pair                      ok  (computed (1, 12))
+   EXPECT crossed roots with h(tau_1) h(1/tau_1) < 0                         ok  (computed 145)
+   EXPECT crossed roots orthogonal to f                                      ok  (computed 145)
+   EXPECT roots with (iii)                                                   ok  (computed 145)
+   EXPECT pairs found, same number (exact)                                   ok  (computed 145)
+   EXPECT mass formula (all m')                                              ok  (computed 145)
+   EXPECT exponents m'                                                       ok  (computed {"m' = 2": 114, "m' = 3": 11, "m' = 8": 8, "m' = 4": 10, "m' = 7": 1, "m' = 9": 1})
+   EXPECT pairs with tau_1 = Lehmer's number                                 ok  (computed 13)
+   EXPECT pairs with a vanishing coefficient f_n(P,1), 2 <= n <= 400         ok  (computed 19)
+   EXPECT level lowering recovered                                           ok  (computed 19)
+   EXPECT pairs without vanishing coefficient: (deg P, roots, Lehmer)        ok  (computed [(17, 1, True), (18, 10, True), (19, 10, True)])
+=== Part 2: the family (degree 2..12, heights 40,9,5,4,3,2,2,1,1,1,1), pairs (P,2) of mass < 1/2 with tau_1 <= 3.0
+   {'pairs': 2975, 'pairs with <v_0,u+><v_0,u-> > 0': 2975, 'crossed roots': 1265, 'crossed roots with h(tau) h(1/tau) < 0': 1265, 'crossed roots orthogonal to f': 1221, 'roots with (iii)': 1180, "agreement: (iii) exactly when P' is a Pisot polynomial and m' >= 2": 1221, 'pairs found': 1180, 'pairs found, same number (exact)': 1180, "m' = 2": 1021, "mass of (P', m') = (1 - n)/2 (exact)": 1180, "m' = 3": 75, 'crossed roots not orthogonal to f': 44, "m' = 4": 47, 'roots without (iii)': 41, "roots without pair: P' has exactly two roots outside, real, one on each side of tau_1": np.int64(41), "m' = 5": 14, "m' = 6": 11, "m' = 8": 6, "m' = 7": 2, "m' = 9": 1, "m' = 10": 3}
+   EXPECT pairs of mass < 1/2 in the family                                  ok  (computed 5491)
+   EXPECT pairs with tau_1 <= 3                                              ok  (computed 2975)
+   EXPECT the axis of V does not cross the mirror of v_0                     ok  (computed 2975)
+   EXPECT crossed roots in one period                                        ok  (computed 1265)
+   EXPECT crossed roots with h(tau_1) h(1/tau_1) < 0                         ok  (computed 1265)
+   EXPECT crossed roots orthogonal to f                                      ok  (computed 1221)
+   EXPECT crossed roots not orthogonal to f                                  ok  (computed 44)
+   EXPECT roots with (iii)                                                   ok  (computed 1180)
+   EXPECT roots without (iii)                                                ok  (computed 41)
+   EXPECT agreement                                                          ok  (computed 1221)
+   EXPECT pairs found, same number (exact)                                   ok  (computed 1180)
+   EXPECT mass formula (all m')                                              ok  (computed 1180)
+   EXPECT roots without pair: two real roots of P' outside, on each side of tau_1 ok  (computed 41)
+   exponents m': {"m' = 10": 3, "m' = 2": 1021, "m' = 3": 75, "m' = 4": 47, "m' = 5": 14, "m' = 6": 11, "m' = 7": 2, "m' = 8": 6, "m' = 9": 1}
+   EXPECT pairs with a root as in Theorem 3                                  ok  (computed 544)
+   EXPECT ... with a vanishing coefficient f_n, 2 <= n <= 60                 ok  (computed 435)
+   EXPECT ... with no vanishing coefficient for 2 <= n <= 400                ok  (computed 109)
+   EXPECT pairs with a vanishing coefficient (n <= 400) and no such root     ok  (computed 0)
+   EXPECT pairs with a vanishing coefficient, 2 <= n <= 60 / 2 <= n <= 400   ok  (computed (435, 435))
+   EXPECT pairs without such a root                                          ok  (computed 2431)
+   pairs without such a root: no crossed root at all: 2431; only crossed roots without (iii) or not orthogonal to f: 0
+   pairs with a crossed root not orthogonal to f: 22; pairs with a crossed root orthogonal to f without (iii): 25
+   the 109 pairs: degrees {4: 1, 5: 25, 6: 31, 7: 17, 8: 35}
+   smallest tau_1 among the 109: [np.float64(1.280638), np.float64(1.280638), np.float64(1.36), np.float64(1.401268), np.float64(1.401268), np.float64(1.401268)]
+      P (ascending) = [-1, -2, 1, 2, 2, 0, -2, -2, 1]  tau_1 = 1.280638156  minimal polynomial of tau_1: [1, 0, 0, -1, -1, -1, 0, 0, 1]
+      P (ascending) = [-1, -1, 0, -2, -2, -1, -1, -2, 1]  tau_1 = 1.280638156  minimal polynomial of tau_1: [1, 0, 0, -1, -1, -1, 0, 0, 1]
+   smallest tau_1 among the pairs without such a root: 1.280638156, for 21 pairs; same minimal polynomial as above: True; an example: P = [-1, -2, -1, -2, -2, -2, -2, -2, 1]
+=== Part 3: the lattices (Lambda_(P,2), U) of the 576 pairs, rank <= 30
+   {'pairs': 538, 'crossed roots': 2040, "agreement: (c) exactly when P' is a Pisot polynomial and m' >= 2": 2040, 'roots with (c)': 1874, 'pairs found, same number (exact)': 1874, "m' = 3": 85, "mass of (P', m') = (1 - n)/2 (exact)": 1874, "m' = 2": 1707, 'roots which give the pair (P, 2) itself': 562, "m' = 8": 9, "m' = 4": 34, 'pairs skipped (rank)': 38, "m' = 11": 4, "m' = 10": 6, "m' = 9": 3, "m' = 7": 8, "m' = 6": 8, "m' = 5": 6, 'roots without (c)': 166, "roots without pair: P' has exactly two roots outside, real, one on each side of tau": np.int64(166), "m' = 12": 4}
+   EXPECT pairs of rank <= 30                                                ok  (computed 538)
+   EXPECT crossed roots in one period                                        ok  (computed 2040)
+   EXPECT roots with (c)                                                     ok  (computed 1874)
+   EXPECT roots without (c)                                                  ok  (computed 166)
+   EXPECT agreement                                                          ok  (computed 2040)
+   EXPECT pairs found, same number (exact)                                   ok  (computed 1874)
+   EXPECT mass formula (all m')                                              ok  (computed 1874)
+   EXPECT exponents m'                                                       ok  (computed {"m' = 3": 85, "m' = 2": 1707, "m' = 8": 9, "m' = 4": 34, "m' = 11": 4, "m' = 10": 6, "m' = 9": 3, "m' = 7": 8, "m' = 6": 8, "m' = 5": 6, "m' = 12": 4})
+   EXPECT roots without pair: two real roots of P' outside, on each side of tau ok  (computed 166)
+=== Part 4: the examples of the note
+   P of degree 19: mass of (P,2) = 1/22, tau_2 = 1.319870, tau_1 = 1.176280818, minimal polynomial of tau_1: [1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1]
+   psi(1..22) = [0, 0, 0, 0, 0, 0, 0, -1, -1, 0, -1, -2, -2, -3, -4, -4, -5, -6, -8, -8, -11, -13]
+   EXPECT degree 19: mass                                                    ok  (computed 1/22)
+   EXPECT degree 19: psi(1..22)                                              ok  (computed [0, 0, 0, 0, 0, 0, 0, -1, -1, 0, -1, -2, -2, -3, -4, -4, -5, -6, -8, -8, -11, -13])
+   EXPECT degree 19: no vanishing coefficient f_n, 2 <= n <= 400             ok  (computed False)
+   h = 1 - z - z^10 + z^21: N(h) = 2, b = [(0, -1), (10, 1), (11, 1), (12, 1), (13, 1), (14, 1), (15, 1), (16, 1), (17, 1), (18, 1), (19, 1), (20, 1)], b(1) = 10, N(b) = 100, 1 + b(1)^2/(1-2c) = 111, h(tau)h(1/tau) = -0.356842
+   pair: m' = 3, P' (ascending) = [-1, -2, -2, -2, -2, -2, -1, 0, 1], mass = 11/2, Pisot: True
+   EXPECT degree 19: N(h), b(1), N(b)                                        ok  (computed (2, 10, 100))
+   EXPECT degree 19: pair                                                    ok  (computed (3, [-1, -2, -2, -2, -2, -2, -1, 0, 1], Fraction(11, 2), True))
+   EXPECT degree 19: number of the pair = tau_1 (exact)                      ok  (computed True)
+   crossed roots in one period: 10, all orthogonal to f: True, all with (iii): True, exponents m': {2: 7, 3: 1, 4: 1, 8: 1}, distinct pairs: 10
+   EXPECT degree 19: roots, exponents                                        ok  (computed (10, {2: 7, 3: 1, 4: 1, 8: 1}))
+      root [(0, -1), (1, -1), (3, 1), (6, 2), (7, 1), (8, -1), (9, -1), (10, 1), (11, 1), (13, -1), (16, -2), (17, -1), (18, 1), (19, 1)]  <f_rho,f_rho> = -6  m' = 2  P' = [-1, -2, -1, 1, 1, -1, -3, -2, 0, 1]
+      root [(0, -1), (1, -1), (3, 2), (5, -1), (6, 2), (7, 1), (8, -2), (10, 1), (11, 1), (13, -2), (15, 1), (16, -2), (17, -1), (18, 2)]  <f_rho,f_rho> = -4  m' = 4  P' = [-1, -1, -1, -1, -1, -1, 0, 1]
+      root [(0, -1), (1, -2), (3, 1), (6, 1), (7, 1), (9, -1), (10, 1), (11, 2), (13, -1), (16, -1), (17, -1), (19, 1)]  <f_rho,f_rho> = -42  m' = 2  P' = [-2, -5, -7, -7, -7, -7, -6, -3, 0, 1]
+      root [(0, 2), (1, 3), (2, -2), (3, -5), (4, -1), (6, -4), (7, -2), (8, 3), (9, 3), (10, -2), (11, -3), (12, 2), (13, 5), (14, 1), (16, 4), (17, 2), (18, -3), (19, -3)]  <f_rho,f_rho> = -20  m' = 2  P' = [-1, -2, -3, -4, -4, -3, -3, -2, 0, 1]
+      root [(0, -1), (1, -3), (2, 1), (3, 3), (6, 3), (7, 2), (8, -2), (9, -2), (10, 1), (11, 3), (12, -1), (13, -3), (16, -3), (17, -2), (18, 2), (19, 2)]  <f_rho,f_rho> = 0  m' = 8  P' = [-1, -1, 0, 1]
+      root [(0, 1), (1, -1), (2, -1), (5, -1), (8, 1), (10, -1), (11, 1), (12, 1), (15, 1), (18, -1)]  <f_rho,f_rho> = -10  m' = 3  P' = [-1, -2, -2, -2, -2, -2, -1, 0, 1]
+      root [(0, 1), (1, -2), (2, -2), (3, 2), (4, 1), (5, -2), (6, 1), (7, 3), (9, -2), (10, -1), (11, 2), (12, 2), (13, -2), (14, -1), (15, 2), (16, -1), (17, -3), (19, 2)]  <f_rho,f_rho> = -2  m' = 2  P' = [-1, -1, 0, 1, 1, 0, -2, -2, 0, 1]
+      root [(0, -1), (1, -2), (2, -1), (3, 2), (4, 2), (5, -1), (6, 1), (7, 3), (8, -1), (9, -2), (10, 1), (11, 2), (12, 1), (13, -2), (14, -2), (15, 1), (16, -1), (17, -3), (18, 1), (19, 2)]  <f_rho,f_rho> = -18  m' = 2  P' = [-1, -2, -3, -3, -3, -3, -3, -2, 0, 1]
+      root [(1, 1), (3, -2), (4, -2), (5, 1), (6, -1), (7, -2), (8, 1), (9, 2), (11, -1), (13, 2), (14, 2), (15, -1), (16, 1), (17, 2), (18, -1), (19, -2)]  <f_rho,f_rho> = -30  m' = 2  P' = [-1, -3, -5, -6, -6, -5, -4, -2, 0, 1]
+      root [(0, -1), (1, 1), (2, 1), (3, -2), (4, -1), (5, 1), (7, -1), (9, 1), (10, 1), (11, -1), (12, -1), (13, 2), (14, 1), (15, -1), (17, 1), (19, -1)]  <f_rho,f_rho> = -12  m' = 2  P' = [-1, -2, -2, -1, -1, -2, -3, -2, 0, 1]
+   P = z^5 - 4z^4 + 3z^3 + z^2 - 3z + 1: mass 0, tau_2 = 2.902442161, tau_1 = 2.786189568, psi(1..6) = [0, 1, 0, -3, -7, -25]
+      root [(2, -3), (3, -1), (4, 3), (5, 2), (6, -1)]  <f_rho,f_rho> = 3  m' = 2  P' = [-2, 3, 5, 1, -4, 1]  pair: False  roots of P' outside the unit circle: [2.0, 3.0543]
+      root [(0, -2), (1, 5), (3, -4), (4, -2), (5, 4), (6, -1)]  <f_rho,f_rho> = 1  m' = 2  P' = [1, 1, -1, -3, 1]  pair: True  roots of P' outside the unit circle: -
+      root [(0, 1), (1, -5), (3, 5), (4, 2), (5, -4), (6, 1)]  <f_rho,f_rho> = 2  m' = 2  P' = [-3, 3, 5, 0, -4, 1]  pair: False  roots of P' outside the unit circle: [1.5087, 3.5569]
+      root [(0, -2), (1, 4), (2, 1), (3, -4), (4, -2), (5, 4), (6, -1)]  <f_rho,f_rho> = 0  m' = 2  P' = [-2, 0, 2, 1, -4, 1]  pair: True  roots of P' outside the unit circle: -
+      root [(0, 1), (1, -5), (2, 3), (3, 6), (4, -1), (5, -6), (6, 2)]  <f_rho,f_rho> = 3  m' = 2  P' = [-2, 3, 5, 1, -4, 1]  pair: False  roots of P' outside the unit circle: [2.0, 3.0543]
+      root [(0, -2), (1, 5), (2, 1), (3, -4), (4, -2), (5, 4), (6, -1)]  not orthogonal to f
+      root [(0, -1), (1, 2), (2, 1), (3, -2), (4, -2), (5, 1)]  not orthogonal to f
+      root [(1, -1), (3, 1)]  <f_rho,f_rho> = 0  m' = 2  P' = [-1, -1, 1, 2, -4, 1]  pair: True  roots of P' outside the unit circle: -
+   EXPECT degree 5: crossed roots (pairs, orthogonal to f without (iii), not orthogonal to f) ok  (computed (3, 3, 2))
+   EXPECT degree 5: norms <f_rho,f_rho> of the roots without (iii)           ok  (computed ['2', '3', '3'])
+total: 145 + 1221 + 2040 = 3406 roots with (a) and (b)
+time: 36 s
+ALL CHECKS PASSED
