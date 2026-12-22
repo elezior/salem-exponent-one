@@ -3,6 +3,35 @@
 Not refereed. Written after version 3 of the note was posted; it is in this repository only, not in the Zenodo
 record of version 3. Author: Timothy Alec Salem, with the assistance of an AI system (Claude, Anthropic).
 
+**Version 4 of the note (22 December 2026, doi:10.5281/zenodo.25525497) contains this addendum as Section 12**
+(Lemma A = Lemma 33, Theorem B = Theorem 34, Corollary C = Corollary 35, Proposition D = Proposition 36).
+
+**Corrections and additions of 22 December 2026, 22:10 (+09:00), after a message of S. Chen, whom I thank.**
+
+1. *A convention which this file forgot to repeat.* As in the note, a Pisot polynomial is not of the form
+   `z^2 - a z + 1`. For such a polynomial `S_1 = (z + 1)P`, the pole `1/theta` cancels in `G`, and
+   `(z^m P - eps P*)(theta) = 0`, not `< 0`. So the sentence after Corollary C ("Part (ii) holds for every Pisot
+   polynomial, not only below 2") needs this convention. Corollary C itself is not affected: the roots of the
+   polynomials `z^2 - a z + 1`, `a >= 3`, are larger than 2. Section 12 of version 4 is stated with the
+   convention. (Pointed out by S. Chen.)
+2. *Corollary C with the gap.* With Theorem D of S. Chen's preprint (doi:10.5281/zenodo.25412357), which gives
+   for the exponents at least 2 that a root larger than 1 is Lehmer's number or is larger than 20/17, the same
+   reduction gives: for a Pisot number smaller than 2 and every `m >= 1`, a root larger than 1 of
+   `z^m P + eps P*` is Lehmer's number or is larger than 20/17. (Remark of S. Chen. I have not verified his
+   Theorem D.)
+3. *The example of point 4 below.* For `P = z^10 - z^9 - 2z^8 - z^7 + z^6 + z^5 + z^4 + z^3 - z - 1` one has
+   `P = L` modulo 2 and `zP - P* = (z - 1)L`, so `G = z/(1 - z)` modulo 2: every coefficient `f_n`, `n >= 1`, is
+   odd, hence different from 0, for all `n` and not only for `n <= 400`. (Observation of S. Chen.) I add: a pair
+   `(P, 1)` with `|P(0)| = 1` has all its coefficients `f_n` odd exactly when `P = P*` modulo 2, and then its
+   measure of total mass 2 is twice a measure of mass 1; so such a pair is not a new kind of object. Among the
+   121 pairs of Lehmer's number without vanishing coefficient, 10 are of this kind (the example is one of
+   them) and 111 are not. An example of the second kind:
+   `P = z^10 - z^9 - 2z^8 - z^7 + z^6 + z^3 - z - 1`, `theta = 2.07563...`, `zP - P* = (z - 1)L`,
+   `|f_n| = 1, 1, 1, 1, 2, 2, 2, 5, 5, 6, 7, 10, ...` (at least 1 for `n <= 2000`, by computation). The
+   conclusion of point 4 stands.
+4. *A wording in Remark 14 of the note:* "all the coefficients" means the coefficients of `x^n` for `n >= 1`
+   (the constant term of the series is 0). (Pointed out by S. Chen.)
+
 Remark 14 of the note says that Lehmer's conjecture for Salem numbers is equivalent to a statement about the
 power series `xP/(xP + eps P*)` when all its coefficients are at least 1, and ends with "I do not know how to use
 this". Here is a first use. Evaluating this series at the point `1/theta`, where `theta` is the Pisot number,
