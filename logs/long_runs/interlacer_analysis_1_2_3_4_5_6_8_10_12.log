@@ -1,0 +1,625 @@
+tau = 1.1762808182 (degree 10, produced with an exponent >= 2: True): 12 measures
+     N  5  J []            h = Psi[30]   q = -1      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[5, 8]   q = -10     pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[3, 5, 6]   q = -15     pair      det 1      unit vectors  5  b^2 = 3
+     N  5  J []            h = Psi[16]   q = -2      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[3, 7]   q = -21     pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[3, 18]   q = -3      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[5, 10]   q = -5      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[3, 4, 12]   q = -6      pair      det 9      unit vectors  1  b^2 = 2
+     N  5  J []            h = Psi[3, 9]   q = -9      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[1, 3, 5]   q = 0       pair      det 1      unit vectors  5  b^2 = 1
+     N  8  J [4, 12]       h = Psi[3, 9, 18]   q = -9/2    pair      det 2      unit vectors  1  b^2 = 2
+     N  8  J [4, 12]       h = Psi[1, 3, 5, 7]   q = 0       pair      det 4      unit vectors  2  b^2 = 2
+tau = 1.1883681475 (degree 18, produced with an exponent >= 2: True): 12 measures
+     N  9  J []            h = Psi[34]   q = -1      pair      det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = Psi[60]   q = -1      pair      det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = Psi[4, 6, 10, 30]   q = -2      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[4, 6, 36]   q = -2      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[3, 6, 10, 24]   q = -3      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[4, 14, 16]   q = -4      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[5, 6, 10, 18]   q = -5      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[3, 4, 6, 22]   q = -6      pair      det 1      unit vectors  9  b^2 = 3
+     N  9  J []            h = Psi[1, 3, 4, 5, 6, 10]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[1, 4, 13]   q = 0       pair      det 1      unit vectors  9  b^2 = 1
+     N 11  J [12]          h = Psi[6, 14, 42]   q = -1      pair      det 254    unit vectors  1  b^2 = 2
+     N 11  J [12]          h = Psi[4, 14, 28]   q = -2      pair      det 3      unit vectors  1  b^2 = 2
+tau = 1.2000265239 (degree 14, produced with an exponent >= 2: True): 13 measures
+     N  7  J []            h = Psi[10, 30]   q = -1      pair      det 5      unit vectors  3  b^2 = 1
+     N  7  J []            h = Psi[3, 6, 24]   q = -3      pair      det 5      unit vectors  3  b^2 = 2
+     N  7  J []            h = Psi[3, 4, 6, 18]   q = -6      pair      det 5      unit vectors  3  b^2 = 3
+     N  7  J []            h = Psi[7, 14]   q = -7      pair      det 13     unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[1, 3, 4, 7]   q = 0       pair      det 13     unit vectors  1  b^2 = 2
+     N  8  J [6]           h = Psi[4, 26]   q = -2      pair      det 1      unit vectors  8  b^2 = 2
+     N  8  J [6]           h = Psi[4, 36]   q = -2      pair      det 1      unit vectors  8  b^2 = 1
+     N  8  J [6]           h = Psi[4, 10, 16]   q = -4      pair      det 1      unit vectors  8  b^2 = 2
+     N  8  J [6]           h = Psi[5, 10, 14]   q = -5      pair      det 1      unit vectors  8  b^2 = 2
+     N  8  J [6]           h = Psi[1, 4, 11]   q = 0       pair      det 1      unit vectors  8  b^2 = 1
+     N  8  J [6]           h = Psi[1, 3, 4, 5, 10]   q = 0       pair      det 2      unit vectors  1  b^2 = 2
+     N  9  J [2, 6]        h = Psi[60]   q = -1/4    pair      det 1      unit vectors  1  b^2 = 2
+     N 10  J [1, 2, 6]     h = R[1.1883681475] * Psi[]   q = atom2             det 1      unit vectors  2  b^2 = 3
+tau = 1.2026167436 (degree 14, produced with an exponent >= 2: True): 5 measures
+     N  7  J []            h = Psi[8, 24]   q = -2      pair      det 7      unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[9, 18]   q = -3      pair      det 17     unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[8, 16]   q = -4      pair      det 7      unit vectors  1  b^2 = 2
+     N  9  J [8]           h = Psi[5, 10, 20]   q = -5/2    pair      det 11     unit vectors  1  b^2 = 2
+     N  9  J [8]           h = Psi[1, 3, 7, 9]   q = 0       pair      det 2      unit vectors  2  b^2 = 2
+tau = 1.2163916611 (degree 10, produced with an exponent >= 2: True): 35 measures
+     N  5  J []            h = Psi[24]   q = -1      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[4, 5, 6]   q = -10     pair      det 1      unit vectors  5  b^2 = 3
+     N  5  J []            h = Psi[3, 5, 6]   q = -15     pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[4, 14]   q = -2      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[16]   q = -2      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[3, 14]   q = -3      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[5, 10]   q = -5      pair      det 11     unit vectors  1  b^2 = 2
+     N  5  J []            h = Psi[4, 9]   q = -6      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[3, 9]   q = -9      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[1, 4, 5]   q = 0       pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[1, 3, 5]   q = 0       pair      det 1      unit vectors  5  b^2 = 1
+     N  7  J [8]           h = Psi[7, 14]   q = -7/2    pair      det 13     unit vectors  1  b^2 = 2
+     N  7  J [10]          h = Psi[26]   q = -1      pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [10]          h = Psi[4, 22]   q = -2      pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [10]          h = Psi[3, 6, 24]   q = -3      pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [10]          h = Psi[4, 6, 16]   q = -4      pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [10]          h = Psi[3, 4, 6, 14]   q = -6      pair      det 1      unit vectors  7  b^2 = 3
+     N  7  J [10]          h = Psi[1, 3, 4, 9]   q = 0       pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [10]          h = Psi[1, 3, 4, 5, 6]   q = 0       pair      det 4      unit vectors  1  b^2 = 2
+     N  7  J [12]          h = Psi[8, 24]   q = -2      pair      det 28     unit vectors  1  b^2 = 2
+     N  7  J [12]          h = Psi[9, 18]   q = -3      pair      det 17     unit vectors  1  b^2 = 2
+     N  7  J [12]          h = Psi[8, 16]   q = -4      pair      det 7      unit vectors  1  b^2 = 2
+     N  7  J [12]          h = Psi[7, 14]   q = -7      pair      det 13     unit vectors  1  b^2 = 3
+     N  7  J [12]          h = Psi[1, 5, 7]   q = 0       pair      det 13     unit vectors  1  b^2 = 2
+     N  8  J [2, 10]       h = Psi[4, 36]   q = -1/2    pair      det 2      unit vectors  1  b^2 = 2
+     N  8  J [2, 10]       h = Psi[3, 5, 15]   q = -15/4   pair      det 4      unit vectors  2  b^2 = 2
+     N  9  J [1, 2, 10]    h = R[1.2000265239] * Psi[6]   q = atom2             det 3      unit vectors  1  b^2 = 3
+     N  9  J [2, 6, 10]    h = Psi[60]   q = -1/4    pair      det 1      unit vectors  1  b^2 = 2
+     N  9  J [8, 12]       h = Psi[5, 10, 20]   q = -5/2    pair      det 11     unit vectors  1  b^2 = 2
+     N  9  J [8, 12]       h = Psi[1, 5, 11]   q = 0       pair      det 2      unit vectors  2  b^2 = 2
+     N  9  J [10, 12]      h = Psi[34]   q = -1      pair      det 67     unit vectors  1  b^2 = 2
+     N 10  J [1, 2, 4, 10]  h = R[1.1883681475] * Psi[]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 10  J [2, 8, 10]    h = Psi[19]   q = -19/8   pair      det 37     unit vectors  1  b^2 = 2
+     N 10  J [4, 8, 12]    h = Psi[5, 6, 10, 30]   q = -5/4    pair      det 22     unit vectors  1  b^2 = 2
+     N 11  J [2, 4, 10, 12]  h = Psi[3, 7, 21]   q = -21/8   pair      det 26     unit vectors  1  b^2 = 2
+tau = 1.2197208590 (degree 18, produced with an exponent >= 2: True): 11 measures
+     N  9  J []            h = Psi[34]   q = -1      pair      det 239    unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[48]   q = -1      pair      det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = Psi[4, 6, 28]   q = -2      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[4, 6, 10, 30]   q = -2      pair      det 1      unit vectors  9  b^2 = 3
+     N  9  J []            h = Psi[9, 10, 18]   q = -3      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[4, 8, 12, 14]   q = -4      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[5, 6, 10, 18]   q = -5      pair      det 1      unit vectors  9  b^2 = 3
+     N  9  J []            h = Psi[1, 4, 5, 8, 10]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[1, 8, 11]   q = 0       pair      det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = Psi[1, 4, 13]   q = 0       pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = R[1.2000265239] * Psi[6]   q = 1       not pair  det 1      unit vectors  9  b^2 = 2
+tau = 1.2303914344 (degree 10, produced with an exponent >= 2: True): 16 measures
+     N  5  J []            h = Psi[6, 18]   q = -1      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[3, 4, 8]   q = -12     pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[4, 18]   q = -2      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[5, 10]   q = -5      pair      det 5      unit vectors  1  b^2 = 2
+     N  5  J []            h = Psi[3, 6, 8]   q = -6      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[1, 3, 5]   q = 0       pair      det 1      unit vectors  5  b^2 = 1
+     N  6  J [2]           h = Psi[11]   q = -11/4   pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [2]           h = Psi[3, 5, 12]   q = -15/4   pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [2]           h = Psi[3, 30]   q = -3/4    pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [2]           h = Psi[5, 7]   q = -35/4   pair      det 1      unit vectors  6  b^2 = 3
+     N  6  J [2]           h = R[1.1762808182] * Psi[]   q = 1/4     pair      det 1      unit vectors  6  b^2 = 1
+     N  8  J [2, 10]       h = Psi[3, 5, 15]   q = -15/4   pair      det 4      unit vectors  2  b^2 = 2
+     N  8  J [2, 10]       h = Psi[3, 8, 24]   q = -3/2    pair      det 46     unit vectors  1  b^2 = 2
+     N  8  J [2, 10]       h = Psi[3, 9, 18]   q = -9/4    pair      det 51     unit vectors  1  b^2 = 2
+     N  8  J [2, 10]       h = Psi[1, 3, 5, 7]   q = 0       pair      det 16     unit vectors  1  b^2 = 2
+     N 11  J [1, 2, 5, 10]  h = R[1.1762808182] * Psi[22]   q = atom2             det 11     unit vectors  1  b^2 = 2
+tau = 1.2326135485 (degree 20, produced with an exponent >= 2: True): 7 measures
+     N 10  J []            h = Psi[38]   q = -1      pair      det 37     unit vectors  1  b^2 = 2
+     N 10  J []            h = Psi[5, 6, 10, 30]   q = -5      pair      det 1      unit vectors  2  b^2 = 2
+     N 10  J []            h = Psi[1, 5, 7, 14]   q = 0       pair      det 13     unit vectors  1  b^2 = 2
+     N 10  J []            h = Psi[1, 3, 5, 9, 10]   q = 0       pair      det 1      unit vectors  2  b^2 = 2
+     N 11  J [2]           h = Psi[3, 7, 21]   q = -21/4   pair      det 13     unit vectors  2  b^2 = 3
+     N 11  J [2]           h = Psi[5, 15, 30]   q = -5/4    pair      det 29     unit vectors  1  b^2 = 2
+     N 11  J [2]           h = R[1.2163916611] * Psi[7, 12]   q = 7/4     not pair  det 13     unit vectors  2  b^2 = 2
+tau = 1.2356645803 (degree 22, produced with an exponent >= 2: True): 8 measures
+     N 11  J []            h = Psi[50]   q = -1      pair      det 49     unit vectors  1  b^2 = 2
+     N 11  J []            h = Psi[8, 40]   q = -2      pair      det 7      unit vectors  3  b^2 = 2
+     N 11  J []            h = Psi[1, 3, 17]   q = 0       pair      det 16     unit vectors  1  b^2 = 2
+     N 11  J []            h = Psi[1, 3, 5, 8, 16]   q = 0       pair      det 7      unit vectors  3  b^2 = 2
+     N 11  J []            h = R[1.2163916611] * Psi[8, 18]   q = 2       not pair  det 7      unit vectors  3  b^2 = 2
+     N 13  J [8]           h = R[1.2303914344] * Psi[3, 21]   q = 3/2     not pair  det 1      unit vectors  5  b^2 = 2
+     N 13  J [8]           h = R[1.1762808182] * Psi[3, 6, 12, 14]   q = 3/2     not pair  det 1      unit vectors  5  b^2 = 2
+     N 13  J [10]          h = Psi[1, 3, 11, 22]   q = 0       pair      det 23     unit vectors  1  b^2 = 2
+tau = 1.2363179318 (degree 16, produced with an exponent >= 2: True): 15 measures
+     N  8  J []            h = Psi[6, 10, 30]   q = -1      pair      det 93     unit vectors  1  b^2 = 2
+     N  8  J []            h = Psi[4, 10, 20]   q = -2      pair      det 19     unit vectors  1  b^2 = 2
+     N  8  J []            h = Psi[4, 26]   q = -2      pair      det 1      unit vectors  8  b^2 = 3
+     N  8  J []            h = Psi[4, 28]   q = -2      pair      det 1      unit vectors  8  b^2 = 1
+     N  8  J []            h = Psi[6, 9, 18]   q = -3      pair      det 9      unit vectors  1  b^2 = 2
+     N  8  J []            h = Psi[4, 8, 10, 12]   q = -4      pair      det 1      unit vectors  8  b^2 = 2
+     N  8  J []            h = Psi[5, 10, 14]   q = -5      pair      det 1      unit vectors  8  b^2 = 3
+     N  8  J []            h = Psi[1, 3, 8, 9]   q = 0       pair      det 1      unit vectors  8  b^2 = 1
+     N  8  J []            h = Psi[1, 4, 11]   q = 0       pair      det 1      unit vectors  8  b^2 = 2
+     N  8  J []            h = R[1.2163916611] * Psi[10]   q = 1       not pair  det 1      unit vectors  8  b^2 = 2
+     N  9  J [2]           h = Psi[48]   q = -1/4    pair      det 1      unit vectors  1  b^2 = 2
+     N  9  J [6]           h = Psi[1, 4, 5, 8, 10]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N 10  J [1, 2]        h = R[1.2197208590] * Psi[]   q = atom2             det 1      unit vectors  2  b^2 = 3
+     N 10  J [2, 6]        h = Psi[9, 36]   q = -3/4    pair      det 1      unit vectors  2  b^2 = 2
+     N 10  J [2, 6]        h = Psi[7, 21]   q = -7/4    pair      det 29     unit vectors  1  b^2 = 2
+tau = 1.2375048212 (degree 26, produced with an exponent >= 2: True): 2 measures
+     N 13  J []            h = Psi[16, 48]   q = -2      pair      det 17     unit vectors  2  b^2 = 2
+     N 13  J []            h = R[1.2303914344] * Psi[9, 16]   q = 6       not pair  det 17     unit vectors  2  b^2 = 2
+tau = 1.2407264236 (degree 12, produced with an exponent >= 2: True): 23 measures
+     N  6  J []            h = Psi[22]   q = -1      pair      det 1      unit vectors  6  b^2 = 1
+     N  6  J []            h = Psi[4, 6, 18]   q = -2      pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J []            h = Psi[4, 16]   q = -4      pair      det 1      unit vectors  6  b^2 = 1
+     N  6  J []            h = Psi[5, 6, 10]   q = -5      pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J []            h = Psi[3, 4, 6, 10]   q = -6      pair      det 1      unit vectors  6  b^2 = 3
+     N  6  J []            h = Psi[1, 4, 7]   q = 0       pair      det 1      unit vectors  6  b^2 = 1
+     N  7  J [2]           h = Psi[13]   q = -13/4   pair      det 25     unit vectors  1  b^2 = 2
+     N  7  J [2]           h = Psi[3, 6, 24]   q = -3/4    pair      det 3      unit vectors  1  b^2 = 2
+     N  8  J [1, 2]        h = R[1.2163916611] * Psi[10]   q = atom2             det 5      unit vectors  1  b^2 = 3
+     N  8  J [2, 6]        h = Psi[4, 36]   q = -1/2    pair      det 2      unit vectors  1  b^2 = 2
+     N  8  J [12]          h = Psi[6, 10, 30]   q = -1      pair      det 62     unit vectors  1  b^2 = 2
+     N  8  J [12]          h = Psi[6, 9, 18]   q = -3      pair      det 2      unit vectors  1  b^2 = 2
+     N  8  J [12]          h = Psi[4, 8, 16]   q = -8      pair      det 3      unit vectors  2  b^2 = 2
+     N  8  J [12]          h = Psi[1, 4, 7, 8]   q = 0       pair      det 3      unit vectors  2  b^2 = 2
+     N  9  J [1, 2, 4]     h = R[1.2000265239] * Psi[6]   q = atom2             det 3      unit vectors  1  b^2 = 2
+     N  9  J [2, 10]       h = Psi[60]   q = -1/4    pair      det 1      unit vectors  1  b^2 = 2
+     N 10  J [1, 2, 3, 6]  h = R[1.1883681475] * Psi[]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 10  J [2, 4, 12]    h = Psi[19]   q = -19/8   pair      det 37     unit vectors  1  b^2 = 2
+     N 10  J [2, 6, 12]    h = Psi[9, 36]   q = -3/4    pair      det 9      unit vectors  1  b^2 = 2
+     N 10  J [2, 6, 12]    h = Psi[7, 21]   q = -7/4    pair      det 43     unit vectors  1  b^2 = 2
+     N 10  J [2, 6, 12]    h = Psi[1, 7, 11]   q = 0       pair      det 4      unit vectors  1  b^2 = 2
+     N 11  J [1, 2, 3, 12]  h = R[1.2026167436] * Psi[18]   q = atom2             det 3      unit vectors  1  b^2 = 2
+     N 11  J [2, 3, 6, 12]  h = Psi[4, 7, 28]   q = -7/6    pair      det 6      unit vectors  1  b^2 = 2
+tau = 1.2527759374 (degree 18, produced with an exponent >= 2: True): 6 measures
+     N  9  J []            h = Psi[3, 5, 6, 15]   q = -3      pair      det 5      unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[3, 6, 8, 24]   q = -6/5    pair      det 73     unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[3, 6, 9, 18]   q = -9/5    pair      det 37     unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[1, 3, 4, 7, 8]   q = 0       pair      det 5      unit vectors  1  b^2 = 2
+     N 10  J [1]           h = R[1.2407264236] * Psi[6, 12]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 10  J [1]           h = R[1.2363179318] * Psi[6]   q = atom2             det 1      unit vectors  2  b^2 = 2
+tau = 1.2533306502 (degree 20, produced with an exponent >= 2: True): 7 measures
+     N 10  J []            h = Psi[54]   q = -1/2    pair      det 1      unit vectors  2  b^2 = 2
+     N 10  J []            h = Psi[4, 8, 12, 24]   q = -2      pair      det 8      unit vectors  1  b^2 = 2
+     N 10  J []            h = Psi[1, 5, 7, 9]   q = 0       pair      det 2      unit vectors  3  b^2 = 2
+     N 10  J []            h = R[1.2303914344] * Psi[16]   q = 1       not pair  det 2      unit vectors  3  b^2 = 2
+     N 10  J []            h = R[1.1762808182] * Psi[4, 6, 12]   q = 1       not pair  det 4      unit vectors  1  b^2 = 2
+     N 12  J [10]          h = Psi[46]   q = -1/2    pair      det 229    unit vectors  1  b^2 = 2
+     N 14  J [2, 4, 10]    h = R[1.2000265239] * Psi[7, 9]   q = 21/16   not pair  det 83     unit vectors  1  b^2 = 2
+tau = 1.2550935167 (degree 14, produced with an exponent >= 2: True): 8 measures
+     N  7  J []            h = Psi[10, 30]   q = -1      pair      det 29     unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[8, 24]   q = -2      pair      det 7      unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[8, 16]   q = -4      pair      det 7      unit vectors  1  b^2 = 2
+     N  9  J [8]           h = Psi[5, 10, 20]   q = -5/2    pair      det 5      unit vectors  1  b^2 = 2
+     N  9  J [8]           h = Psi[1, 3, 13]   q = 0       pair      det 2      unit vectors  2  b^2 = 2
+     N 10  J [4, 8]        h = Psi[3, 5, 10, 15]   q = -15/4   pair      det 1      unit vectors  2  b^2 = 2
+     N 10  J [4, 8]        h = Psi[1, 3, 5, 7, 10]   q = 0       pair      det 4      unit vectors  1  b^2 = 2
+     N 10  J [4, 8]        h = R[1.2303914344] * Psi[5, 10]   q = 5/4     not pair  det 1      unit vectors  2  b^2 = 2
+tau = 1.2562211543 (degree 18, produced with an exponent >= 2: True): 17 measures
+     N  9  J []            h = Psi[34]   q = -1      pair      det 103    unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[40]   q = -1      pair      det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = Psi[4, 6, 12, 24]   q = -2      pair      det 16     unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[4, 6, 10, 30]   q = -2      pair      det 4      unit vectors  4  b^2 = 3
+     N  9  J []            h = Psi[9, 10, 18]   q = -3      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[4, 14, 16]   q = -4      pair      det 1      unit vectors  9  b^2 = 3
+     N  9  J []            h = Psi[1, 4, 7, 14]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[1, 3, 4, 9, 12]   q = 0       pair      det 4      unit vectors  4  b^2 = 1
+     N  9  J []            h = Psi[1, 4, 13]   q = 0       pair      det 53     unit vectors  1  b^2 = 2
+     N  9  J []            h = R[1.2363179318] * Psi[]   q = 1       not pair  det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = R[1.2000265239] * Psi[6]   q = 1       not pair  det 4      unit vectors  4  b^2 = 2
+     N  9  J []            h = R[1.2163916611] * Psi[4, 10]   q = 2       not pair  det 1      unit vectors  9  b^2 = 3
+     N 10  J [6]           h = Psi[1, 4, 5, 9, 10]   q = 0       pair      det 1      unit vectors  2  b^2 = 2
+     N 10  J [6]           h = R[1.2407264236] * Psi[14]   q = 1       not pair  det 1      unit vectors  2  b^2 = 2
+     N 11  J [8]           h = Psi[4, 14, 28]   q = -1      pair      det 58     unit vectors  1  b^2 = 2
+     N 11  J [8]           h = Psi[6, 14, 42]   q = -1/2    pair      det 508    unit vectors  1  b^2 = 2
+     N 11  J [8]           h = R[1.2303914344] * Psi[9, 10]   q = 3/2     not pair  det 29     unit vectors  1  b^2 = 2
+tau = 1.2601035403 (degree 24, produced with an exponent >= 2: True): 3 measures
+     N 12  J []            h = Psi[46]   q = -1      pair      det 47     unit vectors  1  b^2 = 2
+     N 14  J [5]           h = Psi[4, 16, 32]   q = -8/5    pair      det 1      unit vectors  2  b^2 = 2
+     N 14  J [5]           h = R[1.2303914344] * Psi[4, 9, 16]   q = 12/5    not pair  det 1      unit vectors  2  b^2 = 2
+tau = 1.2602842368 (degree 22, produced with an exponent >= 2: True): 3 measures
+     N 11  J []            h = Psi[6, 14, 42]   q = -1      pair      det 5      unit vectors  1  b^2 = 2
+     N 11  J []            h = Psi[1, 3, 7, 8, 14]   q = 0       pair      det 13     unit vectors  2  b^2 = 2
+     N 11  J []            h = R[1.2163916611] * Psi[10, 18]   q = 1       not pair  det 13     unit vectors  2  b^2 = 2
+tau = 1.2612309611 (degree 10, produced with an exponent >= 2: True): 42 measures
+     N  5  J []            h = Psi[20]   q = -1      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[30]   q = -1      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[5, 8]   q = -10     pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[4, 6, 12]   q = -2      pair      det 4      unit vectors  2  b^2 = 2
+     N  5  J []            h = Psi[16]   q = -2      pair      det 17     unit vectors  1  b^2 = 2
+     N  5  J []            h = Psi[3, 6, 12]   q = -3      pair      det 16     unit vectors  1  b^2 = 2
+     N  5  J []            h = Psi[5, 10]   q = -5      pair      det 11     unit vectors  1  b^2 = 3
+     N  5  J []            h = Psi[4, 9]   q = -6      pair      det 1      unit vectors  5  b^2 = 3
+     N  5  J []            h = Psi[3, 9]   q = -9      pair      det 4      unit vectors  2  b^2 = 2
+     N  5  J []            h = Psi[1, 7]   q = 0       pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[1, 4, 5]   q = 0       pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[1, 3, 5]   q = 0       pair      det 4      unit vectors  2  b^2 = 2
+     N  6  J [3]           h = Psi[11]   q = -11/3   pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [3]           h = Psi[7, 8]   q = -14/3   pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [3]           h = Psi[4, 20]   q = -2/3    pair      det 1      unit vectors  6  b^2 = 1
+     N  6  J [3]           h = Psi[4, 30]   q = -2/3    pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [3]           h = Psi[4, 5, 8]   q = -20/3   pair      det 1      unit vectors  6  b^2 = 3
+     N  6  J [3]           h = Psi[5, 18]   q = -5/3    pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [3]           h = R[1.2303914344] * Psi[]   q = 1/3     pair      det 1      unit vectors  6  b^2 = 1
+     N  6  J [3]           h = R[1.1762808182] * Psi[]   q = 1/3     pair      det 1      unit vectors  6  b^2 = 1
+     N  7  J [3, 6]        h = Psi[7, 14]   q = -7/3    pair      det 13     unit vectors  1  b^2 = 2
+     N  7  J [10]          h = Psi[26]   q = -1      pair      det 53     unit vectors  1  b^2 = 2
+     N  7  J [10]          h = Psi[4, 22]   q = -2      pair      det 1      unit vectors  7  b^2 = 3
+     N  7  J [10]          h = Psi[9, 18]   q = -3      pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [10]          h = Psi[4, 6, 8, 12]   q = -4      pair      det 4      unit vectors  2  b^2 = 2
+     N  7  J [10]          h = Psi[1, 7, 8]   q = 0       pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [10]          h = Psi[1, 3, 4, 9]   q = 0       pair      det 4      unit vectors  2  b^2 = 2
+     N  7  J [10]          h = Psi[1, 4, 5, 8]   q = 0       pair      det 4      unit vectors  1  b^2 = 2
+     N  7  J [10]          h = R[1.2407264236] * Psi[]   q = 1       not pair  det 1      unit vectors  7  b^2 = 2
+     N  8  J [2, 10]       h = Psi[4, 28]   q = -1/2    pair      det 2      unit vectors  1  b^2 = 2
+     N  8  J [2, 10]       h = Psi[3, 5, 15]   q = -15/4   pair      det 16     unit vectors  1  b^2 = 3
+     N  8  J [3, 10]       h = Psi[4, 8, 16]   q = -8/3    pair      det 17     unit vectors  1  b^2 = 2
+     N  9  J [1, 2, 10]    h = R[1.2363179318] * Psi[]   q = atom2             det 3      unit vectors  1  b^2 = 3
+     N  9  J [2, 6, 10]    h = Psi[48]   q = -1/4    pair      det 4      unit vectors  1  b^2 = 2
+     N  9  J [3, 6, 12]    h = Psi[5, 10, 20]   q = -5/3    pair      det 11     unit vectors  1  b^2 = 2
+     N  9  J [3, 6, 12]    h = Psi[1, 5, 7, 8]   q = 0       pair      det 3      unit vectors  3  b^2 = 2
+     N  9  J [3, 6, 12]    h = R[1.2303914344] * Psi[9]   q = 1       not pair  det 3      unit vectors  3  b^2 = 2
+     N 10  J [1, 2, 3, 10]  h = R[1.2550935167] * Psi[8]   q = atom2             det 4      unit vectors  2  b^2 = 2
+     N 10  J [1, 2, 3, 10]  h = R[1.2026167436] * Psi[8]   q = atom2             det 4      unit vectors  2  b^2 = 2
+     N 10  J [1, 2, 4, 10]  h = R[1.2197208590] * Psi[]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 10  J [2, 3, 6, 10]  h = Psi[19]   q = -19/12  pair      det 113    unit vectors  1  b^2 = 2
+     N 12  J [2, 3, 6, 10, 12]  h = R[1.2026167436] * Psi[5, 8]   q = 5/6     not pair  det 8      unit vectors  1  b^2 = 2
+tau = 1.2630381399 (degree 26, produced with an exponent >= 2: True): 4 measures
+     N 13  J []            h = Psi[1, 3, 6, 7, 9, 18]   q = 0       pair      det 19     unit vectors  1  b^2 = 2
+     N 13  J []            h = Psi[1, 3, 4, 8, 9, 16]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N 13  J []            h = R[1.2363179318] * Psi[6, 7]   q = 7       not pair  det 23     unit vectors  1  b^2 = 2
+     N 13  J []            h = R[1.2303914344] * Psi[3, 6, 9, 10]   q = 9       not pair  det 1      unit vectors  1  b^2 = 3
+tau = 1.2672964425 (degree 14, produced with an exponent >= 2: True): 24 measures
+     N  7  J []            h = Psi[26]   q = -1      pair      det 103    unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[36]   q = -1      pair      det 3      unit vectors  5  b^2 = 1
+     N  7  J []            h = Psi[4, 6, 20]   q = -2      pair      det 3      unit vectors  5  b^2 = 2
+     N  7  J []            h = Psi[3, 6, 10, 12]   q = -3      pair      det 3      unit vectors  5  b^2 = 2
+     N  7  J []            h = Psi[3, 6, 15]   q = -3      pair      det 9      unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[4, 8, 14]   q = -4      pair      det 3      unit vectors  5  b^2 = 3
+     N  7  J []            h = Psi[7, 14]   q = -7      pair      det 13     unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[1, 3, 4, 6, 8]   q = 0       pair      det 3      unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[1, 3, 5, 10]   q = 0       pair      det 9      unit vectors  1  b^2 = 2
+     N  7  J []            h = Psi[1, 3, 4, 9]   q = 0       pair      det 3      unit vectors  5  b^2 = 2
+     N  7  J []            h = Psi[1, 3, 6, 7]   q = 0       pair      det 13     unit vectors  1  b^2 = 2
+     N  8  J [4]           h = Psi[6, 10, 30]   q = -1/2    pair      det 1      unit vectors  8  b^2 = 1
+     N  8  J [4]           h = Psi[3, 6, 22]   q = -3/2    pair      det 1      unit vectors  8  b^2 = 2
+     N  8  J [4]           h = R[1.2163916611] * Psi[10]   q = 1/2     pair      det 1      unit vectors  8  b^2 = 1
+     N  9  J [5]           h = Psi[3, 6, 8, 24]   q = -6/5    pair      det 25     unit vectors  1  b^2 = 2
+     N  9  J [5]           h = Psi[3, 6, 9, 18]   q = -9/5    pair      det 19     unit vectors  1  b^2 = 2
+     N  9  J [12]          h = Psi[34]   q = -1      pair      det 1      unit vectors  9  b^2 = 3
+     N  9  J [12]          h = Psi[1, 8, 11]   q = 0       pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J [12]          h = R[1.2363179318] * Psi[]   q = 1       not pair  det 1      unit vectors  9  b^2 = 2
+     N 10  J [1, 2, 4]     h = R[1.2562211543] * Psi[]   q = atom2             det 1      unit vectors 10  b^2 = 2
+     N 10  J [1, 2, 4]     h = R[1.2197208590] * Psi[]   q = atom2             det 1      unit vectors 10  b^2 = 2
+     N 10  J [1, 2, 4]     h = R[1.1883681475] * Psi[]   q = atom2             det 1      unit vectors 10  b^2 = 3
+     N 10  J [1, 5]        h = R[1.2612309611] * Psi[6, 14]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 10  J [1, 5]        h = R[1.2363179318] * Psi[6]   q = atom2             det 1      unit vectors  2  b^2 = 2
+tau = 1.2767796740 (degree 22, produced with an exponent >= 2: True): 3 measures
+     N 11  J []            h = Psi[6, 14, 42]   q = -1      pair      det 5      unit vectors  1  b^2 = 3
+     N 11  J []            h = R[1.2026167436] * Psi[14]   q = 1       not pair  det 109    unit vectors  1  b^2 = 2
+     N 12  J [4]           h = Psi[46]   q = -1/2    pair      det 47     unit vectors  1  b^2 = 2
+tau = 1.2806381562 (degree 8, produced with an exponent >= 2: True): 53 measures
+     N  4  J []            h = Psi[18]   q = -1      pair      det 3      unit vectors  2  b^2 = 1
+     N  4  J []            h = Psi[4, 5]   q = -10     pair      det 1      unit vectors  4  b^2 = 2
+     N  4  J []            h = Psi[4, 12]   q = -2      pair      det 1      unit vectors  4  b^2 = 1
+     N  4  J []            h = Psi[3, 10]   q = -3      pair      det 1      unit vectors  4  b^2 = 2
+     N  4  J []            h = Psi[4, 8]   q = -4      pair      det 7      unit vectors  1  b^2 = 2
+     N  4  J []            h = Psi[3, 4, 6]   q = -6      pair      det 3      unit vectors  2  b^2 = 3
+     N  4  J []            h = Psi[1, 3, 4]   q = 0       pair      det 1      unit vectors  4  b^2 = 1
+     N  5  J [2]           h = Psi[30]   q = -1/4    pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J [2]           h = Psi[3, 7]   q = -21/4   pair      det 1      unit vectors  5  b^2 = 3
+     N  5  J [2]           h = Psi[3, 9]   q = -9/4    pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J [6]           h = Psi[4, 14]   q = -2      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J [6]           h = Psi[5, 10]   q = -5      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J [6]           h = Psi[1, 4, 5]   q = 0       pair      det 1      unit vectors  5  b^2 = 1
+     N  6  J [1, 2]        h = R[1.2612309611] * Psi[]   q = atom2             det 1      unit vectors  6  b^2 = 2
+     N  6  J [1, 2]        h = R[1.2163916611] * Psi[]   q = atom2             det 1      unit vectors  6  b^2 = 3
+     N  6  J [1, 2]        h = R[1.1762808182] * Psi[]   q = atom2             det 1      unit vectors  6  b^2 = 2
+     N  6  J [2, 6]        h = Psi[4, 16]   q = -1      pair      det 4      unit vectors  1  b^2 = 2
+     N  6  J [2, 6]        h = Psi[11]   q = -11/4   pair      det 23     unit vectors  1  b^2 = 2
+     N  6  J [2, 6]        h = Psi[5, 9]   q = -15/4   pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [2, 6]        h = Psi[3, 24]   q = -3/4    pair      det 4      unit vectors  1  b^2 = 2
+     N  6  J [2, 6]        h = Psi[5, 7]   q = -35/4   pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [2, 6]        h = R[1.2163916611] * Psi[]   q = 1/4     pair      det 1      unit vectors  6  b^2 = 1
+     N  6  J [2, 6]        h = R[1.1762808182] * Psi[]   q = 1/4     pair      det 1      unit vectors  6  b^2 = 1
+     N  6  J [8]           h = Psi[22]   q = -1/2    pair      det 1      unit vectors  6  b^2 = 1
+     N  6  J [8]           h = Psi[3, 5, 10]   q = -15/2   pair      det 1      unit vectors  6  b^2 = 2
+     N  6  J [8]           h = Psi[3, 4, 6, 12]   q = -3      pair      det 6      unit vectors  1  b^2 = 2
+     N  6  J [8]           h = Psi[3, 6, 18]   q = -3/2    pair      det 9      unit vectors  1  b^2 = 2
+     N  6  J [8]           h = Psi[1, 3, 4, 5]   q = 0       pair      det 4      unit vectors  2  b^2 = 2
+     N  6  J [8]           h = R[1.2303914344] * Psi[]   q = 1/2     pair      det 1      unit vectors  6  b^2 = 1
+     N  7  J [1, 2, 6]     h = R[1.2407264236] * Psi[]   q = atom2             det 7      unit vectors  1  b^2 = 3
+     N  7  J [2, 8]        h = Psi[13]   q = -13/8   pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [2, 8]        h = Psi[3, 7, 12]   q = -21/8   pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [2, 8]        h = Psi[3, 5, 9]   q = -45/8   pair      det 1      unit vectors  7  b^2 = 3
+     N  7  J [2, 8]        h = Psi[5, 30]   q = -5/8    pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [2, 8]        h = R[1.2612309611] * Psi[3]   q = 3/8     pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [2, 8]        h = R[1.1762808182] * Psi[3]   q = 3/8     pair      det 1      unit vectors  7  b^2 = 2
+     N  8  J [1, 2, 3, 6]  h = R[1.2000265239] * Psi[]   q = atom2             det 5      unit vectors  1  b^2 = 2
+     N  8  J [1, 2, 4, 6]  h = R[1.2163916611] * Psi[10]   q = atom2             det 5      unit vectors  1  b^2 = 2
+     N  8  J [1, 2, 8]     h = R[1.2550935167] * Psi[]   q = atom2             det 7      unit vectors  2  b^2 = 2
+     N  8  J [1, 2, 8]     h = R[1.2163916611] * Psi[12]   q = atom2             det 7      unit vectors  2  b^2 = 2
+     N  8  J [2, 6, 8]     h = Psi[3, 5, 15]   q = -15/8   pair      det 62     unit vectors  1  b^2 = 2
+     N  8  J [2, 6, 8]     h = Psi[4, 5, 20]   q = -5/4    pair      det 76     unit vectors  1  b^2 = 2
+     N  8  J [2, 6, 8]     h = Psi[1, 3, 5, 7]   q = 0       pair      det 16     unit vectors  1  b^2 = 2
+     N  8  J [2, 6, 10]    h = Psi[4, 36]   q = -1/2    pair      det 2      unit vectors  1  b^2 = 2
+     N  9  J [1, 2, 4, 8]  h = R[1.2163916611] * Psi[18]   q = atom2             det 63     unit vectors  1  b^2 = 2
+     N  9  J [1, 2, 4, 8]  h = R[1.2612309611] * Psi[3, 10]   q = atom2             det 15     unit vectors  1  b^2 = 2
+     N  9  J [1, 2, 4, 8]  h = R[1.2303914344] * Psi[9]   q = atom2             det 15     unit vectors  1  b^2 = 2
+     N  9  J [1, 2, 6, 8]  h = R[1.2612309611] * Psi[14]   q = atom2             det 14     unit vectors  1  b^2 = 2
+     N  9  J [1, 2, 6, 8]  h = R[1.2407264236] * Psi[12]   q = atom2             det 14     unit vectors  1  b^2 = 2
+     N 10  J [1, 2, 3, 6, 8]  h = R[1.2303914344] * Psi[16]   q = atom2             det 80     unit vectors  1  b^2 = 2
+     N 10  J [1, 2, 3, 6, 8]  h = R[1.2672964425] * Psi[5]   q = atom2             det 5      unit vectors  2  b^2 = 2
+     N 10  J [1, 2, 3, 6, 8]  h = R[1.2527759374] * Psi[]   q = atom2             det 5      unit vectors  2  b^2 = 2
+     N 10  J [1, 2, 4, 6, 8]  h = R[1.1883681475] * Psi[]   q = atom2             det 49     unit vectors  1  b^2 = 2
+tau = 1.2816913715 (degree 26, produced with an exponent >= 2: False): 1 measures
+     N 13  J []            h = R[1.2163916611] * Psi[7, 8, 10]   q = 14/13   not pair  det 187    unit vectors  1  b^2 = 2
+tau = 1.2824955606 (degree 20, produced with an exponent >= 2: True): 10 measures
+     N 10  J []            h = Psi[1, 3, 6, 7, 14]   q = 0       pair      det 13     unit vectors  1  b^2 = 2
+     N 10  J []            h = Psi[1, 3, 5, 6, 8, 10]   q = 0       pair      det 1      unit vectors  2  b^2 = 2
+     N 10  J []            h = R[1.2407264236] * Psi[14]   q = 1       not pair  det 1      unit vectors  2  b^2 = 2
+     N 11  J [2]           h = Psi[8, 40]   q = -1/2    pair      det 802    unit vectors  1  b^2 = 2
+     N 11  J [2]           h = Psi[12, 60]   q = -1/4    pair      det 11     unit vectors  1  b^2 = 2
+     N 11  J [2]           h = Psi[3, 7, 21]   q = -21/4   pair      det 13     unit vectors  2  b^2 = 2
+     N 11  J [2]           h = Psi[3, 6, 48]   q = -3/4    pair      det 3      unit vectors  1  b^2 = 3
+     N 11  J [2]           h = Psi[25]   q = -5/4    pair      det 49     unit vectors  1  b^2 = 2
+     N 11  J [2]           h = R[1.2672964425] * Psi[7]   q = 7/4     not pair  det 13     unit vectors  2  b^2 = 2
+     N 14  J [2, 4, 12]    h = Psi[6, 78]   q = -1/8    pair      det 6      unit vectors  1  b^2 = 2
+tau = 1.2846165509 (degree 18, produced with an exponent >= 2: True): 11 measures
+     N  9  J []            h = Psi[3, 5, 6, 15]   q = -3      pair      det 5      unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[3, 6, 8, 24]   q = -6/5    pair      det 17     unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[3, 6, 9, 18]   q = -9/5    pair      det 19     unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[1, 3, 4, 11]   q = 0       pair      det 5      unit vectors  1  b^2 = 2
+     N 10  J [1]           h = R[1.2806381562] * Psi[6, 15]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 10  J [1]           h = R[1.2407264236] * Psi[6, 12]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 11  J [8]           h = Psi[11, 22]   q = -11/10  pair      det 197    unit vectors  1  b^2 = 2
+     N 11  J [8]           h = R[1.2163916611] * Psi[7, 10]   q = 7/10    not pair  det 7      unit vectors  2  b^2 = 2
+     N 12  J [1, 5]        h = R[1.2407264236] * Psi[6, 30]   q = atom2             det 59     unit vectors  1  b^2 = 2
+     N 14  J [1, 2, 4, 8]  h = R[1.2527759374] * Psi[24]   q = atom2             det 225    unit vectors  1  b^2 = 2
+     N 14  J [1, 5, 8]     h = R[1.2612309611] * Psi[3, 6, 26]   q = atom2             det 39     unit vectors  1  b^2 = 2
+tau = 1.2847468215 (degree 26, produced with an exponent >= 2: True): 6 measures
+     N 13  J []            h = Psi[1, 3, 6, 7, 21]   q = 0       pair      det 13     unit vectors  1  b^2 = 2
+     N 13  J []            h = R[1.2562211543] * Psi[6, 8]   q = 2       not pair  det 461    unit vectors  1  b^2 = 2
+     N 14  J [3]           h = Psi[6, 18, 54]   q = -1/3    pair      det 1802   unit vectors  1  b^2 = 2
+     N 14  J [3]           h = Psi[4, 7, 14, 28]   q = -14/3   pair      det 1      unit vectors  2  b^2 = 2
+     N 14  J [3]           h = R[1.2824955606] * Psi[7]   q = 7/3     not pair  det 1      unit vectors  2  b^2 = 2
+     N 14  J [3]           h = R[1.2672964425] * Psi[7, 14]   q = 7/3     not pair  det 1      unit vectors  2  b^2 = 2
+tau = 1.2850993636 (degree 30, produced with an exponent >= 2: True): 6 measures
+     N 15  J []            h = Psi[4, 5, 6, 10, 20, 30]   q = -10/9   pair      det 3      unit vectors  2  b^2 = 2
+     N 15  J []            h = Psi[3, 5, 6, 10, 15, 30]   q = -5/3    pair      det 93     unit vectors  1  b^2 = 2
+     N 15  J []            h = Psi[5, 10, 50]   q = -5/9    pair      det 199    unit vectors  1  b^2 = 2
+     N 15  J []            h = R[1.2806381562] * Psi[3, 5, 6, 8, 15]   q = 10/3    not pair  det 93     unit vectors  1  b^2 = 2
+     N 15  J []            h = R[1.2806381562] * Psi[4, 5, 6, 8, 20]   q = 20/9    not pair  det 3      unit vectors  1  b^2 = 2
+     N 15  J []            h = R[1.2672964425] * Psi[5, 7, 10]   q = 35/9    not pair  det 3      unit vectors  2  b^2 = 2
+tau = 1.2851215201 (degree 30, produced with an exponent >= 2: True): 3 measures
+     N 16  J [2]           h = R[1.2163916611] * Psi[25]   q = 5/4     not pair  det 49     unit vectors  1  b^2 = 2
+     N 17  J [8]           h = R[1.2612309611] * Psi[3, 6, 10, 14, 16]   q = 3       not pair  det 4      unit vectors  1  b^2 = 2
+     N 18  J [2, 8]        h = Psi[4, 68]   q = -1/4    pair      det 2452   unit vectors  1  b^2 = 2
+tau = 1.2851856707 (degree 30, produced with an exponent >= 2: True): 1 measures
+     N 15  J []            h = R[1.1883681475] * Psi[4, 8, 12]   q = 4/5     not pair  det 67     unit vectors  1  b^2 = 2
+tau = 1.2851967267 (degree 26, produced with an exponent >= 2: True): 3 measures
+     N 13  J []            h = Psi[18, 54]   q = -1      pair      det 1      unit vectors  1  b^2 = 2
+     N 13  J []            h = R[1.2303914344] * Psi[3, 21]   q = 3       not pair  det 122    unit vectors  1  b^2 = 2
+     N 13  J []            h = R[1.2672964425] * Psi[5, 18]   q = 5       not pair  det 1      unit vectors  1  b^2 = 2
+tau = 1.2851991792 (degree 44, produced with an exponent >= 2: False): 0 measures
+tau = 1.2852354362 (degree 30, produced with an exponent >= 2: True): 2 measures
+     N 17  J [10]          h = Psi[6, 22, 66]   q = -1      pair      det 439    unit vectors  2  b^2 = 2
+     N 17  J [10]          h = R[1.2846165509] * Psi[8, 22]   q = 10      not pair  det 439    unit vectors  2  b^2 = 2
+tau = 1.2854090647 (degree 34, produced with an exponent >= 2: True): 2 measures
+     N 17  J []            h = Psi[1, 4, 29]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N 19  J [8]           h = R[1.2407264236] * Psi[3, 6, 12, 48]   q = 3/2     not pair  det 128    unit vectors  1  b^2 = 2
+tau = 1.2863959668 (degree 18, produced with an exponent >= 2: True): 14 measures
+     N  9  J []            h = Psi[1, 4, 5, 8, 10]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N 10  J [2]           h = Psi[4, 8, 12, 24]   q = -1      pair      det 292    unit vectors  1  b^2 = 2
+     N 10  J [2]           h = Psi[4, 12, 36]   q = -1/2    pair      det 794    unit vectors  1  b^2 = 2
+     N 10  J [2]           h = Psi[54]   q = -1/4    pair      det 321    unit vectors  1  b^2 = 2
+     N 10  J [2]           h = Psi[3, 5, 10, 15]   q = -15/4   pair      det 5      unit vectors  2  b^2 = 3
+     N 10  J [2]           h = Psi[4, 8, 12, 16]   q = -2      pair      det 8      unit vectors  2  b^2 = 2
+     N 10  J [2]           h = Psi[27]   q = -3/4    pair      det 1      unit vectors  2  b^2 = 2
+     N 10  J [2]           h = Psi[4, 5, 10, 20]   q = -5/2    pair      det 10     unit vectors  1  b^2 = 3
+     N 10  J [2]           h = Psi[7, 21]   q = -7/4    pair      det 43     unit vectors  1  b^2 = 2
+     N 10  J [2]           h = Psi[1, 7, 11]   q = 0       pair      det 4      unit vectors  1  b^2 = 2
+     N 10  J [2]           h = Psi[1, 3, 4, 7, 9]   q = 0       pair      det 8      unit vectors  2  b^2 = 3
+     N 10  J [2]           h = R[1.2026167436] * Psi[8]   q = 1/2     pair      det 2      unit vectors  3  b^2 = 1
+     N 10  J [2]           h = R[1.2612309611] * Psi[5, 10]   q = 5/4     not pair  det 5      unit vectors  2  b^2 = 2
+     N 10  J [2]           h = R[1.2527759374] * Psi[]   q = 5/4     not pair  det 73     unit vectors  2  b^2 = 2
+tau = 1.2867301820 (degree 26, produced with an exponent >= 2: True): 4 measures
+     N 13  J []            h = Psi[1, 3, 4, 7, 21]   q = 0       pair      det 169    unit vectors  1  b^2 = 2
+     N 13  J []            h = Psi[1, 3, 4, 6, 12, 13]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N 13  J []            h = R[1.2407264236] * Psi[13]   q = 13      not pair  det 1      unit vectors  1  b^2 = 2
+     N 13  J []            h = R[1.2672964425] * Psi[4, 16]   q = 4       not pair  det 19     unit vectors  1  b^2 = 2
+tau = 1.2917414257 (degree 24, produced with an exponent >= 2: True): 8 measures
+     N 12  J []            h = Psi[46]   q = -1/2    pair      det 461    unit vectors  1  b^2 = 2
+     N 12  J []            h = Psi[1, 3, 7, 9, 14]   q = 0       pair      det 2      unit vectors  1  b^2 = 2
+     N 13  J [4]           h = R[1.2303914344] * Psi[3, 6, 9, 10]   q = 9/4     not pair  det 1      unit vectors  1  b^2 = 2
+     N 14  J [1, 2]        h = R[1.2630381399] * Psi[]   q = atom2             det 1      unit vectors  2  b^2 = 3
+     N 14  J [5]           h = Psi[4, 7, 14, 28]   q = -7/5    pair      det 4      unit vectors  1  b^2 = 2
+     N 14  J [5]           h = R[1.2612309611] * Psi[3, 6, 7, 14]   q = 21/10   not pair  det 1      unit vectors  2  b^2 = 2
+     N 15  J [4, 12]       h = Psi[58]   q = -1/4    pair      det 289    unit vectors  1  b^2 = 2
+     N 15  J [4, 12]       h = R[1.2303914344] * Psi[9, 10, 16]   q = 3/2     not pair  det 4      unit vectors  1  b^2 = 2
+tau = 1.2920391060 (degree 20, produced with an exponent >= 2: True): 10 measures
+     N 10  J []            h = Psi[3, 4, 6, 12, 20]   q = -2      pair      det 3      unit vectors  4  b^2 = 2
+     N 10  J []            h = Psi[4, 12, 36]   q = -2/3    pair      det 73     unit vectors  1  b^2 = 2
+     N 10  J []            h = Psi[1, 4, 5, 7, 12]   q = 0       pair      det 3      unit vectors  4  b^2 = 2
+     N 10  J []            h = R[1.2612309611] * Psi[3, 6, 12]   q = 1       not pair  det 3      unit vectors  4  b^2 = 1
+     N 10  J []            h = R[1.2303914344] * Psi[4, 9]   q = 2       not pair  det 3      unit vectors  4  b^2 = 3
+     N 12  J [10]          h = Psi[46]   q = -1/3    pair      det 827    unit vectors  1  b^2 = 2
+     N 12  J [10]          h = Psi[4, 8, 32]   q = -8/3    pair      det 1      unit vectors  4  b^2 = 2
+     N 12  J [10]          h = Psi[1, 3, 4, 6, 7, 8, 12]   q = 0       pair      det 9      unit vectors  1  b^2 = 2
+     N 12  J [10]          h = R[1.2806381562] * Psi[4, 8, 15]   q = 4/3     not pair  det 1      unit vectors  4  b^2 = 2
+     N 12  J [10]          h = R[1.2407264236] * Psi[4, 8, 12]   q = 4/3     not pair  det 1      unit vectors  4  b^2 = 2
+tau = 1.2924186575 (degree 40, produced with an exponent >= 2: False): 0 measures
+tau = 1.2929007217 (degree 46, produced with an exponent >= 2: False): 0 measures
+tau = 1.2934859531 (degree 10, produced with an exponent >= 2: True): 63 measures
+     N  5  J []            h = Psi[20]   q = -1      pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[24]   q = -1      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[8, 10]   q = -2      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[16]   q = -2      pair      det 17     unit vectors  1  b^2 = 2
+     N  5  J []            h = Psi[3, 6, 12]   q = -3      pair      det 15     unit vectors  1  b^2 = 2
+     N  5  J []            h = Psi[3, 14]   q = -3      pair      det 1      unit vectors  5  b^2 = 3
+     N  5  J []            h = Psi[3, 18]   q = -3      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[5, 10]   q = -5      pair      det 11     unit vectors  1  b^2 = 3
+     N  5  J []            h = Psi[3, 4, 12]   q = -6      pair      det 9      unit vectors  1  b^2 = 2
+     N  5  J []            h = Psi[3, 9]   q = -9      pair      det 1      unit vectors  5  b^2 = 2
+     N  5  J []            h = Psi[1, 3, 8]   q = 0       pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[1, 7]   q = 0       pair      det 1      unit vectors  5  b^2 = 1
+     N  5  J []            h = Psi[1, 3, 5]   q = 0       pair      det 11     unit vectors  1  b^2 = 2
+     N  5  J []            h = R[1.2806381562] * Psi[]   q = 1       not pair  det 1      unit vectors  5  b^2 = 2
+     N  6  J [4]           h = Psi[3, 6, 18]   q = -3/2    pair      det 5      unit vectors  2  b^2 = 2
+     N  6  J [6]           h = Psi[22]   q = -1      pair      det 43     unit vectors  1  b^2 = 2
+     N  6  J [6]           h = Psi[4, 20]   q = -2      pair      det 3      unit vectors  4  b^2 = 1
+     N  6  J [6]           h = Psi[4, 8, 10]   q = -4      pair      det 3      unit vectors  4  b^2 = 3
+     N  6  J [6]           h = Psi[1, 3, 4, 8]   q = 0       pair      det 6      unit vectors  1  b^2 = 2
+     N  6  J [6]           h = Psi[1, 4, 7]   q = 0       pair      det 3      unit vectors  4  b^2 = 2
+     N  7  J [2, 6]        h = Psi[36]   q = -1/4    pair      det 3      unit vectors  1  b^2 = 2
+     N  7  J [4, 6]        h = Psi[26]   q = -1/2    pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [4, 6]        h = R[1.2407264236] * Psi[]   q = 1/2     pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [5]           h = Psi[3, 4, 8, 12]   q = -12/5   pair      det 9      unit vectors  2  b^2 = 2
+     N  7  J [5]           h = Psi[13]   q = -13/5   pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [5]           h = Psi[3, 8, 9]   q = -18/5   pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [5]           h = Psi[8, 24]   q = -2/5    pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [5]           h = Psi[3, 6, 30]   q = -3/5    pair      det 25     unit vectors  1  b^2 = 2
+     N  7  J [5]           h = Psi[3, 11]   q = -33/5   pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [5]           h = Psi[7, 14]   q = -7/5    pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [5]           h = Psi[7, 18]   q = -7/5    pair      det 1      unit vectors  7  b^2 = 2
+     N  7  J [5]           h = R[1.2806381562] * Psi[8]   q = 2/5     pair      det 1      unit vectors  7  b^2 = 1
+     N  7  J [5]           h = R[1.1762808182] * Psi[4]   q = 2/5     pair      det 9      unit vectors  2  b^2 = 2
+     N  7  J [5]           h = R[1.2612309611] * Psi[3]   q = 3/5     not pair  det 1      unit vectors  7  b^2 = 1
+     N  7  J [5]           h = R[1.2303914344] * Psi[3]   q = 3/5     not pair  det 1      unit vectors  7  b^2 = 2
+     N  7  J [12]          h = Psi[10, 30]   q = -1      pair      det 5      unit vectors  3  b^2 = 3
+     N  8  J [1, 2, 4]     h = R[1.2000265239] * Psi[]   q = atom2             det 5      unit vectors  4  b^2 = 3
+     N  8  J [1, 2, 6]     h = R[1.2672964425] * Psi[]   q = atom2             det 3      unit vectors  2  b^2 = 3
+     N  8  J [1, 5]        h = R[1.2612309611] * Psi[10]   q = atom2             det 4      unit vectors  2  b^2 = 2
+     N  8  J [1, 5]        h = R[1.2303914344] * Psi[10]   q = atom2             det 4      unit vectors  2  b^2 = 3
+     N  8  J [2, 4, 6]     h = Psi[3, 5, 15]   q = -15/8   pair      det 22     unit vectors  1  b^2 = 2
+     N  8  J [4, 12]       h = Psi[3, 9, 18]   q = -9/2    pair      det 2      unit vectors  1  b^2 = 2
+     N  8  J [4, 12]       h = Psi[1, 3, 11]   q = 0       pair      det 4      unit vectors  2  b^2 = 2
+     N  8  J [5, 6]        h = Psi[4, 8, 16]   q = -8/5    pair      det 51     unit vectors  1  b^2 = 2
+     N  8  J [6, 12]       h = Psi[1, 3, 8, 9]   q = 0       pair      det 4      unit vectors  3  b^2 = 2
+     N  8  J [6, 12]       h = R[1.2612309611] * Psi[10]   q = 1       not pair  det 4      unit vectors  3  b^2 = 2
+     N  9  J [1, 2, 4, 6]  h = R[1.2806381562] * Psi[15]   q = atom2             det 9      unit vectors  2  b^2 = 2
+     N  9  J [1, 2, 4, 6]  h = R[1.2363179318] * Psi[]   q = atom2             det 9      unit vectors  2  b^2 = 2
+     N  9  J [1, 4, 5]     h = R[1.2806381562] * Psi[6, 18]   q = atom2             det 5      unit vectors  1  b^2 = 2
+     N  9  J [3, 6, 12]    h = Psi[5, 10, 20]   q = -5/3    pair      det 11     unit vectors  1  b^2 = 2
+     N  9  J [4, 6, 12]    h = Psi[34]   q = -1/2    pair      det 101    unit vectors  1  b^2 = 2
+     N 10  J [1, 2, 3, 4, 6]  h = R[1.2846165509] * Psi[]   q = atom2             det 5      unit vectors  2  b^2 = 2
+     N 10  J [1, 2, 3, 4, 6]  h = R[1.2527759374] * Psi[]   q = atom2             det 5      unit vectors  2  b^2 = 2
+     N 10  J [1, 2, 5, 6]  h = R[1.1762808182] * Psi[15]   q = atom2             det 27     unit vectors  1  b^2 = 2
+     N 10  J [1, 2, 5, 6]  h = R[1.2163916611] * Psi[8, 12]   q = atom2             det 24     unit vectors  1  b^2 = 2
+     N 10  J [1, 4, 5, 6]  h = R[1.2407264236] * Psi[14]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 10  J [2, 4, 6, 12]  h = Psi[19]   q = -19/8   pair      det 37     unit vectors  1  b^2 = 3
+     N 10  J [4, 5, 12]    h = R[1.2303914344] * Psi[3, 9]   q = 9/10    not pair  det 2      unit vectors  3  b^2 = 2
+     N 11  J [2, 5, 6, 10]  h = Psi[4, 7, 28]   q = -7/10   pair      det 6      unit vectors  1  b^2 = 2
+     N 11  J [4, 5, 6, 12]  h = Psi[11, 22]   q = -11/10  pair      det 43     unit vectors  1  b^2 = 2
+     N 12  J [1, 2, 3, 4, 5, 6]  h = R[1.2163916611] * Psi[7, 18]   q = atom2             det 63     unit vectors  1  b^2 = 2
+     N 14  J [1, 2, 3, 4, 5, 6, 12]  h = R[1.1762808182] * Psi[32]   q = atom2             det 216    unit vectors  1  b^2 = 2
+     N 15  J [1, 2, 4, 5, 6, 10, 12]  h = R[1.2602842368] * Psi[9]   q = atom2             det 75     unit vectors  1  b^2 = 2
+tau = 1.2956753719 (degree 18, produced with an exponent >= 2: True): 22 measures
+     N  9  J []            h = Psi[34]   q = -1      pair      det 103    unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[40]   q = -1      pair      det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = Psi[4, 6, 28]   q = -2      pair      det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = Psi[4, 6, 10, 30]   q = -2      pair      det 1      unit vectors  9  b^2 = 3
+     N  9  J []            h = Psi[3, 6, 10, 24]   q = -3      pair      det 1      unit vectors  9  b^2 = 3
+     N  9  J []            h = Psi[1, 3, 4, 6, 16]   q = 0       pair      det 1      unit vectors  1  b^2 = 2
+     N  9  J []            h = Psi[1, 7, 16]   q = 0       pair      det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = Psi[1, 4, 13]   q = 0       pair      det 79     unit vectors  1  b^2 = 2
+     N  9  J []            h = R[1.2806381562] * Psi[15]   q = 1       not pair  det 1      unit vectors  9  b^2 = 1
+     N  9  J []            h = R[1.2000265239] * Psi[6]   q = 1       not pair  det 47     unit vectors  1  b^2 = 2
+     N  9  J []            h = R[1.2672964425] * Psi[4]   q = 2       not pair  det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = R[1.2612309611] * Psi[4, 10]   q = 2       not pair  det 1      unit vectors  9  b^2 = 2
+     N  9  J []            h = R[1.2407264236] * Psi[3, 6]   q = 3       not pair  det 1      unit vectors  9  b^2 = 3
+     N 11  J [5]           h = Psi[11, 22]   q = -11/5   pair      det 43     unit vectors  1  b^2 = 2
+     N 11  J [5]           h = R[1.2806381562] * Psi[6, 11]   q = 11/5    not pair  det 43     unit vectors  1  b^2 = 2
+     N 11  J [5]           h = R[1.2163916611] * Psi[7, 10]   q = 7/5     not pair  det 28     unit vectors  1  b^2 = 2
+     N 11  J [8]           h = R[1.2407264236] * Psi[3, 6, 12]   q = 3/2     not pair  det 11     unit vectors  1  b^2 = 2
+     N 11  J [12]          h = Psi[8, 40]   q = -2      pair      det 7      unit vectors  3  b^2 = 2
+     N 11  J [12]          h = Psi[1, 19]   q = 0       pair      det 113    unit vectors  1  b^2 = 2
+     N 11  J [12]          h = Psi[1, 7, 8, 16]   q = 0       pair      det 7      unit vectors  3  b^2 = 2
+     N 11  J [12]          h = R[1.2806381562] * Psi[8, 15]   q = 2       not pair  det 7      unit vectors  3  b^2 = 2
+     N 13  J [8, 12]       h = R[1.2920391060] * Psi[10]   q = 3/2     not pair  det 1      unit vectors  5  b^2 = 2
+tau = 1.2962106595 (degree 34, produced with an exponent >= 2: False): 1 measures
+     N 18  J [6]           h = R[1.2672964425] * Psi[4, 38]   q = 2       not pair  det 101    unit vectors  1  b^2 = 2
+tau = 1.2964213651 (degree 22, produced with an exponent >= 2: True): 12 measures
+     N 11  J []            h = Psi[6, 14, 42]   q = -1      pair      det 13     unit vectors  2  b^2 = 2
+     N 11  J []            h = Psi[1, 4, 5, 8, 16]   q = 0       pair      det 5      unit vectors  1  b^2 = 2
+     N 11  J []            h = Psi[1, 3, 4, 5, 6, 8, 12]   q = 0       pair      det 5      unit vectors  1  b^2 = 2
+     N 11  J []            h = R[1.2612309611] * Psi[3, 6, 14]   q = 3       not pair  det 13     unit vectors  2  b^2 = 2
+     N 12  J [2]           h = R[1.2527759374] * Psi[5]   q = 25/4    not pair  det 13     unit vectors  1  b^2 = 3
+     N 13  J [2, 4]        h = R[1.2672964425] * Psi[5, 7]   q = 35/8    not pair  det 3      unit vectors  1  b^2 = 2
+     N 14  J [1, 2, 4]     h = R[1.2867301820] * Psi[]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 14  J [1, 2, 4]     h = R[1.2630381399] * Psi[]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 14  J [1, 2, 4]     h = R[1.2806381562] * Psi[6, 48]   q = atom2             det 9      unit vectors  1  b^2 = 3
+     N 14  J [1, 2, 4]     h = R[1.2612309611] * Psi[60]   q = atom2             det 1      unit vectors  2  b^2 = 2
+     N 14  J [2, 10]       h = R[1.2816913715] * Psi[]   q = 13/4    not pair  det 125    unit vectors  1  b^2 = 2
+     N 15  J [2, 4, 10]    h = Psi[3, 6, 24, 48]   q = -3/8    pair      det 3      unit vectors  1  b^2 = 2
+tau = 1.2968213737 (degree 28, produced with an exponent >= 2: True): 4 measures
+     N 14  J []            h = Psi[4, 20, 60]   q = -2/3    pair      det 41     unit vectors  1  b^2 = 2
+     N 14  J []            h = Psi[4, 16, 48]   q = -4/3    pair      det 79     unit vectors  2  b^2 = 2
+     N 14  J []            h = R[1.2934859531] * Psi[4, 5, 6, 16]   q = 20/3    not pair  det 79     unit vectors  2  b^2 = 2
+     N 16  J [12]          h = R[1.2303914344] * Psi[3, 9, 21]   q = 3       not pair  det 54     unit vectors  1  b^2 = 2
+tau = 1.2984298354 (degree 36, produced with an exponent >= 2: False): 1 measures
+     N 18  J []            h = R[1.2000265239] * Psi[4, 7, 28]   q = 2       not pair  det 7      unit vectors  1  b^2 = 2
+tau = 1.2997448694 (degree 26, produced with an exponent >= 2: True): 4 measures
+     N 13  J []            h = Psi[6, 12, 18, 36]   q = -1      pair      det 1      unit vectors  1  b^2 = 2
+     N 13  J []            h = R[1.2806381562] * Psi[8, 10, 20]   q = 2       not pair  det 1      unit vectors  1  b^2 = 2
+     N 14  J [4]           h = Psi[6, 14, 18, 42]   q = -1/2    pair      det 13     unit vectors  2  b^2 = 2
+     N 14  J [4]           h = R[1.2527759374] * Psi[6, 18]   q = 5/2     not pair  det 13     unit vectors  2  b^2 = 2
+totals: {'measures': 517, 'measures with an atom at 2': 62, 'h has a Salem factor': 153, 'q > 0': 91, '(q > 0) == (h has a Salem factor)': 455, 'pairs': 377, '(q <= 1/2) == pair': 455, "c' == 1/2 - q": 455, 'measures without atom at 2 with q <= 0': 364, "m' >= 5": 11, "(q == 1/2) == (P'(0) > 0)": 455, 'det(z - s_rho g) = (z-1)(z+1)^b z^(N-1) h(z+1/z) checked': 455, 'det of the trace lattice == |Res(p, h)|': 517, 'trace lattices of determinant 1': 217, 'trace lattice isometric to Z^N': 158, 'trace lattice Z^N and pair': 139, 'trace lattice Z^N and h has a Salem factor': 30, 'h_1 integral': 66, "m' = 4": 6, "m' = 3": 21, "m' = 2": 417, 'sigma among the 47': 153, 'sigma among the 41 numbers of the exponents >= 2': 152, 'sigma < tau': 153, 'measures without atom at 2 with q > 1/2': 78, "q > 1/2 and m' = 2": 78, 'measures without atom at 2 with 0 < q <= 1/2': 13, 'h_1 integral and h has a Salem factor: (h, h_1) is a measure for sigma': 15}
+b^2 = s_2 - s_1^2: {1: 66, 2: 396, 3: 55}
+by degree of the Salem number: (numbers, measures, numbers with a measure): {8: (1, 53, 1), 10: (5, 168, 5), 12: (1, 23, 1), 14: (4, 50, 4), 16: (1, 15, 1), 18: (7, 93, 7), 20: (4, 34, 4), 22: (4, 26, 4), 24: (2, 11, 2), 26: (7, 24, 7), 28: (1, 4, 1), 30: (4, 12, 4), 34: (2, 3, 2), 36: (1, 1, 1), 40: (1, 0, 0), 44: (1, 0, 0), 46: (1, 0, 0)}
+one reflection down (tau: the numbers sigma of its measures):
+     1.2000265239: ['1.1883681475']
+     1.2163916611: ['1.1883681475', '1.2000265239']
+     1.2197208590: ['1.2000265239']
+     1.2303914344: ['1.1762808182']
+     1.2326135485: ['1.2163916611']
+     1.2356645803: ['1.1762808182', '1.2163916611', '1.2303914344']
+     1.2363179318: ['1.2163916611', '1.2197208590']
+     1.2375048212: ['1.2303914344']
+     1.2407264236: ['1.1883681475', '1.2000265239', '1.2026167436', '1.2163916611']
+     1.2527759374: ['1.2363179318', '1.2407264236']
+     1.2533306502: ['1.1762808182', '1.2000265239', '1.2303914344']
+     1.2550935167: ['1.2303914344']
+     1.2562211543: ['1.2000265239', '1.2163916611', '1.2303914344', '1.2363179318', '1.2407264236']
+     1.2601035403: ['1.2303914344']
+     1.2602842368: ['1.2163916611']
+     1.2612309611: ['1.1762808182', '1.2026167436', '1.2197208590', '1.2303914344', '1.2363179318', '1.2407264236', '1.2550935167']
+     1.2630381399: ['1.2303914344', '1.2363179318']
+     1.2672964425: ['1.1883681475', '1.2163916611', '1.2197208590', '1.2363179318', '1.2562211543', '1.2612309611']
+     1.2767796740: ['1.2026167436']
+     1.2806381562: ['1.1762808182', '1.1883681475', '1.2000265239', '1.2163916611', '1.2303914344', '1.2407264236', '1.2527759374', '1.2550935167', '1.2612309611', '1.2672964425']
+     1.2816913715: ['1.2163916611']
+     1.2824955606: ['1.2407264236', '1.2672964425']
+     1.2846165509: ['1.2163916611', '1.2407264236', '1.2527759374', '1.2612309611', '1.2806381562']
+     1.2847468215: ['1.2562211543', '1.2672964425', '1.2824955606']
+     1.2850993636: ['1.2672964425', '1.2806381562']
+     1.2851215201: ['1.2163916611', '1.2612309611']
+     1.2851856707: ['1.1883681475']
+     1.2851967267: ['1.2303914344', '1.2672964425']
+     1.2852354362: ['1.2846165509']
+     1.2854090647: ['1.2407264236']
+     1.2863959668: ['1.2026167436', '1.2527759374', '1.2612309611']
+     1.2867301820: ['1.2407264236', '1.2672964425']
+     1.2917414257: ['1.2303914344', '1.2612309611', '1.2630381399']
+     1.2920391060: ['1.2303914344', '1.2407264236', '1.2612309611', '1.2806381562']
+     1.2934859531: ['1.1762808182', '1.2000265239', '1.2163916611', '1.2303914344', '1.2363179318', '1.2407264236', '1.2527759374', '1.2602842368', '1.2612309611', '1.2672964425', '1.2806381562', '1.2846165509']
+     1.2956753719: ['1.2000265239', '1.2163916611', '1.2407264236', '1.2612309611', '1.2672964425', '1.2806381562', '1.2920391060']
+     1.2962106595: ['1.2672964425']
+     1.2964213651: ['1.2527759374', '1.2612309611', '1.2630381399', '1.2672964425', '1.2806381562', '1.2816913715', '1.2867301820']
+     1.2968213737: ['1.2303914344', '1.2934859531']
+     1.2984298354: ['1.2000265239']
+     1.2997448694: ['1.2527759374', '1.2806381562']
+numbers with a measure whose trace lattice is Z^N: [('1.17628', 9), ('1.18837', 9), ('1.20003', 5), ('1.21639', 16), ('1.21972', 9), ('1.23039', 10), ('1.23632', 7), ('1.24073', 6), ('1.25622', 5), ('1.26123', 18), ('1.26730', 9), ('1.28064', 26), ('1.29349', 20), ('1.29568', 9)]
+   EXPECT measures                                                                 ok  (computed 517)
+   EXPECT (q > 0) == (h has a Salem factor), measures without atom at 2            ok  (computed 455)
+   EXPECT (q <= 1/2) == pair                                                       ok  (computed 455)
+   EXPECT c' == 1/2 - q                                                            ok  (computed 455)
+   EXPECT characteristic polynomial of s_rho g (measures with m' >= 2)             ok  (computed 455)
+   EXPECT sigma is one of the 47 known numbers and sigma < tau                     ok  (computed (153, 153))
+   EXPECT det of the trace lattice == |Res(p, h)|                                  ok  (computed 517)
+   EXPECT (q == 1/2) == (P'(0) > 0)                                                ok  (computed 455)
+   EXPECT q > 1/2 implies m' = 2 (observed)                                        ok  (computed 78)
+   EXPECT every measure with an atom at 2 has a Salem factor in h                  ok  (computed 62)
+   EXPECT Lehmer: Coxeter polynomial of E10 = Lehmer's polynomial; the ten interlacers = E10 minus a vertex; number ok  (computed (True, True, 10))
+   EXPECT measures with q <= 0, 0 < q <= 1/2, q > 1/2, an atom at 2                ok  (computed (364, 13, 78, 62))
+   EXPECT trace lattices isometric to Z^N; measures with a Salem factor; of which sigma among the 41 ok  (computed (158, 153, 152))
+   EXPECT the numbers with a trace lattice Z^N are exactly the 14 numbers of McKee and Smyth ok  (computed ['1.17628', '1.18837', '1.20003', '1.21639', '1.21972', '1.23039', '1.23632', '1.24073', '1.25622', '1.26123', '1.26730', '1.28064', '1.29349', '1.29568'])
+ALL CHECKS PASSED

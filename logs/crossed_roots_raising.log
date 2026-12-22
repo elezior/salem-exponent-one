@@ -30,7 +30,7 @@
    enumeration = prediction                                           3443
    base pairs skipped (rank > 22)                                     167
    cases with crossed roots and NO hidden root predicted              13
-   (138 s)
+   (128 s)
    EXPECT enumeration = prediction in all the cases enumerated               ok  (computed 3443)
    EXAMPLE crossed roots but no hidden root: base pair 99, P_0 = [-1, -1, -1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, -1, -2, -1, 1], n = 3, roots (coordinates, <f,f>): [([0, 0, 1, 0, -1, 0, 0, 0, -1, 0, 0, -1, 1, 1, 0, 0, 0, 1, -1, 0], '6')]
    EXAMPLE crossed roots but no hidden root: base pair 99, P_0 = [-1, -1, -1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, -1, -2, -1, 1], n = 9, roots (coordinates, <f,f>): [([0, 0, 1, 0, -1, 0, 0, 0, -1, 0, 0, -1, 1, 1, 0, 0, 0, 1, -1, 0], '6')]
@@ -45,5 +45,5 @@
    EXAMPLE crossed roots but no hidden root: base pair 374, P_0 = [-1, -1, -1, 0, 1, 2, 1, 0, -2, -1, -1, 2, 2, 2, 0, -1, -2, -1, -1, 1], n = 8, roots (coordinates, <f,f>): [([0, -1, 1, 0, 1, 0, 0, 0, 1, 0, 0, -1, 0, -1, 1, 0, 0, 0, 0, 0], '4')]
    EXAMPLE crossed roots but no hidden root: base pair 374, P_0 = [-1, -1, -1, 0, 1, 2, 1, 0, -2, -1, -1, 2, 2, 2, 0, -1, -2, -1, -1, 1], n = 16, roots (coordinates, <f,f>): [([0, -1, 1, 0, 1, 0, 0, 0, 1, 0, 0, -1, 0, -1, 1, 0, 0, 0, 0, 0], '4')]
 raised pairs with crossed roots and no hidden root (predicted): 13
-time: 141 s
+time: 131 s
 ALL CHECKS PASSED

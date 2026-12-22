@@ -1,17 +1,23 @@
 known47                            PASSED   exit 0, comparisons passed 0 of 0, last line: ALL CHECKS PASSED   (0 s)
 exponent_one_checks                PASSED   exit 0, comparisons passed 51 of 51, last line: ALL CHECKS PASSED   (38 s)
 exponent_one_raising               PASSED   exit 0, comparisons passed 27 of 27, last line: ALL CHECKS PASSED   (12 s)
-crossed_roots_raising              PASSED   exit 0, comparisons passed 7 of 7, last line: ALL CHECKS PASSED   (141 s)
+crossed_roots_raising              PASSED   exit 0, comparisons passed 7 of 7, last line: ALL CHECKS PASSED   (132 s)
 no_hidden_root_examples            PASSED   exit 0, comparisons passed 1 of 1, last line: ALL CHECKS PASSED   (12 s)
 moment_measures_lehmer             PASSED   exit 0, comparisons passed 2 of 2, last line: ALL CHECKS PASSED   (0 s)
-moment_measures_all47              PASSED   exit 0, comparisons passed 3 of 3, last line: ALL CHECKS PASSED   (53 s)
+moment_measures_all47              PASSED   exit 0, comparisons passed 3 of 3, last line: ALL CHECKS PASSED   (51 s)
 moment_measures_all47supp_2_3_4_6  PASSED   exit 0, comparisons passed 4 of 4, last line: ALL CHECKS PASSED   (71 s)
-outside_measures_details           PASSED   exit 0, comparisons passed 0 of 0, last line: ALL CHECKS PASSED   (58 s)
+outside_measures_details           PASSED   exit 0, comparisons passed 0 of 0, last line: ALL CHECKS PASSED   (57 s)
 three_numbers_lattices             PASSED   exit 0, comparisons passed 0 of 0, last line: ALL CHECKS PASSED   (0 s)
-comparisons in all: 95
+one_reflection_down                PASSED   exit 0, comparisons passed 4 of 4, last line: ALL CHECKS PASSED   (87 s)
+save_measures_2_3_4_6              PASSED   exit 0, comparisons passed 1 of 1, last line: ALL CHECKS PASSED   (70 s)
+interlacer_analysis_2_3_4_6        PASSED   exit 0, comparisons passed 14 of 14, last line: ALL CHECKS PASSED   (4 s)
+comparisons in all: 114
 long run: moment_measures_all47supp_1_2_3_4_5_6_8_10_12    PASSED   exit 0, comparisons passed 4 of 4
+long run: save_measures_1_2_3_4_5_6_8_10_12                PASSED   exit 0, comparisons passed 1 of 1
 long run: moment_measures_one_1_1_2_5_14_20_30             PASSED   exit 0, measures found 0 (expected 0)
 long run: moment_measures_one_2_1_2_8_9_24_30              PASSED   exit 0, measures found 0 (expected 0)
 long run: moment_measures_one_3_1_8_12_18_30               PASSED   exit 0, measures found 0 (expected 0)
-long runs: 756 s
+long run: interlacer_analysis_1_2_3_4_5_6_8_10_12          PASSED   exit 0, comparisons passed 14 of 14
+long run: expected_counts                                  PASSED   exit 0, comparisons passed 2 of 2
+long runs: 1015 s
 ALL RUNS PASSED

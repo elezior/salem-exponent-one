@@ -29,7 +29,7 @@
 reflections hidden in the lattice of a pair}
 \author{Timothy Alec Salem}
 \address{Independent researcher}
-\date{22 December 2026 (version 2)}
+\date{22 December 2026 (version 3)}
 \subjclass[2020]{11R06, 11H56, 20F55}
 \keywords{Salem numbers, Pisot numbers, Salem's construction, Lehmer's problem, Lorentzian lattices, reflections}
 \dedicatory{To the memory of my great-grandfather Rapha\"el Salem (1898--1963)}
@@ -69,7 +69,18 @@ no exponent at least $2$ produces ($1.281691\ldots$, $1.296210\ldots$ and $1.298
 which violates the inequality. So they are spectral radii of lattice isometries whose axis crosses the mirror
 of a root, and the norm condition of~(1) cannot be dropped, even if one only asks which numbers are obtained.
 Such a measure is always Salem's construction applied to a polynomial with two real roots outside the unit
-circle. This note is a preprint and has not been refereed.
+circle.
+
+Version~3 adds two things. (7)~A measure is the same thing as a monic integer polynomial $h$ whose roots
+separate those of the polynomial $p$ of its atoms (this is in Chen's preprint); here $h$ is identified with
+the characteristic polynomial of the product of the isometry and of the reflection in the root, so that $h$ is a
+product of cyclotomic factors and of at most one Salem factor, of a number smaller than $\tau$, and the sign
+and the size of $h(2)/p(2)$ say whether this number exists and whether the measure is a pair. In particular
+composing with the reflection always lowers the number. (8)~A measure also defines a positive definite integral
+lattice with a symmetric operator. When this lattice is $\Z^N$ the operator is an integer symmetric matrix and
+the published theorem of McKee and Smyth on such matrices applies; among the $47$ numbers this happens exactly
+for the $14$ numbers of their classification, while the exponents at least $2$ give $41$ numbers and the
+measures at least $44$. This note is a preprint and has not been refereed.
 \end{abstract}
 
 \maketitle
@@ -296,6 +307,33 @@ select numbers. For the three other known numbers which no exponent at least $2$
 with the cyclotomic supplements which were tried.
 \end{itemize}
 
+\subsection*{Added in version 3}
+Sections~\ref{sec:interlacer} and~\ref{sec:trace} are new; the earlier statements and their numbers are
+unchanged.
+\begin{itemize}
+\item Theorem~\ref{thm:interlacer}: the interlacer $h$ of a measure ($h/p=\int d\mu/(Y-y)$, a monic integer
+polynomial whose roots separate the atoms; this description of the measures is in \cite{ChenTransverse}) is,
+up to factors $z\pm1$, the characteristic polynomial of $s_\rho g$. So $h$ is a product of polynomials
+$\Psi_i$ and of at most one trace polynomial of a Salem number $\sigma<\tau$, and the number
+$q=h(2)/p(2)$ sorts the measures: $q\le0$, pairs of mass at least $\frac12$, and $s_\rho g$ has spectral radius
+$1$; $0<q\le\frac12$, pairs of mass less than $\frac12$; $q>\frac12$, not pairs; in the last two cases
+$s_\rho g$ has the spectral radius $\sigma$.
+\item Corollary~\ref{cor:down}: composing with the reflection in a crossed root lowers the spectral radius.
+This answers a question of version~2 (Remark~\ref{rem:onestep}) and contains the monotonicity of Salem's
+sequences. Remark~\ref{rem:lehmer} states Lehmer's conjecture for Salem numbers in these terms.
+\item Example~\ref{ex:e10}: the ten measures of Lehmer's number are the ten vertices of the diagram $E_{10}$.
+\item Propositions~\ref{prop:trace} and~\ref{prop:matrices}: the trace lattice of a measure, a positive
+definite integral lattice with a symmetric operator; when it is $\Z^N$, the operator is an integer symmetric
+matrix and the theorem of McKee and Smyth \cite{McKeeSmythISM} gives $\tau\ge\lam$ and $\sigma\ge\lam$.
+\item A computation: the numbers, among the $47$, which have a measure with trace lattice $\Z^N$ are exactly
+the $14$ Salem numbers below $13/10$ of the classification of \cite{McKeeSmythISM}. So there are three nested
+classes, with $14$, $41$ and at least $44$ of the $47$ numbers (Remark~\ref{rem:classes}), and the theorem for
+the exponents at least $2$ is not contained in that of McKee and Smyth.
+\item Remark~\ref{rem:count}, a heuristic: the number of measures without supplement is close to
+$\sqrt{\operatorname{disc}R}/(n-1)!$ ($226.8$ expected, $217$ found, for the $47$ numbers together), and this
+count is far below $1$ for the three numbers for which no measure is known.
+\end{itemize}
+
 \subsection*{What is not proved}
 Theorem~\ref{thm:one} gives a sufficient condition. It does not bound the numbers of the exponent $1$ in
 general, and it cannot: a number produced with an exponent at least $2$ may have representations $(P,1)$
@@ -306,8 +344,10 @@ depend on them, except for the statements of Example~\ref{ex:family} which are m
 Theorem~\ref{thm:known}, on which the inequalities with $\lam$ rest, is a preprint with a chain of earlier
 preprints behind it, none of them refereed; the statement that six of the known numbers below $13/10$ are not
 produced with an exponent at least $2$ rests on the same preprint. The searches of Section~\ref{sec:measures}
-are complete for the supports which are stated, and say nothing on larger cyclotomic supplements. Nothing in
-this note is formalised.
+are complete for the supports which are stated, and say nothing on larger cyclotomic supplements.
+Remark~\ref{rem:count} is a heuristic count, not a statement. Proposition~\ref{prop:matrices}(c) uses the
+theorem of McKee and Smyth \cite{McKeeSmythISM}, which is published; I use its statement and its table of
+values, I have not checked its proof. Nothing in this note is formalised.
 
 I searched arXiv, Zenodo and GitHub (repositories, code, and the pull requests of the project
 \texttt{lefttosolve2/open-math-agents}) on 22 December 2026 for the statements of this note and did not find
@@ -324,7 +364,14 @@ isometry $V$ (Theorem~\ref{thm:one}), and Proposition~\ref{prop:raise}. For vers
 on the same day for the statements of Sections~\ref{sec:structure} and~\ref{sec:measures}; measures with
 integral moments attached to Salem numbers are studied in \cite{Huang} and \cite{ChenTransverse}, and I did
 not find there, or elsewhere, the inequality of Corollary~\ref{cor:measure}, Proposition~\ref{prop:tworoots},
-or the facts of Example~\ref{ex:two}.
+or the facts of Example~\ref{ex:two}. For version~3 the search was repeated once more, on the same day, for
+Sections~\ref{sec:interlacer} and~\ref{sec:trace}. The description of the measures by interlacers is in
+\cite{ChenTransverse}, which also cites the theorem of McKee and Smyth \cite{McKeeSmythISM} and says that it
+concerns another kind of realisation; I did not find the identification of the interlacer with the
+characteristic polynomial of $s_\rho g$, the trichotomy of Theorem~\ref{thm:interlacer}(iv), the trace lattice
+as the link with integer symmetric matrices, or the comparison with the fourteen numbers of
+\cite{McKeeSmythISM}. Continued fractions attached to Salem numbers through interlacing are studied in
+\cite{GVG}; I have not compared them with Remark~\ref{rem:jacobi}.
 
 \section{The objects}\label{sec:recall}
 
@@ -1106,20 +1153,363 @@ Each exceptional number is thus one reflection away from a number of the exponen
 of a pair $(P,2)$ is one reflection away from the number of $(P,1)$; but here the polynomial has two roots
 outside the unit circle. Part of this is forced: in the three cases the number of $zP'-P'^*$ is smaller than
 $\tau$, and all the known Salem numbers below $1.2816$ are produced with an exponent at least $2$ (the list of
-known numbers is complete for the degrees which occur here). I do not know whether the inequality is general.
+known numbers is complete for the degrees which occur here). Version~2 said here that it was not known whether
+the inequality is general. It is, and so is the existence of a root of $zP'-P'^*$ outside the unit circle:
+Theorem~\ref{thm:interlacer} and Corollary~\ref{cor:down}, added in version~3.
 \end{remark}
 
 For the three other numbers, $1.285199\ldots$, $1.292418\ldots$ and $1.292900\ldots$ (degrees $44$, $40$, $46$),
 the search with $J=\{1,2,3,4,5,6,8,10,12\}$ finds no measure. In view of Lemma~\ref{lem:glue} it was run again
 with $J$ made of $1$ and of the indices $j$ with $\varphi(j)\le8$ for which the resultant of $M$ and $\Phi_j$ is
 not $\pm1$: $J=\{1,2,5,14,20,30\}$ for the first number, $\{1,2,8,9,24,30\}$ for the second and
-$\{1,8,12,18,30\}$ for the third. No measure was found. So for these three numbers I know no lattice in which
+$\{1,8,12,18,30\}$ for the third. No measure was found. For version~3 the search was run once more with all
+the cyclotomic polynomials of degree at most $6$, that is $J=\{1,\dots,10,12,14,18\}$; the polynomial $Q$ then
+has the degree $47$, $45$ and $48$, and the search visits $934\,992$, $1\,055\,347$ and $1\,429\,212$ sequences
+of moments: again no measure. So for these three numbers I know no lattice in which
 the axis of an isometry with this spectral radius crosses the mirror of a root; they are the natural test for
 the question of \cite{ChenTransverse} recalled in Remark~\ref{rem:chenquestion}. A larger supplement is not
 excluded.
 
 In all these searches no measure with (3) was found for any of the six numbers, as \cite{SalemExpTwo}
 predicts.
+
+\section{The interlacer of a measure}\label{sec:interlacer}
+
+This section and the next one were added in version~3. Let $\mu$ be a probability measure with finite support
+in $[-2,2]\cup\{y_\tau\}$ which satisfies (1) and (2) of Corollary~\ref{cor:measure}. Let
+$y_1=y_\tau>y_2>\dots>y_N$ be its atoms, $w_i>0$ their masses, and $p=\prod_i(Y-y_i)$, which has integer
+coefficients (proof of Corollary~\ref{cor:measure}); let $(\Lambda_\mu,g,\rho)$ be the triple of that
+corollary, so that $\Lambda_\mu=\Z[g,g^{-1}]\rho$ and $\ip\rho{g^k\rho}=\int D_k\,d\mu$. Put
+\[
+h(Y)=\sum_{i=1}^Nw_i\prod_{j\ne i}(Y-y_j),\qquad\text{so that}\qquad
+\frac{h(Y)}{p(Y)}=\int\frac{d\mu(y)}{Y-y}=\sum_{k\ge0}\frac{s_k}{Y^{k+1}} .
+\]
+I call $h$ the \emph{interlacer} of $\mu$; the word is that of \cite{ChenTransverse}, and part (i) of the
+theorem below is the lemma which opens Section~6 of that preprint (it is proved again here, in a few lines).
+Parts (ii) to (iv) are not there, as far as I can see. For a number $\sigma>1$
+which is a Salem number or a reciprocal quadratic unit, let $R_\sigma$ be its trace polynomial: the monic
+polynomial for which $z^{\deg R_\sigma}R_\sigma(z+1/z)$ is the minimal polynomial of $\sigma$.
+
+\begin{theorem}\label{thm:interlacer}
+\emph{(i)} The polynomial $h$ is monic of degree $N-1$, it has integer coefficients, and its roots
+$\eta_1>\dots>\eta_{N-1}$ separate the atoms:
+$y_1>\eta_1>y_2>\eta_2>\dots>\eta_{N-1}>y_N$. Conversely, let $p$ be a monic polynomial with integer
+coefficients whose roots are simple and lie in $[-2,2]$, except one root $y_\tau>2$, and $h$ a monic polynomial
+with integer coefficients of degree $\deg p-1$ whose roots separate those of $p$ in this way. Then $h$ is the
+interlacer of exactly one measure with \emph{(1)} and \emph{(2)}, and the atoms of this measure are the roots
+of $p$.
+
+\emph{(ii)} Let $\alpha=1$ if $2$ is an atom of $\mu$ and $\alpha=0$ otherwise, and $\beta$ likewise for $-2$.
+Then
+\[
+\det(z-s_\rho g)=(z-1)^{1-\alpha}(z+1)^{1-\beta}\,z^{N-1}h(z+1/z).
+\]
+
+\emph{(iii)} $h=h_0\prod_{i\in I}\Psi_i$, where the indices $i\in I$ are distinct and different from $2$, and
+either $h_0=1$, or $h_0=R_\sigma$ for a number $\sigma$ with $1<\sigma<\tau$ which is a Salem number or a
+reciprocal quadratic unit. In the second case $1\notin I$ and $\sigma$ is the spectral radius of $s_\rho g$; in
+the first case this spectral radius is $1$.
+
+\emph{(iv)} Suppose that $2$ is not an atom of $\mu$ (condition \emph{(b)}), and put
+\[
+q=\int\frac{d\mu(y)}{2-y}=\frac{h(2)}{p(2)} .
+\]
+Then $h_0\ne1$ if and only if $q>0$, and:
+\begin{itemize}
+\item if $q\le0$, $\mu$ is the measure of a pair $(P,m)$, $m\ge2$, whose mass at $1$ is $\frac12-q\ge\frac12$,
+and the spectral radius of $s_\rho g$ is $1$;
+\item if $0<q\le\frac12$, $\mu$ is the measure of a pair, whose mass at $1$ is $\frac12-q<\frac12$, and
+$s_\rho g$ has the spectral radius $\sigma>1$;
+\item if $q>\frac12$, $\mu$ is not the measure of a pair, and $s_\rho g$ has the spectral radius $\sigma>1$.
+\end{itemize}
+\end{theorem}
+
+So a measure which violates the inequality (3) always has a second number $\sigma$ below $\tau$: the isometry
+$s_\rho g$ is hyperbolic. In the cases of Example~\ref{ex:two} this was an observation
+(Remark~\ref{rem:onestep}).
+
+\begin{proof}
+(i) The number $h(y_i)=w_i\prod_{j\ne i}(y_i-y_j)$ has the sign of $(-1)^{i-1}$. So $h$ has a root in each of
+the $N-1$ intervals $(y_{i+1},y_i)$, and these are all its roots; its leading coefficient is $\sum w_i=1$. As
+$p$ is monic with integer coefficients and the moments $s_k$ are integers, the polynomial part $h$ of
+$p(Y)\sum_{k<N}s_kY^{-k-1}$ has integer coefficients. Conversely, given $p$ and $h$, put
+$w_i=h(y_i)/p'(y_i)$. The separation gives $w_i>0$; then $h/p=\sum_iw_i/(Y-y_i)$, $\sum w_i=1$ because $h$ is
+monic, and the coefficients of the expansion of $h/p$ in powers of $1/Y$, which are the moments of the measure
+with the masses $w_i$ at the points $y_i$, are integers because $p$ is monic. This measure satisfies (2)
+because $w_1>0$, and it is determined by $h/p$.
+
+(ii) For $x\in\Lambda_\mu$ we have $s_\rho gx=gx-\ip{gx}\rho\rho$: the map $s_\rho g$ is $g$ minus a map of rank
+one. So, for $|z|>\tau$,
+\[
+\det(z-s_\rho g)=\det(z-g)\,\bigl(1+\ip{g(z-g)^{-1}\rho}{\rho}\bigr)
+=\det(z-g)\,\Bigl(1+\sum_{k\ge1}\ip\rho{g^k\rho}z^{-k}\Bigr).
+\]
+With $y=u+1/u$ and $Y=z+1/z$,
+$\sum_{k\ge1}(u^k+u^{-k})z^{-k}=\frac u{z-u}+\frac1{uz-1}=\frac{zy-2}{z(Y-y)}$ and
+$1+\frac{zy-2}{z(Y-y)}=\frac{z^2-1}{z(Y-y)}$. Integrating against $\mu$,
+\[
+1+\sum_{k\ge1}\ip\rho{g^k\rho}z^{-k}=\frac{z^2-1}z\int\frac{d\mu(y)}{Y-y}=\frac{z^2-1}z\cdot\frac{h(Y)}{p(Y)} .
+\]
+On the other hand $\det(z-g)$ is the polynomial $S^\flat$ of the proof of Corollary~\ref{cor:measure}, and
+$z^Np(z+1/z)=(z-1)^\alpha(z+1)^\beta S^\flat(z)$, because an atom $\pm2$ gives the factor $(z\mp1)^2$ on the
+left and $z\mp1$ in $S^\flat$. The product is the formula of (ii).
+
+(iii) By (i), $-2<\eta_i<2$ for $i\ge2$, and $y_2<\eta_1<y_\tau$ with $y_2\le2$. Let $k$ be a monic irreducible
+factor of $h$, of degree $d$. If all its roots lie in $[-2,2]$, all the roots of the monic integer polynomial
+$z^dk(z+1/z)$ have modulus $1$; by Kronecker's theorem they are roots of unity, and $k=\Psi_i$ for some $i$,
+with $i\ne2$ because $-2$ is not a root of $h$. Otherwise $\eta_1>2$ is a root of $k$ and the other roots of $k$
+lie in $(-2,2)$. Then $z^dk(z+1/z)$ has the roots $\sigma^{\pm1}$, where $\sigma>1$ and
+$\sigma+1/\sigma=\eta_1$, and $2d-2$ roots of modulus $1$. The minimal polynomial of $\sigma$ divides it, and
+its constant term is $\pm1$; so $1/\sigma$ is one of its roots, it is reciprocal, hence of the form
+$z^ek_1(z+1/z)$ with $k_1$ dividing $k$, and $k_1=k$. So $\sigma$ is a Salem number ($d\ge2$) or a reciprocal
+quadratic unit ($d=1$), $k=R_\sigma$, and $\sigma<\tau$ because $\eta_1<y_\tau$. The roots of $h$ are simple,
+so the factors are distinct; and $\Psi_1=Y-2$ can only occur when $\eta_1=2$. The last assertions follow from
+(ii).
+
+(iv) The value of $h/p$ at $Y=2$ is $\int d\mu/(2-y)$. Here $p(2)<0$, because exactly one root of $p$ is larger
+than $2$, and $h(2)$ has the sign of $2-\eta_1$. So $q>0$ if and only if $\eta_1>2$, that is, $h_0\ne1$. By
+Corollary~\ref{cor:measure}, $\mu$ is the measure of a pair if and only if $q\le\frac12$, and the mass of the
+pair at $1$ is then $\frac12-q$.
+\end{proof}
+
+\begin{corollary}[one reflection down]\label{cor:down}
+\emph{(a)} Let $\Lambda$, $g$, $\tau$ be as in Theorem~\ref{thm:dict} and $\rho$ a root of $\Lambda$ which
+satisfies \emph{(a)}. Then the spectral radius of $s_\rho g$ is smaller than $\tau$.
+
+\emph{(b)} Let $(P,m)$, $m\ge2$, produce $\tau_m$, and let $p$, $h$ be the polynomials of its measure. The mass
+of the pair at $1$ is $\frac12-h(2)/p(2)$. It is less than $\frac12$ exactly when $(P,m-1)$ produces a number
+$\tau_{m-1}$; then $h_0=R_{\tau_{m-1}}$, and $\tau_{m-1}<\tau_m$.
+\end{corollary}
+
+\begin{proof}
+(a) Let $M$ be the real span of the vectors $g^k\rho$. It is stable under $g$ and under $s_\rho$, and so is its
+orthogonal, which is positive definite because $M$ contains $u_+$ and $u_-$; on the orthogonal, $s_\rho g=g$
+has eigenvalues of modulus $1$. On $M$ the characteristic polynomial of $s_\rho g$ is given by
+Theorem~\ref{thm:interlacer}(ii), applied to the lattice $\Z[g,g^{-1}]\rho$, and its roots have modulus $1$ or
+are $\sigma^{\pm1}$ with $\sigma<\tau$.
+
+(b) In $\Lambda_{P,m}$, with $g=U$ and $\rho=v_0$, the characteristic polynomial of $s_0U$ is $S_{m-1}$ or
+$(z-1)S_{m-1}$ (Section~\ref{sec:recall}); compare with Theorem~\ref{thm:interlacer}(ii) and (iv).
+\end{proof}
+
+Part (b) contains the monotonicity of Salem's sequences, and for $m=2$ the facts recalled in
+Section~\ref{sec:recall}: the pair $(P,1)$ produces a number exactly when the mass of $(P,2)$ is less than
+$\frac12$, and this number is smaller than that of $(P,2)$. Part (a) answers the question left open in
+Remark~\ref{rem:onestep}. It has a direct proof, which does not use the lattice and holds for every vector
+$\rho$ of positive norm in a real quadratic space of signature $(n,1)$: in the hyperbolic space the axis of $g$
+meets the mirror of $\rho$ in one point $x_0$; if $x$ is the point of the axis such that $x_0$ is the midpoint
+of $x$ and $gx$, then $d(x,s_\rho gx)\le d(x,x_0)+d(x_0,s_\rho gx)=\log\tau$, without equality because $gx$ is
+not in the mirror; and an isometry of spectral radius $\sigma>1$ moves every point by at least $\log\sigma$.
+
+\begin{example}[Lehmer's number and the diagram $E_{10}$]\label{ex:e10}
+The ten measures of Lehmer's number without supplement (the ten pairs of Corollary~\ref{cor:familycount}) have
+$p=R_{\lam}$, of degree $5$, and the interlacers
+\[
+\Psi_{30},\ \ \Psi_{16},\ \ \Psi_5\Psi_8,\ \ \Psi_5\Psi_{10},\ \ \Psi_3\Psi_7,\ \ \Psi_3\Psi_9,\ \
+\Psi_3\Psi_{18},\ \ \Psi_3\Psi_5\Psi_6,\ \ \Psi_3\Psi_4\Psi_{12},\ \ \Psi_1\Psi_3\Psi_5 ,
+\]
+with $q=-1,-2,-10,-5,-21,-9,-3,-15,-6,0$. By Theorem~\ref{thm:interlacer}(ii) the polynomials
+$\det(z-s_\rho g)/(z-1)=(z+1)z^4h(z+1/z)$ are
+$\Phi_2\Phi_{30}$, $\Phi_2\Phi_{16}$, $\Phi_2\Phi_5\Phi_8$, $\Phi_2\Phi_5\Phi_{10}$, $\Phi_2\Phi_3\Phi_7$,
+$\Phi_2\Phi_3\Phi_9$, $\Phi_2\Phi_3\Phi_{18}$, $\Phi_2\Phi_3\Phi_5\Phi_6$, $\Phi_2\Phi_3\Phi_4\Phi_{12}$,
+$\Phi_1^2\Phi_2\Phi_3\Phi_5$. These are the Coxeter polynomials of the ten diagrams obtained from the diagram
+$E_{10}$ by deleting one vertex:
+$E_8+A_1$, $D_9$, $D_5+A_4$, $A_9$, $A_1+A_2+A_6$, $A_8+A_1$, $E_7+A_2$, $A_4+A_5$, $E_6+A_3$, and the affine
+diagram $\widetilde E_8$. This is what one expects: Lehmer's polynomial is the Coxeter polynomial of $E_{10}$
+\cite{McMullenCoxeter}, and if $g$ is a Coxeter element and $\rho$ the simple root of its first reflection,
+$s_\rho g$ is a Coxeter element of the diagram without this vertex. The program compares the two lists of ten
+polynomials.
+\end{example}
+
+\subsection*{The 517 measures}
+For the $517$ measures of Section~\ref{sec:measures} (the $47$ known numbers, supplements among the $\Psi_j$,
+$j\in\{1,2,3,4,5,6,8,10,12\}$) the program \texttt{interlacer\_analysis.py} computes $h$, its factors and $q$, and
+compares them with the pairs: all the statements of Theorem~\ref{thm:interlacer} are confirmed, the identity
+(ii) as an identity of polynomials with $z^{m'-1}P'+\eps'P'^*$. The count is:
+\begin{itemize}
+\item $364$ measures with $q\le0$ (pairs of mass at least $\frac12$; $h$ is a product of polynomials $\Psi_i$);
+\item $13$ measures with $0<q\le\frac12$ (pairs of mass less than $\frac12$);
+\item $78$ measures with $q>\frac12$ (not pairs); for all of them $m'=2$;
+\item $62$ measures with an atom at $2$; for them $h_0\ne1$, because $2<\eta_1$.
+\end{itemize}
+In the $153$ measures with $h_0\ne1$, $\sigma$ is one of the $47$ known numbers; it is one of the $41$ numbers
+produced with an exponent at least $2$ in $152$ cases, and in one case ($\tau=1.296421\ldots$, supplement
+$\Psi_2\Psi_{10}$, $q=\frac{13}4$) it is $1.281691\ldots$ For the three numbers of Example~\ref{ex:two},
+$q=\frac{14}{13}$, $2$ and $2$.
+
+\begin{remark}[the first step of the continued fraction]\label{rem:jacobi}
+Let $N\ge2$. Then $p=(Y-s_1)h-b^2h_1$, where $b^2=s_2-s_1^2$ is a positive integer and $h_1$ is a monic
+polynomial of degree $N-2$ with rational coefficients, whose roots separate those of $h$ (at a root of $h$,
+$h_1=-p/b^2$). If $h_1$ has integer coefficients, for instance if $b^2=1$, and if $h_0\ne1$, then by
+Theorem~\ref{thm:interlacer}(i) the pair $(h,h_1)$ is a measure for $\sigma$: the number $\sigma$ is again the
+spectral radius of a triple with (a). In the lattice, $b^2=1$ means that $(g+g^{-1}-s_1)\rho$ is a root.
+Among the $517$ measures, $b^2$ is $1$, $2$, $3$ for $66$, $396$, $55$ of them; $h_1$ is integral exactly for
+the $66$ measures with $b^2=1$, and this gives a measure for $\sigma$ in $15$ cases.
+\end{remark}
+
+\begin{remark}[Lehmer's problem in these terms]\label{rem:lehmer}
+Every Salem number is produced by a pair $(P,1)$ \cite{BoydDuke,SalemLevel}; then $(P,2)$ produces a number,
+its mass at $1$ is less than $\frac12$, and the number of $(P,1)$ is the spectral radius of $s_0U$
+(Section~\ref{sec:recall}). By Theorem~\ref{thm:interlacer}(iv) the Salem numbers are therefore exactly the
+numbers $\sigma$ of the measures without atom at $2$ with $0<q\le\frac12$ whose $\sigma$ is not a quadratic
+unit. So Lehmer's conjecture for Salem numbers is the following statement: \emph{if a monic integer polynomial
+$h=R_\sigma\prod_{i\in I}\Psi_i$ separates the roots of $p=R_\tau\prod_{j\in J}\Psi_j$, $1\notin J$, and
+$0<h(2)/p(2)\le\frac12$, then $\sigma\ge\lam$.} Theorem~\ref{thm:known} says that $\tau\ge\lam$ whenever
+$h(2)/p(2)\le\frac12$, and Theorem~A of \cite{ChenTransverse}, if its proof is correct, that $\tau\ge\lam$
+for all such $p$ and $h$; the conjecture is about the smaller of the two numbers.
+\end{remark}
+
+\section{The trace lattice, and integer symmetric matrices}\label{sec:trace}
+
+\begin{proposition}[the trace lattice]\label{prop:trace}
+Let $\mu$, $p$, $h$ be as in Section~\ref{sec:interlacer}.
+
+\emph{(a)} The form $\ip{f_1}{f_2}_\mu=\int f_1f_2\,d\mu$ makes $L_\mu=\Z[Y]/(p)$ a positive definite integral
+lattice of rank $N$ and of determinant $|\operatorname{Res}(p,h)|$. Multiplication by $Y$ is a self-adjoint
+endomorphism $T$ of $L_\mu$ with characteristic polynomial $p$; the vector $e=1$ has norm $1$, and
+$L_\mu=\Z[T]e$. The map $f\mapsto f(g+g^{-1})\rho$ is injective from $L_\mu$ to $\Lambda_\mu$ and multiplies
+the form by $2$: so $L_\mu$ is the sublattice $\Z[g+g^{-1}]\rho$ of $\Lambda_\mu$, with half its form.
+
+\emph{(b)} $L_\mu$ is the orthogonal sum of $\Z e$ and of $L'=e^\perp$, and the map
+$T':x\mapsto Tx-\ip{Tx}e_\mu e$ is a self-adjoint endomorphism of $L'$ with characteristic polynomial $h$.
+
+\emph{(c)} Conversely, let $L$ be a positive definite integral lattice, $T$ a self-adjoint endomorphism of
+$L$ with one eigenvalue larger than $2$ and the others in $[-2,2]$, and $e\in L$ a vector of norm $1$ with
+$L=\Z[T]e$. Then the measure $\mu$ with $\ip e{f(T)e}=\int f\,d\mu$ for all polynomials $f$ satisfies
+\emph{(1)} and \emph{(2)}, and $(L,T,e)$ is its trace lattice.
+\end{proposition}
+
+\begin{proof}
+(a) $\int f^2\,d\mu>0$ unless $f$ vanishes at the $N$ atoms, that is, unless $p$ divides $f$; and the numbers
+$\int Y^{i+j}d\mu=s_{i+j}$ are integers. The matrix $(s_{i+j})_{0\le i,j<N}$ is ${}^tVDV$, where $V$ is the
+Vandermonde matrix of the atoms and $D$ the diagonal matrix of the masses; its determinant is
+$\prod_iw_i\prod_{i<j}(y_i-y_j)^2=\prod_i|h(y_i)|=|\operatorname{Res}(p,h)|$, because $w_i=h(y_i)/p'(y_i)$ and
+$\prod_i|p'(y_i)|=\prod_{i<j}(y_i-y_j)^2$. For Laurent polynomials $a$, $b$ one has
+$\ip{a(g)\rho}{b(g)\rho}=\int\bigl(a(u)b(1/u)+a(1/u)b(u)\bigr)d\mu$, where $y=u+1/u$; for $a(z)=f_1(z+1/z)$ and
+$b(z)=f_2(z+1/z)$ this is $2\int f_1f_2\,d\mu$.
+
+(b) For $x\in L_\mu$, $x-\ip xe_\mu e$ is orthogonal to $e$; so $L_\mu=\Z e\perp L'$, and $T'$ is the
+compression of $T$ to $L'$. For a self-adjoint map $T$ of a Euclidean space and a unit vector $e$,
+$\ip e{(Y-T)^{-1}e}=\det(Y-T')/\det(Y-T)$; here the left side is $\int d\mu/(Y-y)=h/p$ and $\det(Y-T)=p$.
+
+(c) The eigenvalues of $T$ are simple because $e$ is cyclic, the measure $\mu$ is carried by them with positive
+masses, $\int d\mu=\ip ee=1$, and its moments $\ip e{T^ke}$ are integers. The map $f\mapsto f(T)e$ identifies
+$L_\mu$ with $L$.
+\end{proof}
+
+The lattice $\Lambda_\mu$ is Lorentzian and even; its vectors of the form $f(g+g^{-1})\rho$, which are fixed
+by the symmetry exchanging $g$ and $g^{-1}$, form a positive definite sublattice, and this is $L_\mu$. A vector
+of norm $1$ of $L_\mu$ is a root of $\Lambda_\mu$ of this form.
+
+For an integer symmetric matrix $A$ of size $d$, McKee and Smyth \cite{McKeeSmythISM} consider the polynomial
+$R_A(z)=z^d\chi_A(z+1/z)$, where $\chi_A$ is the characteristic polynomial, and call its Mahler measure the
+Mahler measure $M(A)$ of $A$. They prove that $M(A)=1$ or $M(A)\ge\lam$ for every integer symmetric matrix
+\cite[Corollary~2]{McKeeSmythISM}, and they find all the values of $M(A)$ below $13/10$ for the matrices which
+are not block sums \cite[Theorem~4 and Table~2]{McKeeSmythISM}: sixteen values, and they note that only $14$
+of the $47$ known Salem numbers below $13/10$ occur. (The numbers of the statements are those of the arXiv
+version.)
+
+\begin{proposition}[integer symmetric matrices]\label{prop:matrices}
+\emph{(a)} Let $A$ be an integer symmetric matrix with a simple eigenvalue $y_\tau>2$ and all its other
+eigenvalues in $[-2,2]$, $v$ an eigenvector for $y_\tau$ and $e_i$ a vector of the canonical basis with
+$v_i\ne0$. Then the measure $\mu$ with $\ip{e_i}{f(A)e_i}=\int f\,d\mu$ satisfies \emph{(1)} and \emph{(2)},
+and its trace lattice is the sublattice $\Z[A]e_i$ of $\Z^d$. So $\tau$ is the spectral radius of a triple
+with \emph{(a)}.
+
+\emph{(b)} The trace lattice $L_\mu$ of a measure is isometric to $\Z^N$ if and only if it contains $2N$
+vectors of norm $1$. Then $T$ is, in an orthonormal basis, an integer symmetric matrix $A$ with
+$R_A(z)=z^Np(z+1/z)$, so that $M(A)=\tau$, and $T'$ is the matrix obtained from $A$ by deleting the row and the
+column of $e$; its Mahler measure is $\sigma$, or $1$ if $h_0=1$.
+
+\emph{(c)} Let $u_1,\dots,u_k$ be pairwise orthogonal vectors of norm $1$ of $L_\mu$. The matrix
+$B=(\ip{u_i}{Tu_j}_\mu)$ is an integer symmetric matrix with at most one eigenvalue larger than $2$ and none
+smaller than $-2$. If it has an eigenvalue larger than $2$, then $\lam\le M(B)\le\tau$ by
+\cite[Corollary~2]{McKeeSmythISM}. In particular, if $L_\mu$ is isometric to $\Z^N$, then $\tau\ge\lam$, and
+$\sigma\ge\lam$ if $h_0\ne1$, by that corollary.
+\end{proposition}
+
+\begin{proof}
+(a) The moments are the integers $(A^k)_{ii}$, the mass at $y_\tau$ is $v_i^2/\ip vv>0$, and $f\mapsto f(A)e_i$
+is an isometry of $L_\mu$ onto $\Z[A]e_i$. Then apply Corollary~\ref{cor:measure}.
+
+(b) Two vectors of norm $1$ of an integral lattice are orthogonal, equal or opposite. So $2N$ vectors of norm
+$1$ contain an orthonormal family of $N$ vectors, which spans a sublattice isometric to $\Z^N$; an integral
+lattice which contains a unimodular lattice of the same rank is equal to it. The vector $e$ is, up to sign, one
+of the vectors of the basis, and $T'$ is the compression of $T$ to the span of the others.
+
+(c) $B$ is the matrix of the compression of $T$ to the span of the $u_i$. By Cauchy's interlacing theorem its
+eigenvalues lie between the smallest and the largest eigenvalue of $T$, and its second eigenvalue is at most
+the second eigenvalue of $T$, which is at most $2$.
+\end{proof}
+
+\subsection*{The fourteen numbers}
+The program \texttt{interlacer\_analysis.py} computes the trace lattices of the $517$ measures (the determinant
+is compared with $|\operatorname{Res}(p,h)|$) and counts their vectors of norm $1$, after an LLL reduction, by
+an enumeration in which every vector is verified exactly. The result: $158$ of the $517$ trace lattices are
+isometric to $\Z^N$. They belong to $14$ of the $47$ numbers:
+\begin{gather*}
+1.176280\ldots,\quad 1.188368\ldots,\quad 1.200026\ldots,\quad 1.216391\ldots,\quad 1.219720\ldots,\\
+1.230391\ldots,\quad 1.236317\ldots,\quad 1.240726\ldots,\quad 1.256221\ldots,\quad 1.261230\ldots,\\
+1.267296\ldots,\quad 1.280638\ldots,\quad 1.293485\ldots,\quad 1.295675\ldots
+\end{gather*}
+\emph{These are exactly the fourteen Salem numbers of \cite[Table~2]{McKeeSmythISM}} (the values of that table,
+given there with five decimals, other than $1.25364$ and $1.28929$, which are not Salem numbers). By
+Proposition~\ref{prop:matrices}(b) and their theorem no other of the $47$ numbers could appear, so this is a
+check of the present computations against a classification obtained in a completely different way; in the
+other direction it shows that each of their fourteen numbers has a measure, with a supplement among the
+$\Psi_j$ above, whose trace lattice is $\Z^N$.
+
+\begin{remark}[three classes of numbers]\label{rem:classes}
+Below $13/10$ there are, among the $47$ known Salem numbers: $14$ Mahler measures of integer symmetric
+matrices \cite{McKeeSmythISM}; $41$ numbers produced by Salem's construction with an exponent at least $2$
+\cite{SalemExpTwo}, among which are these $14$; and at least $44$ numbers which carry a measure
+(Section~\ref{sec:measures}). So Theorem~\ref{thm:known} is not contained in the theorem of McKee and Smyth:
+$27$ of the $41$ numbers are not Mahler measures of integer symmetric matrices. In the terms of this section,
+the theorem of McKee and Smyth treats the measures whose trace lattice is $\Z^N$ (more generally, those which
+come from a basis vector of some integer symmetric matrix), Theorem~\ref{thm:known} the measures with (3) and
+any trace lattice, and Theorem~A of \cite{ChenTransverse} would treat all the measures. I do not know whether
+every Mahler measure of an integer symmetric matrix which is a Salem number is produced with an exponent at
+least $2$; this is so below $13/10$.
+\end{remark}
+
+\begin{remark}[a count of lattice points; heuristic]\label{rem:count}
+The measures whose atoms are exactly the roots $y_1,\dots,y_N$ of $p$ are the vectors $(w_i)$ of the lattice
+dual to $\{(f(y_1),\dots,f(y_N)):f\in\Z[Y]\}$ which lie in the open simplex $w_i>0$, $\sum w_i=1$. This lattice
+has the covolume $\operatorname{disc}(p)^{-1/2}$, and a comparison of volumes suggests that the number of
+these measures is of the order of
+\[
+E(p)=\frac{\sqrt{\operatorname{disc}(p)}}{(N-1)!}\,.
+\]
+This is not a theorem. For $p=R$, the trace polynomial of each of the $47$ known numbers (measures without
+supplement), the sum of the numbers $E(R)$ is $226.8$, and the search of Section~\ref{sec:measures} found $217$
+measures; by degree of the Salem number:
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l|rrrrrrrrr}
+degree & 8 & 10 & 12 & 14 & 16 & 18 & 20 & 22 & 24\\\hline
+numbers & 1 & 5 & 1 & 4 & 1 & 7 & 4 & 4 & 2\\
+sum of $E(R)$ & 7.4 & 47.0 & 6.4 & 39.7 & 8.5 & 49.1 & 17.8 & 17.7 & 8.0\\
+measures found & 7 & 53 & 6 & 22 & 10 & 55 & 17 & 14 & 3
+\end{tabular}
+
+\smallskip
+\begin{tabular}{l|rrrrrrrr}
+degree & 26 & 28 & 30 & 34 & 36 & 40 & 44 & 46\\\hline
+numbers & 7 & 1 & 4 & 2 & 1 & 1 & 1 & 1\\
+sum of $E(R)$ & 17.3 & 2.5 & 4.2 & 0.9 & 0.2 & 0.02 & 0.03 & 0.004\\
+measures found & 18 & 3 & 7 & 1 & 1 & 0 & 0 & 0
+\end{tabular}
+\end{center}
+For the three numbers of degrees $40$, $44$, $46$ for which no measure is known, $E(R)$ is $0.018$, $0.029$
+and $0.004$. With supplements the same count is too large (for the supplements of Section~\ref{sec:measures} it
+gives $2283$ against the $517$ measures found), as Lemma~\ref{lem:glue} lets one expect: the factors of $p$
+have to be glued. Even so, the sum of $E(p)$ over all the products $p$ of $R$ and of distinct polynomials
+among the $18$ polynomials $\Psi_j$ of degree at most $4$ is only $0.057$, $0.058$ and $0.006$ for these three
+numbers. So a measure for one of them, with a small supplement, would be an accident; a measure with a large
+supplement would have to come from some structure, as the measures of the pairs $(P,m)$ with $m$ large do. I
+do not know whether there is one. If there is none, the question of \cite{ChenTransverse} recalled in
+Remark~\ref{rem:chenquestion} has a negative answer, and these numbers are out of reach of Theorem~A of that
+preprint as well as of Theorem~\ref{thm:known}.
+\end{remark}
 
 \subsection*{Acknowledgements} The computations and the writing were carried out with the assistance of an AI
 system (Claude, Anthropic), under my direction; I take responsibility for the content. The work has not been
@@ -1131,14 +1521,20 @@ refereed. Code, data and logs: \url{\thisrepo}. \thisdoi
 preprint, Zenodo (19 December 2026), doi:10.5281/zenodo.25412357.
 \bibitem{FGR} V. Flammang, M. Grandcolas and G. Rhin, \emph{Small Salem numbers}, in: Number Theory in Progress,
 Vol.~1, de Gruyter, 1999, 165--168.
+\bibitem{GVG} C. Guichard and J.-L. Verger-Gaugry, \emph{On Salem numbers, expansive polynomials and Stieltjes
+continued fractions}, arXiv:1402.6681 (2014).
 \bibitem{Huang} Z. Huang, \emph{Integral moments and the degree of Salem trace representations}, preprint,
 Zenodo (2026), doi:10.5281/zenodo.25201628.
 \bibitem{KreinNudelman} M. G. Kre\u{\i}n and A. A. Nudel'man, \emph{The Markov moment problem and extremal
 problems}, Transl. Math. Monographs \textbf{50}, Amer. Math. Soc., 1977.
 \bibitem{Lehmer} D. H. Lehmer, \emph{Factorization of certain cyclotomic functions}, Ann. of Math. (2)
 \textbf{34} (1933), 461--479.
+\bibitem{McKeeSmythISM} J. McKee and C. Smyth, \emph{Integer symmetric matrices of small spectral radius and
+small Mahler measure}, Int. Math. Res. Not. IMRN \textbf{2012}, no.~1, 102--136; arXiv:0907.0371.
 \bibitem{MSInter} J. McKee and C. Smyth, \emph{Salem numbers and Pisot numbers via interlacing}, Canad. J.
 Math. \textbf{64} (2012), 345--367.
+\bibitem{McMullenCoxeter} C. T. McMullen, \emph{Coxeter groups, Salem numbers and the Hilbert metric}, Publ.
+Math. Inst. Hautes \'Etudes Sci. \textbf{95} (2002), 151--183.
 \bibitem{MossinghoffList} M. J. Mossinghoff, \emph{Small Salem numbers}, list on a web page (last modified
 5 June 2009), copy of 23 February 2021 in the Internet Archive.
 \bibitem{MRW} M. J. Mossinghoff, G. Rhin and Q. Wu, \emph{Minimal Mahler measures}, Experiment. Math.

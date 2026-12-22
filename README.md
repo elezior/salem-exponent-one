@@ -1,9 +1,9 @@
 # Salem's construction with exponent one: reflections hidden in the lattice of a pair
 
-Preprint, **version 2 of 22 December 2026**, **not refereed**. This repository:
+Preprint, **version 3 of 22 December 2026**, **not refereed**. This repository:
 https://github.com/elezior/salem-exponent-one .
 Zenodo, all versions: [doi:10.5281/zenodo.25514173](https://doi.org/10.5281/zenodo.25514173) (version 1:
-doi:10.5281/zenodo.25514174; version 2: doi:10.5281/zenodo.25515964).
+doi:10.5281/zenodo.25514174; version 2: doi:10.5281/zenodo.25515964; version 3: doi:10.5281/zenodo.25520832).
 
 Author: Timothy Alec Salem (independent researcher). Written with the assistance of an AI system (Claude,
 Anthropic), under the author's direction.
@@ -79,13 +79,48 @@ polynomials `z^m P(z) ± P*(z)`.
      cyclotomic polynomials of degree at most 4, nor with the supplements of small degree which are tied to the
      number by a resultant (Lemma 21).
 
-## Addendum of 22 December 2026 (after version 2)
+## What version 3 adds
 
-File `ADDENDUM_2026-12-22.md` (in this repository only, not in the Zenodo record of version 2). Remark 23 says
-"I do not know whether the inequality is general". It is: if the axis of an isometry `g` crosses the mirror of
-a vector `rho` of positive norm, the spectral radius of `s_rho g` is smaller than that of `g` (a triangle
-inequality in hyperbolic space). The addendum also records what was computed for the 49 measures which violate
-the inequality (program `code/one_reflection_down.py`, log `logs/addendum/one_reflection_down.log`).
+9. **Theorem 24 (the interlacer).** A measure with atoms `y_1 > ... > y_N` (the roots of `p`) is the same thing
+   as a monic integer polynomial `h` of degree `N - 1` whose roots separate the atoms (`h/p` is the Stieltjes
+   transform of the measure; this description is in S. Chen's preprint). New here: up to factors `z - 1` and
+   `z + 1`, `z^(N-1) h(z + 1/z)` **is the characteristic polynomial of `s_rho g`**, the product of the isometry
+   and of the reflection in the root. So `h` is a product of cyclotomic factors and of at most one Salem
+   factor, of a number `sigma < tau`; and the number `q = h(2)/p(2)` sorts the measures:
+   `q <= 0`: a pair of mass at least 1/2, and `s_rho g` has spectral radius 1;
+   `0 < q <= 1/2`: a pair of mass less than 1/2; `q > 1/2`: not a pair; in the last two cases `s_rho g` has
+   the spectral radius `sigma`.
+   **Corollary 25:** composing with the reflection in a crossed root always lowers the spectral radius (this
+   was the addendum of version 2; it contains the monotonicity of Salem's sequences).
+   **Example 26:** the ten measures of Lehmer's number are the ten vertices of the diagram `E10`.
+   **Remark 28:** Lehmer's conjecture for Salem numbers, in these terms, is a statement about the *smaller*
+   number `sigma` of the measures with `0 < q <= 1/2`.
+10. **Propositions 29 and 30 (the trace lattice).** A measure defines a positive definite integral lattice
+    `Z[Y]/(p)` with the form `∫ f g dmu`, on which multiplication by `Y` is a symmetric operator. When this
+    lattice is `Z^N`, the operator is an integer symmetric matrix, and the published theorem of McKee and Smyth
+    (Int. Math. Res. Not. 2012, arXiv:0907.0371: the Mahler measure of an integer symmetric matrix is 1 or at
+    least Lehmer's number) applies to `tau` and to `sigma`.
+    **Computed:** among the 47 known Salem numbers below 1.3, those which have a measure with trace lattice
+    `Z^N` are exactly the 14 Salem numbers of the classification of McKee and Smyth. So below 1.3 there are
+    three nested classes: 14 numbers (integer symmetric matrices), 41 numbers (Salem's construction with an
+    exponent at least 2), at least 44 numbers (measures). The theorem for the exponents at least 2 is therefore
+    not contained in that of McKee and Smyth.
+11. **Remark 32 (a heuristic, not a theorem).** The number of measures without supplement is close to
+    `sqrt(disc R)/(n-1)!` (a volume divided by a covolume): 226.8 expected and 217 found for the 47 numbers
+    together. For the three numbers for which no measure is known this count is 0.018, 0.029 and 0.004.
+12. **A larger search for these three numbers** (degrees 44, 40, 46): with all the cyclotomic polynomials of
+    degree at most 6 as possible supplements (support of 47, 45 and 48 points) there is still no measure. These
+    three runs are not in `run_all.py` (35 to 65 minutes each):
+    `python moment_measures.py one <i> 1,2,3,4,5,6,7,8,9,10,12,14,18` for `i = 1, 2, 3`; their logs are in
+    `logs/long_runs/`.
+
+## Addendum of 22 December 2026 (after version 2; now contained in version 3)
+
+File `ADDENDUM_2026-12-22.md`: the first proof that composing with the reflection lowers the spectral radius
+(a triangle inequality in hyperbolic space), written between versions 2 and 3. Version 3 contains it
+(Corollary 25, with a second proof) and proves what the addendum listed as an observation (that `s_rho g` has
+an eigenvalue outside the unit circle when the measure violates the inequality). Program
+`code/one_reflection_down.py`, log `logs/addendum/one_reflection_down.log`.
 
 ## What is not proved
 
@@ -106,16 +141,17 @@ the inequality (program `code/one_reflection_down.py`, log `logs/addendum/one_re
 Python 3 with `numpy` and `python-flint`.
 
     cd code
-    python run_all.py            (about twelve minutes)
-    python run_all.py --long     (also the four long searches with supplements, in parallel, one of them on many
-                                  cores; about twenty minutes more on a machine with 28 threads)
+    python run_all.py            (about twenty minutes)
+    python run_all.py --long     (also the long searches with supplements, five in parallel, two of them on
+                                  many cores, then two analyses; about half an hour more on a machine with 28
+                                  threads)
 
 Logs are written to `logs/` and `logs/long_runs/`. The logs of this repository are those of one run with
-`--long` (22 December 2026): `logs/status_long.txt` lists the ten standard runs (95 comparisons) and the four
-long ones, and ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the value computed
-(lines `EXPECT`). `logs/long_runs/` also holds the logs of six earlier runs
+`--long` (22 December 2026, version 3): `logs/status_long.txt` lists the standard runs and the long ones, and
+ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the value computed (lines
+`EXPECT`). `logs/long_runs/` also holds the logs of six earlier runs
 `moment_measures.py one <i> 1,2,3,4,5,6,8,10,12` (the six numbers one at a time, same program); the run on the
-47 numbers now contains them.
+47 numbers contains them.
 
 - `known47.py` — the 47 known Salem numbers below 1.3 (rows in `out/known47_rows.json`, copied from
   M. J. Mossinghoff's list "Small Salem numbers", web page last modified 5 June 2009, copy of 23 February 2021
@@ -135,6 +171,14 @@ long ones, and ends with `ALL RUNS PASSED`. Every count quoted in the note is co
   three numbers of Example 22.
 - `three_numbers_lattices.py` — the lattices of the three numbers of Example 22 built directly from the
   polynomials `P'` (even, signature (r-1, 1), isometry, norm of `f`), without the search.
+- `save_measures.py <j,j,...> <processes>` — the same search as `moment_measures.py`, saving the measures
+  themselves (support polynomial and moments) in `out/measures47_<j_j_...>.json`.
+- `interlacer_analysis.py <file>` (version 3) — for every saved measure: the interlacer `h`, its factors, `q`,
+  the characteristic polynomial of `s_rho g` (Theorem 24), the trace lattice, its determinant and its vectors
+  of norm 1 (Propositions 29 and 30); the ten interlacers of Lehmer's number against the diagram `E10`; the
+  numbers with a trace lattice `Z^N` against the fourteen numbers of McKee and Smyth.
+- `expected_counts.py` (version 3) — the heuristic count of Remark 32 against the measures found.
+- `one_reflection_down.py` — Corollary 25 on data (the program of the addendum).
 - `hidden_roots_axis.py`, `views_lib.py`, `lattice_view.py`, `reduction.py`, `two_exponents.py`, `salem_m.py`,
   `check_levels_of_powers.py` — modules (the last six are those of the repository
   https://github.com/elezior/salem-exponent-two, unchanged).
@@ -144,9 +188,10 @@ long ones, and ends with `ALL RUNS PASSED`. Every count quoted in the note is co
 
 ## Files
 
-- `salem_exponent_one.pdf`, `salem_exponent_one.tex` — the note, version 2.
+- `salem_exponent_one.pdf`, `salem_exponent_one.tex` — the note, version 3 (25 pages).
 - `code/`, `logs/` — programs, data and logs.
-- Version 1 is the commit 11cfc5f of this repository and the Zenodo record 25514174.
+- Version 1 is the commit 11cfc5f of this repository and the Zenodo record 25514174; version 2 is the commit
+  4491075 and the Zenodo record 25515964.
 
 ## Licence
 
