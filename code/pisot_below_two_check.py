@@ -30,7 +30,7 @@ CYCLO = {tuple(int(x) for x in fmpz_poly.cyclotomic(k).coeffs()) for k in range(
 
 def expect(label, got, want):
     ok = (got == want)
-    print('   EXPECT %-84s %s  (got %s)' % (label, 'ok' if ok else 'FAILED', got))
+    print('   EXPECT %-84s %s  (computed %s)' % (label, 'ok' if ok else 'FAILED, expected %s' % (want,), got))
     if not ok:
         FAILS.append(label)
 
@@ -147,6 +147,7 @@ def main():
     expect('(2) z P - eps P* has a real root larger than theta: all', tot['other_sign'], n)
     print('       smallest tau_1: %.10f (equal to Lehmer\'s number for %d polynomials); largest index of the first zero: %d' % (min_tau, tot['eq_lehmer'], max_zero))
     print('ALL CHECKS PASSED' if not FAILS else 'FAILED: %s' % FAILS)
+    sys.exit(0 if not FAILS else 1)
 
 
 if __name__ == '__main__':

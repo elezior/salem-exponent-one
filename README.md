@@ -1,9 +1,10 @@
 # Salem's construction with exponent one: reflections hidden in the lattice of a pair
 
-Preprint, **version 3 of 22 December 2026**, **not refereed**. This repository:
+Preprint, **version 4 of 22 December 2026**, **not refereed**. This repository:
 https://github.com/elezior/salem-exponent-one .
 Zenodo, all versions: [doi:10.5281/zenodo.25514173](https://doi.org/10.5281/zenodo.25514173) (version 1:
-doi:10.5281/zenodo.25514174; version 2: doi:10.5281/zenodo.25515964; version 3: doi:10.5281/zenodo.25520832).
+doi:10.5281/zenodo.25514174; version 2: doi:10.5281/zenodo.25515964; version 3: doi:10.5281/zenodo.25520832; version 4:
+doi:10.5281/zenodo.25525497).
 
 Author: Timothy Alec Salem (independent researcher). Written with the assistance of an AI system (Claude,
 Anthropic), under the author's direction.
@@ -16,9 +17,10 @@ polynomials `z^m P(z) ± P*(z)`.
 - For `m >= 2` these roots are at least Lehmer's number 1.17628... This was **first announced by S. Chen**
   (doi:10.5281/zenodo.25412357, 19 December 2026) and proved independently in doi:10.5281/zenodo.25512688
   (22 December 2026). Both are preprints, not refereed.
-- For `m = 1` one gets every Salem number (Boyd 1977), and nothing of the kind is known: this is Lehmer's problem
-  for Salem numbers. **This note does not solve it.** It gives a criterion which settles some pairs `(P, 1)`,
-  and it shows exactly where the criterion stops.
+- For `m = 1` one gets every Salem number (Boyd 1977), and nothing of the kind is known in general: this is
+  Lehmer's problem for Salem numbers. **This note does not solve it.** It gives a criterion which settles some
+  pairs `(P, 1)`, it shows exactly where the criterion stops, and (version 4) it settles `m = 1` for all the
+  Pisot numbers smaller than 2, by a reduction to the exponents at least 2.
 
 ## What is proved (version 1)
 
@@ -114,6 +116,20 @@ polynomials `z^m P(z) ± P*(z)`.
     `python moment_measures.py one <i> 1,2,3,4,5,6,7,8,9,10,12,14,18` for `i = 1, 2, 3`; their logs are in
     `logs/long_runs/`.
 
+## What version 4 adds
+
+13. **Section 12: the exponent 1 for the Pisot numbers below 2.** Let `(P, 1)` produce `tau_1`, let `theta`
+    be the Pisot number of `P`, `w = 1 + |P(0)|` the level and `f_n` the coefficients of the function of the
+    pair. **Lemma 33:** `tau_1 < theta` and `sum |f_n| theta^(-n) = 1`. **Theorem 34:** if no `f_n`, `n >= 2`,
+    vanishes, then `theta > theta_w = (w + sqrt(w^2 - 4w + 8))/2 >= 2`; if `theta <= theta_w` a coefficient
+    vanishes, so the number is also produced with an exponent at least 2 (Corollary 5) and is at least Lehmer's
+    number. **Corollary 35:** for a Pisot number smaller than 2 the polynomials `z^m P +- P*` have no root in
+    `(1, lambda_L)`, for every `m >= 1`. For `m = 1` this is a reduction to Theorem 1 (S. Chen;
+    doi:10.5281/zenodo.25512688), not an independent proof of the inequality. **Proposition 36:**
+    `theta - (w - 1)/theta <= w + tau_1 + 1/tau_1`. **Remark 37:** above 2 the question is open, and it is
+    again a question at Lehmer's number exactly: Lehmer's number is produced by 121 pairs `(P, 1)` with
+    `|P(0)| = 1` and no vanishing coefficient (a count by program; its completeness is not proved).
+
 ## Addendum of 22 December 2026 (after version 2; now contained in version 3)
 
 File `ADDENDUM_2026-12-22.md`: the first proof that composing with the reflection lowers the spectral radius
@@ -122,7 +138,7 @@ File `ADDENDUM_2026-12-22.md`: the first proof that composing with the reflectio
 an eigenvalue outside the unit circle when the measure violates the inequality). Program
 `code/one_reflection_down.py`, log `logs/addendum/one_reflection_down.log`.
 
-## Addendum of 22 December 2026, evening (after version 3; not in the Zenodo record of version 3)
+## Addendum of 22 December 2026, evening (after version 3; now contained in version 4)
 
 File `ADDENDUM_2026-12-22_evening.md`: **the exponent 1 for the Pisot numbers below 2.** If `(P, 1)` produces
 `tau_1` and `theta` is the Pisot number of `P`, then `sum |f_n(P,1)| theta^(-n) = 1` (Lemma A). So a pair
@@ -134,11 +150,12 @@ Theorem 1 (Corollary C: no number in `(1, lambda_L)` for any exponent and either
 than 2 stays open; Lehmer's number itself is produced there by 121 pairs `(P, 1)` without vanishing coefficient
 (with `S_1 = L` or `(z - 1)L`). Programs `code/theta_window_check.py`, `code/pisot_below_two_check.py`,
 `code/level2_probe.py`, `code/typeC_scan.py` (which produced `code/out/typeC_scan.json`); logs in
-`logs/addendum_evening/`.
+`logs/addendum_evening/`. Version 4 contains it as Section 12 (Lemma A = Lemma 33, Theorem B = Theorem 34,
+Corollary C = Corollary 35, Proposition D = Proposition 36).
 
 ## What is not proved
 
-- Nothing bounds the exponent 1 in general. The criterion is sufficient only. A number of the exponents
+- Nothing bounds the exponent 1 in general (Section 12 treats only the Pisot numbers smaller than 2). The criterion is sufficient only. A number of the exponents
   `>= 2` can have representations `(P, 1)` without hidden root (2431 of the 2975 pairs of the test family;
   the `P_k` above; Example 18), and a Salem number which is not given by an exponent `>= 2` has no hidden root
   at all.
@@ -148,6 +165,8 @@ than 2 stays open; Lehmer's number itself is produced there by 121 pairs `(P, 1)
   here and it is not used. If it is correct, it applies to the three numbers of Example 22, to which nothing
   proved here applies.
 - The searches with supplements cover the supplements stated, not all of them.
+- For Section 12 I have not gone through the printed literature on Pisot numbers; a statement like Corollary
+  35 for `m = 1` could exist there in another form. Its conclusion depends on a theorem of December 2026.
 - Nothing here is formalised (no Lean file).
 
 ## The programs
@@ -161,7 +180,7 @@ Python 3 with `numpy` and `python-flint`.
                                   threads)
 
 Logs are written to `logs/` and `logs/long_runs/`. The logs of this repository are those of one run with
-`--long` (22 December 2026, version 3): `logs/status_long.txt` lists the standard runs and the long ones, and
+`--long` (22 December 2026, version 4): `logs/status_long.txt` lists the standard runs and the long ones, and
 ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the value computed (lines
 `EXPECT`). `logs/long_runs/` also holds the logs of six earlier runs
 `moment_measures.py one <i> 1,2,3,4,5,6,8,10,12` (the six numbers one at a time, same program); the run on the
@@ -193,6 +212,14 @@ ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the
   numbers with a trace lattice `Z^N` against the fourteen numbers of McKee and Smyth.
 - `expected_counts.py` (version 3) — the heuristic count of Remark 32 against the measures found.
 - `one_reflection_down.py` — Corollary 25 on data (the program of the addendum).
+- `theta_window_check.py` (version 4) — Lemma 33, Theorem 34 and Proposition 36 on the 5491 pairs `(P, 1)` of
+  `out/typeC_scan.json` (exact power series), and the example of Remark 37.
+- `pisot_below_two_check.py` (version 4) — Corollary 35 by brute force on 256 Pisot polynomials with
+  `theta < 2` (cyclotomic factors removed exactly).
+- `level2_probe.py <supplement or -> <degree>` (version 4) — the pairs `(P, 1)` with `|P(0)| = 1` of the known
+  numbers of small degree, found as measures of total mass 2; each `P` is rebuilt and tested (Remark 37).
+- `typeC_scan.py` — the scan of 18 December 2026 which produced `out/typeC_scan.json` (not run by
+  `run_all.py`).
 - `hidden_roots_axis.py`, `views_lib.py`, `lattice_view.py`, `reduction.py`, `two_exponents.py`, `salem_m.py`,
   `check_levels_of_powers.py` — modules (the last six are those of the repository
   https://github.com/elezior/salem-exponent-two, unchanged).
@@ -202,10 +229,10 @@ ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the
 
 ## Files
 
-- `salem_exponent_one.pdf`, `salem_exponent_one.tex` — the note, version 3 (25 pages).
+- `salem_exponent_one.pdf`, `salem_exponent_one.tex` — the note, version 4 (28 pages).
 - `code/`, `logs/` — programs, data and logs.
 - Version 1 is the commit 11cfc5f of this repository and the Zenodo record 25514174; version 2 is the commit
-  4491075 and the Zenodo record 25515964.
+  4491075 and the Zenodo record 25515964; version 3 is the commit b5c4e7c and the Zenodo record 25520832.
 
 ## Licence
 

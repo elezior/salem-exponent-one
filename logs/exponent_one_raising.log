@@ -1,5 +1,5 @@
 === Part A: raising of known pairs of level one, n = 2..6
-   base pairs: 75, cases (base pair, n) with c_0 >= 1/2 - 1/(2n): 370   (8 s)
+   base pairs: 75, cases (base pair, n) with c_0 >= 1/2 - 1/(2n): 370   (13 s)
    cases                                                                                    370
    (a) pair (P, 1) with |P(0)| = 1, P a Pisot polynomial, same number (exact)               370
    (a) coefficients f_j(P,1) = f0_j - [n does not divide j]                                 370
@@ -131,5 +131,5 @@
    n <= 200 with |Res(L, z^n - 1)| = 1: [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 17, 18, 21, 23, 27, 29, 34, 37, 47, 63, 65, 74]
    |Res(L, z^n - 1)| for n = 1..24: [1, 1, 1, 9, 1, 1, 1, 9, 1, 1, 1, 81, 1, 169, 841, 9, 1, 1, 1369, 9, 1, 529, 1, 81]
    n = 10: h = [2, 1, -3, -1, 1, -2, -2, 1, 2, 0, -2, -1, 3, 1, -1, 2, 2, -1, -2]
-time: 12 s
+time: 19 s
 ALL CHECKS PASSED

@@ -89,6 +89,8 @@ def main():
     known = json.load(open(os.path.join(HERE, 'out', 'known47.json')))
     print('measures of total mass %d with integral moments; supplement indices %s; Salem numbers of degree <= %d' % (W, list(I), maxdeg))
     smallest_necklace = None
+    table = []
+    bad_total = 0
     for kn in known:
         if kn['deg'] > maxdeg:
             continue
@@ -134,11 +136,26 @@ def main():
                 n_dis += 1
         print('  degree %2d  %s  level1 %-5s  mass-2 measures %5d  pairs (q <= 1/2) %5d  = with a zero r_n (n >= 2) %d + WITHOUT (necklaces) %d   [twice a measure of mass 1: %d; rebuild failed %d; positive r_n %d]  nodes %d  %.0f s'
               % (kn['deg'], kn['value'][:10], kn['level1'], n_all, n_pair, n_dis, n_neck, n_double, n_bad, n_pos, sum(S.nodes.values()), time.time() - t0), flush=True)
+        table.append((kn['value'][:7], n_all, n_pair, n_dis, n_neck))
+        bad_total += n_bad + n_pos
         for th, eps, P, rr, q in sorted(necks)[:3]:
             print('        necklace: theta = %.6f  eps = %+d  q = %s  r_1.. = %s  P = %s' % (th, eps, q, rr, P))
         if n_neck and smallest_necklace is None:
             smallest_necklace = kn['value'][:10]
     print('smallest of these Salem numbers with a necklace pair:', smallest_necklace)
+    fails = []
+    def expect(label, got, want):
+        ok = (got == want)
+        print('   EXPECT %-84s %s  (computed %s)' % (label, 'ok' if ok else 'FAILED, expected %s' % (want,), got))
+        if not ok:
+            fails.append(label)
+    expect('every measure with q <= 1/2 gives a Pisot polynomial P with |P(0)| = 1; no positive coefficient', bad_total, 0)
+    if I == () and maxdeg == 10:
+        expect('degree <= 10, no supplement: (number, measures of mass 2, pairs, with a zero f_n, without)', table,
+               [('1.17628', 130, 127, 6, 121), ('1.21639', 136, 131, 4, 127), ('1.23039', 104, 100, 1, 99),
+                ('1.26123', 199, 183, 3, 180), ('1.28063', 58, 57, 2, 55), ('1.29348', 202, 177, 3, 174)])
+    print('ALL CHECKS PASSED' if not fails else 'FAILED: %s' % fails)
+    sys.exit(0 if not fails else 1)
 
 
 if __name__ == '__main__':

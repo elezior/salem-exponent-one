@@ -1,0 +1,18 @@
+pairs of the scan: 5491
+   EXPECT (g) example: z P - P* = (z - 1) L(z) for P = z^10 - z^9 - 2z^8 - z^7 + z^6 + z^5 + z^4 + z^3 - z - 1 ok  (computed [-1, 0, 1, 1, 0, 0, 0, 0, -1, -1, 0, 1])
+   EXPECT (g) example: |f_n| = 1 for n <= 7, |f_8| = 3, all |f_n| >= 1 for n <= 400            ok  (computed ([1, 1, 1, 1, 1, 1, 1, 3], True))
+   EXPECT (g) example: one root outside the unit circle, real, between 2.016 and 2.0161; the others inside ok  (computed (1, np.True_, np.True_, True))
+   EXPECT (h) theta^2 - (tau + 1/tau + w) theta - (w - 1) <= 0: all pairs                      ok  (computed 5491)
+       smallest value of (w + tau + 1/tau) - (theta - (w - 1)/theta): -4.974e-14
+   EXPECT (a) coefficients of G nonnegative, first one w - 1: all pairs                        ok  (computed 5491)
+   EXPECT (b) G(1/theta) = 1 (to 1e-6, when the tail is negligible): all pairs                 ok  (computed 5491)
+       largest |G(1/theta) - 1| = 9.14e-10
+   EXPECT (c) necklaces have theta >= theta_w: all of them                                     ok  (computed 4936)
+       necklaces: 4936 of 5491 pairs; by level w: (necklaces, others) {2: (2207, 506), 3: (967, 42), 4: (369, 6), 5: (179, 1), 6: (124, 0), 7: (92, 0), 8: (66, 0), 9: (61, 0)}
+       smallest theta of a necklace, by level: {2: 2.039766, 3: 2.664511, 4: 3.570751, 5: 4.566954, 6: 5.483513, 7: 7.020708, 8: 8.015809, 9: 9.012465}
+   EXPECT (d) theta < theta_w: a zero r_n at some n <= N0(theta, w): all such pairs            ok  (computed 105)
+       pairs with theta < theta_w: 105; largest index of the first zero among them: 4
+   EXPECT (e) |r_n| <= w U_n - 1 for n <= 60: all pairs                                        ok  (computed 5491)
+       smallest ratio (w U_n - 1)/|r_n| seen: 1.000000
+   EXPECT (f) renewal relation between the coefficients of eps P/P* and the |r_n|: all pairs   ok  (computed 5491)
+ALL CHECKS PASSED

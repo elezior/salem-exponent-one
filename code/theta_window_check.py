@@ -31,7 +31,7 @@ FAILS = []
 
 def expect(label, got, want):
     ok = (got == want)
-    print('   EXPECT %-78s %s  (got %s)' % (label, 'ok' if ok else 'FAILED', got))
+    print('   EXPECT %-84s %s  (computed %s)' % (label, 'ok' if ok else 'FAILED, expected %s' % (want,), got))
     if not ok:
         FAILS.append(label)
 
@@ -160,6 +160,7 @@ def main():
     print('       smallest ratio (w U_n - 1)/|r_n| seen: %.6f' % slack_e)
     expect('(f) renewal relation between the coefficients of eps P/P* and the |r_n|: all pairs', cnt['f'], n)
     print('ALL CHECKS PASSED' if not FAILS else 'FAILED: %s' % FAILS)
+    sys.exit(0 if not FAILS else 1)
 
 
 if __name__ == '__main__':

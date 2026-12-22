@@ -29,7 +29,7 @@
 reflections hidden in the lattice of a pair}
 \author{Timothy Alec Salem}
 \address{Independent researcher}
-\date{22 December 2026 (version 3)}
+\date{22 December 2026 (version 4)}
 \subjclass[2020]{11R06, 11H56, 20F55}
 \keywords{Salem numbers, Pisot numbers, Salem's construction, Lehmer's problem, Lorentzian lattices, reflections}
 \dedicatory{To the memory of my great-grandfather Rapha\"el Salem (1898--1963)}
@@ -39,7 +39,8 @@ reflections hidden in the lattice of a pair}
 \begin{abstract}
 Let $P$ be the minimal polynomial of a Pisot number. By two recent preprints (S.~Chen; and, by another route,
 the author) the roots larger than $1$ of the polynomials $z^mP(z)\pm P^*(z)$ of Salem's construction are at
-least Lehmer's number when $m\ge2$. For $m=1$, which gives every Salem number, nothing of the kind is known.
+least Lehmer's number when $m\ge2$. For $m=1$, which gives every Salem number, nothing of the kind is known in
+general.
 This note proves three statements. (1)~The numbers of the exponents $m\ge2$ are exactly the spectral radii of
 the isometries of even Lorentzian lattices whose axis crosses the mirror of a root which satisfies two explicit
 conditions. (2)~The number given by a pair $(P,1)$ is the spectral radius of an isometry $V$ of the lattice of
@@ -80,7 +81,15 @@ composing with the reflection always lowers the number. (8)~A measure also defin
 lattice with a symmetric operator. When this lattice is $\Z^N$ the operator is an integer symmetric matrix and
 the published theorem of McKee and Smyth on such matrices applies; among the $47$ numbers this happens exactly
 for the $14$ numbers of their classification, while the exponents at least $2$ give $41$ numbers and the
-measures at least $44$. This note is a preprint and has not been refereed.
+measures at least $44$.
+
+Version~4 adds one thing. (9)~If $(P,1)$ produces a number and $\theta$ is the Pisot number of $P$, then
+$\sum_{n\ge1}|f_n|\theta^{-n}=1$, where the $f_n$ are the coefficients of the function of the pair. Hence a
+pair $(P,1)$ none of whose coefficients $f_n$, $n\ge2$, vanishes has $\theta>2$; and for every Pisot number
+smaller than $2$, each number produced with the exponent $1$ is also produced with an exponent at least $2$.
+So Salem's construction, applied to a Pisot number smaller than $2$, gives nothing below Lehmer's number, for
+every exponent and either sign. For the unit Pisot numbers larger than $2$ the question stays open, and
+Lehmer's number is attained there. This note is a preprint and has not been refereed.
 \end{abstract}
 
 \maketitle
@@ -110,7 +119,8 @@ This statement was first announced, in a stronger form and for a more general ob
 \cite{ChenTransverse}; the note \cite{SalemExpTwo} gives an independent proof, and it is on this proof that the
 present note relies. Both are preprints which have not been refereed, and so are the notes
 \cite{SalemLevel,SalemExp3,SalemLattices,SalemTwist,SalemTwoExp} used below. Nothing of the kind is known for
-$m=1$: this is Lehmer's problem for Salem numbers.
+$m=1$ in general: this is Lehmer's problem for Salem numbers. (Version~4 treats the Pisot numbers smaller than
+$2$, in Section~\ref{sec:below2}.)
 
 The proof in \cite{SalemExpTwo} uses a lattice. A pair $(P,m)$ with $m\ge2$ which produces $\tau$ has an even
 lattice $\Lambda$ of signature $(r-1,1)$ with an isometry $U$ of spectral radius $\tau$ and a vector $v_0$ of
@@ -334,6 +344,22 @@ $\sqrt{\operatorname{disc}R}/(n-1)!$ ($226.8$ expected, $217$ found, for the $47
 count is far below $1$ for the three numbers for which no measure is known.
 \end{itemize}
 
+\subsection*{Added in version 4}
+Section~\ref{sec:below2} is new; the earlier statements and their numbers are unchanged.
+\begin{itemize}
+\item Lemma~\ref{lem:pole}: if $(P,1)$ produces $\tau_1$ and $\theta$ is the root of $P$ outside the unit
+circle, then $\tau_1<\theta$ and $\sum_{n\ge1}|f_n(P,1)|\theta^{-n}=1$.
+\item Theorem~\ref{thm:window}: with $w=1+|P(0)|$ and $\theta_w=(w+\sqrt{w^2-4w+8})/2\ge2$, a pair $(P,1)$
+without vanishing coefficient $f_n$, $n\ge2$, has $\theta>\theta_w$; when $\theta\le\theta_w$ a coefficient
+vanishes, and Corollary~\ref{cor:lower} applies.
+\item Corollary~\ref{cor:below2}: for a Pisot number smaller than $2$, the polynomials $z^mP\pm P^*$ have no
+root in $(1,\lam)$, for every $m\ge1$. For $m=1$ this is a reduction to Theorem~\ref{thm:known}.
+\item Proposition~\ref{prop:upper}: $\theta-(w-1)/\theta\le w+\tau_1+1/\tau_1$.
+\item Remark~\ref{rem:below2}: the question which remains, for the unit Pisot numbers larger than $2$, is again
+a question at $\lam$ exactly: Lehmer's number is produced there by $121$ pairs $(P,1)$ without vanishing
+coefficient.
+\end{itemize}
+
 \subsection*{What is not proved}
 Theorem~\ref{thm:one} gives a sufficient condition. It does not bound the numbers of the exponent $1$ in
 general, and it cannot: a number produced with an exponent at least $2$ may have representations $(P,1)$
@@ -347,7 +373,10 @@ produced with an exponent at least $2$ rests on the same preprint. The searches 
 are complete for the supports which are stated, and say nothing on larger cyclotomic supplements.
 Remark~\ref{rem:count} is a heuristic count, not a statement. Proposition~\ref{prop:matrices}(c) uses the
 theorem of McKee and Smyth \cite{McKeeSmythISM}, which is published; I use its statement and its table of
-values, I have not checked its proof. Nothing in this note is formalised.
+values, I have not checked its proof. In Section~\ref{sec:below2} the inequality with $\lam$ rests on
+Theorem~\ref{thm:known} again; what the section proves by itself is the reduction of the exponent $1$ to the
+exponents at least $2$ for the Pisot numbers below $2$. The number $127$ of Remark~\ref{rem:below2} is the
+result of a program whose completeness I have not proved. Nothing in this note is formalised.
 
 I searched arXiv, Zenodo and GitHub (repositories, code, and the pull requests of the project
 \texttt{lefttosolve2/open-math-agents}) on 22 December 2026 for the statements of this note and did not find
@@ -371,7 +400,11 @@ concerns another kind of realisation; I did not find the identification of the i
 characteristic polynomial of $s_\rho g$, the trichotomy of Theorem~\ref{thm:interlacer}(iv), the trace lattice
 as the link with integer symmetric matrices, or the comparison with the fourteen numbers of
 \cite{McKeeSmythISM}. Continued fractions attached to Salem numbers through interlacing are studied in
-\cite{GVG}; I have not compared them with Remark~\ref{rem:jacobi}.
+\cite{GVG}; I have not compared them with Remark~\ref{rem:jacobi}. For version~4 the search was repeated on the
+evening of the same day for the statements of Section~\ref{sec:below2}, with the same result. Lemma
+\ref{lem:pole} is elementary and I do not claim that it is new. I have not gone through the printed literature
+on Pisot numbers, where a statement like Corollary~\ref{cor:below2}(i) for $m=1$ could exist in another form;
+its conclusion depends on Theorem~\ref{thm:known}, which dates from December 2026.
 
 \section{The objects}\label{sec:recall}
 
@@ -821,11 +854,12 @@ according as the resultant of $L$ and $z^{k-9}-1$ is $\pm1$, $\pm9$ or larger in
 Corollary~\ref{cor:familycount}.
 \end{remark}
 
-\begin{remark}
+\begin{remark}\label{rem:coeffs}
 By Corollary~\ref{cor:exception}, Lehmer's conjecture for Salem numbers is equivalent to the following
 statement: \emph{if all the coefficients of the power series $xP/(xP+\eps P^*)$ are at least $1$, the number
 produced by $(P,1)$, if any, is at least $\lam$.} Indeed these coefficients are the integers $|f_n(P,1)|$, and
-every Salem number is produced by some pair $(P,1)$. I do not know how to use this.
+every Salem number is produced by some pair $(P,1)$. I do not know how to use this. (Added in version~4: a
+first use is in Section~\ref{sec:below2}.)
 \end{remark}
 
 \begin{remark}
@@ -1511,6 +1545,145 @@ Remark~\ref{rem:chenquestion} has a negative answer, and these numbers are out o
 preprint as well as of Theorem~\ref{thm:known}.
 \end{remark}
 
+\section{The exponent one for the Pisot numbers below $2$}\label{sec:below2}
+
+This section is new in version~4. Remark~\ref{rem:coeffs} states Lehmer's conjecture for Salem numbers in terms
+of the power series $xP/S_1$. Evaluating this series at the point $1/\theta$, where $\theta$ is the Pisot number,
+gives a first consequence. Throughout the section $(P,1)$ is a pair which produces a number $\tau_1$, $\theta$
+is the root of $P$ outside the unit circle, $w=1+|P(0)|$ is the level of the pair, $f_n=f_n(P,1)$, and
+\[
+G(x)=\frac{xP(x)}{S_1(x)}=\frac12-F_{P,1}(x)=\sum_{n\ge1}|f_n|\,x^n .
+\]
+Recall from Section~\ref{sec:recall} that $f_n\le0$ for all $n\ge1$ \cite[Theorem~4]{SalemLattices}, and that
+$f_1=-|P(0)|$.
+
+\begin{lemma}[the pole equation]\label{lem:pole}
+$\tau_1<\theta$, and
+\[
+\sum_{n\ge1}|f_n|\,\theta^{-n}=1 .
+\]
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:P}(a) and \eqref{eq:F}, the only pole of $F_{P,1}$ in the open unit disc is $a=1/\tau_1$, and
+$F_{P,1}(x)\to-\infty$ when $x$ increases to $a$. So the series $G$ has the radius of convergence $a$; its
+coefficients are nonnegative and $|f_1|\ge1$, so $G$ is continuous and increasing on $[0,a)$, with $G(0)=0$ and
+$G(x)\to+\infty$ when $x\to a$. Hence $G(x_0)=1$ for exactly one $x_0\in(0,a)$. Now
+$1-G=(S_1-xP)/S_1=\eps P^*/S_1$, so $P^*(x_0)=0$. The roots of $P^*$ are the inverses of the roots of $P$: the
+number $1/\theta$, and numbers of modulus larger than $1$. As $0<x_0<1$, we get $x_0=1/\theta$.
+\end{proof}
+
+For an integer $w\ge2$ let
+\[
+\theta_w=\frac{w+\sqrt{w^2-4w+8}}2,
+\]
+the larger root of $X^2-wX+(w-2)$: $\theta_2=2$, $\theta_3=(3+\sqrt5)/2$, $\theta_4=2+\sqrt2$; the sequence
+$\theta_w$ increases.
+
+\begin{theorem}\label{thm:window}
+Let $(P,1)$ produce $\tau_1$, with the notation above.
+\begin{itemize}
+\item[(a)] If $f_n\ne0$ for every $n\ge2$, then $\theta>\theta_w$; in particular $\theta>2$.
+\item[(b)] If $\theta\le\theta_w$, in particular if $\theta<2$, then $f_n=0$ for some $n\ge2$; consequently
+$\tau_1$ is produced by a pair with an exponent at least $2$, and $\tau_1\ge\lam$. When $\theta<\theta_w$, the
+least such $n$ is at most $N_0$, the least integer $N\ge2$ with $(w-1)\theta^{-1}+\sum_{k=2}^N\theta^{-k}>1$.
+\end{itemize}
+\end{theorem}
+\begin{proof}
+(a) As $|f_1|=w-1$ and $|f_n|\ge1$ for $n\ge2$, Lemma~\ref{lem:pole} gives
+\[
+1=\sum_{n\ge1}|f_n|\theta^{-n}\ \ge\ \frac{w-1}\theta+\sum_{n\ge2}\theta^{-n}=\frac{w-1}\theta+\frac1{\theta(\theta-1)},
+\]
+that is, $\theta^2-w\theta+(w-2)\ge0$. The smaller root of this trinomial is smaller than $1$, and $\theta>1$;
+so $\theta\ge\theta_w$. If $\theta=\theta_w$, then $|f_n|=1$ for every $n\ge2$ and $G=(w-1)x+x^2/(1-x)$, which
+has no pole in the open unit disc; but $G$ has the pole $1/\tau_1$. (b) The first assertion is the
+contrapositive of (a), and the bound $N_0$ comes from the same inequality with the sum cut at $N$. The rest is
+Corollary~\ref{cor:lower}.
+\end{proof}
+
+\begin{corollary}[the Pisot numbers below $2$]\label{cor:below2}
+Let $\theta<2$ be a Pisot number, $P$ its minimal polynomial, $\eps=\operatorname{sgn}P(0)$ and $m\ge1$.
+\begin{itemize}
+\item[(i)] If $z^mP+\eps P^*$ has a root $\tau>1$, then $\tau\ge\lam$.
+\item[(ii)] $z^mP-\eps P^*$ is negative at $\theta$; so it has a real root larger than $\theta$, and no root in
+$(1,\theta]$.
+\end{itemize}
+So Salem's construction, applied to a Pisot number smaller than $2$, gives no number in the interval $(1,\lam)$,
+whatever the exponent and the sign.
+\end{corollary}
+\begin{proof}
+$|P(0)|$ is the product of $\theta$ and of the moduli of the other roots, so $0<|P(0)|<2$: $P(0)=\pm1$, $w=2$
+and $\theta_w=2$; and $P$ is not of the form $z^2-qz+1$, whose root is at least $(3+\sqrt5)/2$. (i) For
+$m\ge2$ this is Theorem~\ref{thm:known}. For $m=1$ the pair $(P,1)$ produces $\tau$, and
+Theorem~\ref{thm:window}(b) applies. (ii) As $P^*(1/\theta)=0$, we have $S_1(1/\theta)=P(1/\theta)/\theta$. The
+polynomial $S_1$ takes the value $\eps$ at $0$ and has no root in $(0,1/\theta]$: its only possible root in
+$(0,1)$ is $1/\tau_1$, when $(P,1)$ produces a number $\tau_1$, and then $1/\tau_1>1/\theta$ by
+Lemma~\ref{lem:pole}. So $\eps P(1/\theta)>0$, and $(z^mP-\eps P^*)(\theta)=-\eps\,\theta^kP(1/\theta)<0$,
+$k=\deg P$. A polynomial $z^mP\pm P^*$ has at most one root outside the unit circle \cite{Salem45}. Finally
+$\theta>\lam$, since no Pisot number is smaller than $1.3247$ \cite{Siegel}.
+\end{proof}
+
+Part (ii) and its proof hold for every Pisot polynomial. In the other direction the Pisot number is bounded in
+terms of the number produced.
+
+\begin{proposition}\label{prop:upper}
+Let $(P,1)$ produce $\tau_1=e^l$, with the notation above. Then
+$1+|f_n|\le w\,U_n$ for all $n\ge1$, where $U_n=(\cosh nl-1)/(\cosh l-1)$, and
+\[
+\theta-\frac{w-1}\theta\ \le\ w+\tau_1+\frac1{\tau_1}.
+\]
+For $w=2$ and $\tau_1<\lam$ this gives $\theta<4.2612$.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:r}, with $r_n=f_n$, $r_0=1$ and $\tau=\tau_1$,
+\[
+1+|f_n|=r_0-r_n=\sum_{\zeta\in Z}m_\zeta|1-\zeta^n|^2+4\varrho\tau\,(\cosh nl-1).
+\]
+As $|1-\zeta^n|\le n|1-\zeta|$ and $U_n\ge n^2$ (because $\sinh(nl/2)\ge n\sinh(l/2)$), the right-hand side is
+at most $U_n\bigl(\sum_\zeta m_\zeta|1-\zeta|^2+4\varrho\tau(\cosh l-1)\bigr)=U_n(r_0-r_1)=wU_n$. Next, for
+$\theta>\tau_1$ and $y=\tau_1+1/\tau_1$,
+\[
+\sum_{n\ge1}U_n\theta^{-n}=\frac{\theta(\theta+1)}{(\theta-1)(\theta^2-y\theta+1)}
+\]
+(sum the geometric series of $\tau_1^{\pm n}\theta^{-n}$ and of $\theta^{-n}$). With Lemma~\ref{lem:pole},
+\[
+1=\sum_{n\ge1}|f_n|\theta^{-n}\le\frac{w\,\theta(\theta+1)}{(\theta-1)(\theta^2-y\theta+1)}-\frac1{\theta-1},
+\]
+and, as $\theta^2-y\theta+1>0$, this is $\theta^2-(y+w)\theta-(w-1)\le0$. For $w=2$ and $y<\lam+1/\lam$ the
+larger root of the trinomial is smaller than $4.2612$.
+\end{proof}
+
+\begin{remark}\label{rem:below2}
+(1) Every Pisot number smaller than $2$ is a unit, and there are infinitely many of them. By
+Theorem~\ref{thm:window} the exponent $1$ gives nothing new for them: each number which it produces is produced
+with an exponent at least $2$ by another Pisot polynomial. (2) With Corollary~\ref{cor:exception}: a Salem
+number smaller than $\lam$, if there is one, is produced with the exponent $1$ only by Pisot polynomials with
+$\theta>\theta_w\ge2$, and when $|P(0)|=1$ also $\theta<4.2612$. The lower bound $\theta>\theta_w$ holds as
+well for every pair $(P,1)$ which produces one of the six known numbers below $13/10$ that no exponent at least
+$2$ produces. (3) The bound $\lam$ would be attained above $2$. Lehmer's number is produced by pairs $(P,1)$
+with $|P(0)|=1$ and no vanishing coefficient, for example
+\[
+P=z^{10}-z^9-2z^8-z^7+z^6+z^5+z^4+z^3-z-1,\qquad \theta=2.01606\ldots,\qquad zP-P^*=(z-1)L(z),
+\]
+for which $|f_n|=1$ for $n\le7$ and $|f_8|=3$. A program lists the positive measures of total mass $2$ with
+integral moments on the five conjugates of $\lam+1/\lam$ and rebuilds a polynomial $P$ from each of them: it
+finds $127$ pairs $(P,1)$ with $|P(0)|=1$ and $S_1=L$ or $(z-1)L$, of which $121$ have no vanishing coefficient
+$f_n$, $2\le n\le400$ (I have not written the proof that this list is complete). So the absence of a vanishing
+coefficient does not make the number larger, and the question for the unit Pisot numbers larger than $2$ is
+again a question at $\lam$ exactly. It is open.
+\end{remark}
+
+\subsection*{Checks} Three programs of the package (logs in \texttt{logs/addendum\_evening}). On the $5491$
+Pisot polynomials of a scan (degrees $2$ to $12$, levels $2$ to $39$) for which $(P,1)$ produces a number, with
+exact power series: the coefficients of $G$ are nonnegative; $G(1/\theta)=1$ to $10^{-6}$; the $4936$ pairs
+without vanishing coefficient have $\theta>\theta_w$ (the smallest values of $\theta$ are $2.0398$, $2.6645$,
+$3.5708$ for $w=2,3,4$); the $105$ pairs with $\theta<\theta_w$ have a vanishing coefficient at some
+$n\le N_0$; the two inequalities of Proposition~\ref{prop:upper} hold, the second with equality in some cases
+(for instance $P=z^2-40z-36$, $\tau_1=(3+\sqrt5)/2$). By brute force over the monic polynomials with constant term $\pm1$ of
+degree at most $9$ with coefficients in $[-2,2]$ and of degree $10$ to $12$ with coefficients in $[-1,1]$:
+$256$ Pisot polynomials with $\theta<2$; for $107$ of them $(P,1)$ produces a number, which is at least $\lam$
+(with equality $3$ times) and has a vanishing coefficient at some $n\le N_0$; for all of them $zP-\eps P^*$ has
+a real root larger than $\theta$.
+
 \subsection*{Acknowledgements} The computations and the writing were carried out with the assistance of an AI
 system (Claude, Anthropic), under my direction; I take responsibility for the content. The work has not been
 refereed. Code, data and logs: \url{\thisrepo}. \thisdoi
@@ -1553,6 +1726,8 @@ pair}, preprint, Zenodo (2026), doi:10.5281/zenodo.25377800.
 polynomial}, preprint, Zenodo (2026), doi:10.5281/zenodo.25382987.
 \bibitem{SalemExpTwo} T. A. Salem, \emph{Salem's construction with exponent at least two does not go below
 Lehmer's number}, preprint, Zenodo (2026), doi:10.5281/zenodo.25512688.
+\bibitem{Siegel} C. L. Siegel, \emph{Algebraic integers whose conjugates lie in the unit circle}, Duke Math. J.
+\textbf{11} (1944), 597--602.
 \end{thebibliography}
 
 \end{document}

@@ -1,4 +1,4 @@
-family, tau <= 3.0, base rank <= 13, n <= 12: {'base pairs': 815, 'crossed roots of the base lattices': 1585, '... without (c)': 96, 'cases': 8965, 'cases with a crossed root': 1461, 'cases with crossed roots and no hidden root': 14}  (12 s)
+family, tau <= 3.0, base rank <= 13, n <= 12: {'base pairs': 815, 'crossed roots of the base lattices': 1585, '... without (c)': 96, 'cases': 8965, 'cases with a crossed root': 1461, 'cases with crossed roots and no hidden root': 14}  (22 s)
 cases with crossed roots and no hidden root: 14; ranks: {9: 7, 10: 3, 12: 1, 15: 1, 16: 1, 18: 1}
 --- rank 9, tau = 2.225868
    base pair P_0 = [-3, 2, -1, 2, -4, 1] (ascending), m_0 = 2, mass c_0 = 3/2, n = 3
@@ -31,5 +31,5 @@ cases with crossed roots and no hidden root: 14; ranks: {9: 7, 10: 3, 12: 1, 15:
    direct enumeration in the lattice of (P, 2), rank 8: crossed roots 1, orthogonal to f 1, hidden roots 0, without (iii) 1
    base root kappa = [0, 1, -1, -2, 3, 2, -1], <f,f> = 2; root of the raised lattice h = (z^n - 1) t, t = [0, 1, -2, 0, 3, -1]
    EXPECT the first cases are confirmed by the direct enumeration (crossed roots, none hidden) ok  (computed 6)
-time: 12 s
+time: 22 s
 ALL CHECKS PASSED

@@ -1,5 +1,5 @@
 """Runs the test programs of the note "Salem's construction with exponent one: reflections hidden in the
-lattice of a pair" (version 3) and writes their outputs to ../logs.
+lattice of a pair" (version 4) and writes their outputs to ../logs.
 
     python run_all.py            about twenty minutes
     python run_all.py --long     also the long searches of measures with cyclotomic supplements (five runs in
@@ -25,6 +25,11 @@ Needs Python 3 with numpy and python-flint.
   save_measures.py 2,3,4,6 8        saves the measures with these supplements (out/measures47_2_3_4_6.json)
   interlacer_analysis.py out/measures47_2_3_4_6.json   Theorem 24, Example 26 and the trace lattices
                                     (Propositions 29 and 30) on these 307 measures
+  theta_window_check.py             Section 12 (version 4): the pole equation, Theorem 34 and Proposition 36 on
+                                    the 5491 pairs (P, 1) of out/typeC_scan.json; the example of Remark 37
+  pisot_below_two_check.py          Corollary 35 by brute force on 256 Pisot polynomials with theta < 2
+  level2_probe.py - 10              Remark 37: the pairs (P, 1) with |P(0)| = 1 of the known Salem numbers of
+                                    degree at most 10, found as measures of total mass 2
 with --long:
   moment_measures.py all47supp 1,2,3,4,5,6,8,10,12 N   the 47 numbers with all the cyclotomic polynomials of
                                     degree at most 4 (N processes), against the lists of pairs
@@ -57,7 +62,10 @@ RUNS = [('known47', ['known47.py']),
         ('three_numbers_lattices', ['three_numbers_lattices.py']),
         ('one_reflection_down', ['one_reflection_down.py', '2,3,4,6', '8']),
         ('save_measures_2_3_4_6', ['save_measures.py', '2,3,4,6', '8']),
-        ('interlacer_analysis_2_3_4_6', ['interlacer_analysis.py', os.path.join('out', 'measures47_2_3_4_6.json')])]
+        ('interlacer_analysis_2_3_4_6', ['interlacer_analysis.py', os.path.join('out', 'measures47_2_3_4_6.json')]),
+        ('theta_window_check', ['theta_window_check.py']),
+        ('pisot_below_two_check', ['pisot_below_two_check.py']),
+        ('level2_probe_deg10', ['level2_probe.py', '-', '10'])]
 WORKERS = str(max(2, ((os.cpu_count() or 4) - 6) // 2))
 # two phases; (name of the log, arguments, number of measures expected or None when the program compares itself)
 LONG_A = [('moment_measures_all47supp_1_2_3_4_5_6_8_10_12', ['moment_measures.py', 'all47supp', J0, WORKERS], None),

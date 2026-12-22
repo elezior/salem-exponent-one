@@ -46,10 +46,10 @@ the 47 known Salem numbers below 1.3, measures carried by the roots of R and of 
    degree 28  1.2968213737  level 1: True  measures:   4  pairs:   2 (lists:   2, equal: True)  others: [('-37/6', 1), ('-5/2', 1)]  nodes 102769
    degree 36  1.2984298354  level 1: False measures:   1  pairs:   0 (lists:   0, equal: True)  others: [('-3/2', 1)]  nodes 214981
    degree 26  1.2997448694  level 1: True  measures:   4  pairs:   2 (lists:   2, equal: True)  others: [('-3/2', 1), ('-2', 1)]  nodes 89672
-   {'numbers': 47, 'measures': 517, "measures with c' >= 0 (pairs)": 377, "measures with c' < 0 or an atom at 2": 140, 'measures with an atom at 2': 62, "measures without atom at 2 and with c' >= 0 which are not pairs": 0, 'numbers for which the pairs found = the pairs of the lists': 47, 'pairs found for the six numbers outside': 0, 'measures for the six numbers outside': 3}  (1007 s)
+   {'numbers': 47, 'measures': 517, "measures with c' >= 0 (pairs)": 377, "measures with c' < 0 or an atom at 2": 140, 'measures with an atom at 2': 62, "measures without atom at 2 and with c' >= 0 which are not pairs": 0, 'numbers for which the pairs found = the pairs of the lists': 47, 'pairs found for the six numbers outside': 0, 'measures for the six numbers outside': 3}  (1125 s)
    EXPECT with the supplement, the pairs found = the pairs of the lists, for the 47 numbers ok  (computed 47)
    EXPECT no pair for the six numbers which no exponent >= 2 produces        ok  (computed 0)
    EXPECT every measure without atom at 2 and with c' >= 0 is a pair         ok  (computed 0)
    EXPECT measures, pairs, others, others with an atom at 2, measures of the six numbers ok  (computed (517, 377, 140, 62, [1, 0, 0, 0, 1, 1]))
-time: 1008 s
+time: 1126 s
 ALL CHECKS PASSED
