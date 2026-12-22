@@ -1,0 +1,20 @@
+﻿   degree  2 (coefficients in [-2, 2]): 1 Pisot polynomials with theta < 2   (0 s)
+   degree  3 (coefficients in [-2, 2]): 4 Pisot polynomials with theta < 2   (0 s)
+   degree  4 (coefficients in [-2, 2]): 4 Pisot polynomials with theta < 2   (0 s)
+   degree  5 (coefficients in [-2, 2]): 13 Pisot polynomials with theta < 2   (0 s)
+   degree  6 (coefficients in [-2, 2]): 15 Pisot polynomials with theta < 2   (0 s)
+   degree  7 (coefficients in [-2, 2]): 31 Pisot polynomials with theta < 2   (0 s)
+   degree  8 (coefficients in [-2, 2]): 34 Pisot polynomials with theta < 2   (2 s)
+   degree  9 (coefficients in [-2, 2]): 59 Pisot polynomials with theta < 2   (11 s)
+   degree 10 (coefficients in [-1, 1]): 23 Pisot polynomials with theta < 2   (12 s)
+   degree 11 (coefficients in [-1, 1]): 37 Pisot polynomials with theta < 2   (14 s)
+   degree 12 (coefficients in [-1, 1]): 35 Pisot polynomials with theta < 2   (21 s)
+Pisot polynomials with theta < 2 in the sample: 256; z P + eps P* has a root outside the circle for 107 of them, none for 149
+   EXPECT z P + eps P* without its cyclotomic factors: 1, or exactly one root outside the unit circle: all ok  (got 256)
+   EXPECT (1) tau_1 < theta: all the producing ones                                            ok  (got 107)
+   EXPECT (1) coefficients |f_n| nonnegative with |f_1| = 1 (n <= 60): all the producing ones  ok  (got 107)
+   EXPECT (1) some f_n = 0 with 2 <= n <= N0(theta): all the producing ones                    ok  (got 107)
+   EXPECT (1) tau_1 >= Lehmer's number: all the producing ones                                 ok  (got 107)
+   EXPECT (2) z P - eps P* has a real root larger than theta: all                              ok  (got 256)
+       smallest tau_1: 1.1762808183 (equal to Lehmer's number for 3 polynomials); largest index of the first zero: 4
+ALL CHECKS PASSED

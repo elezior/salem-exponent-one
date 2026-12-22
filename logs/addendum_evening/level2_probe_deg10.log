@@ -1,0 +1,26 @@
+﻿measures of total mass 2 with integral moments; supplement indices []; Salem numbers of degree <= 10
+  degree 10  1.17628081  level1 True   mass-2 measures   130  pairs (q <= 1/2)   127  = with a zero r_n (n >= 2) 6 + WITHOUT (necklaces) 121   [twice a measure of mass 1: 10; rebuild failed 0; positive r_n 0]  nodes 925  2 s
+        necklace: theta = 2.016061  eps = -1  q = 0  r_1.. = [-1, -1, -1, -1, -1, -1, -1, -3]  P = [-1, -1, 0, 1, 1, 1, 1, -1, -2, -1, 1]
+        necklace: theta = 2.075639  eps = -1  q = -1  r_1.. = [-1, -1, -1, -1, -2, -2, -2, -5]  P = [-1, -1, 0, 1, 0, 0, 1, -1, -2, -1, 1]
+        necklace: theta = 2.104672  eps = -1  q = -1  r_1.. = [-1, -1, -1, -2, -1, -2, -3, -4]  P = [-1, -1, 0, 0, 1, 1, 0, -1, -2, -1, 1]
+  degree 10  1.21639166  level1 True   mass-2 measures   136  pairs (q <= 1/2)   131  = with a zero r_n (n >= 2) 4 + WITHOUT (necklaces) 127   [twice a measure of mass 1: 11; rebuild failed 0; positive r_n 0]  nodes 950  2 s
+        necklace: theta = 2.033363  eps = -1  q = 0  r_1.. = [-1, -1, -1, -1, -1, -1, -3, -3]  P = [-1, 0, 0, 0, 1, 1, -1, 0, 0, -2, 1]
+        necklace: theta = 2.143713  eps = -1  q = 0  r_1.. = [-1, -1, -2, -1, -1, -1, -3, -4]  P = [-1, 0, -1, 1, 1, 1, 0, -1, 0, -2, 1]
+        necklace: theta = 2.198035  eps = -1  q = -2  r_1.. = [-1, -1, -1, -2, -3, -4, -7, -8]  P = [-1, 0, 0, -1, 0, 0, -2, 0, 0, -2, 1]
+  degree 10  1.23039143  level1 True   mass-2 measures   104  pairs (q <= 1/2)   100  = with a zero r_n (n >= 2) 1 + WITHOUT (necklaces) 99   [twice a measure of mass 1: 6; rebuild failed 0; positive r_n 0]  nodes 958  2 s
+        necklace: theta = 2.095589  eps = -1  q = 0  r_1.. = [-1, -1, -1, -2, -1, -2, -2, -3]  P = [-1, 0, 0, 0, 1, 0, 1, -1, 0, -2, 1]
+        necklace: theta = 2.161759  eps = -1  q = -1  r_1.. = [-1, -1, -1, -2, -2, -4, -4, -6]  P = [-1, 0, 0, 0, 0, -1, 1, -1, 0, -2, 1]
+        necklace: theta = 2.246008  eps = -1  q = -2  r_1.. = [-1, -1, -1, -3, -3, -5, -7, -9]  P = [-1, 0, 0, -1, 0, -1, 0, -1, 0, -2, 1]
+  degree 10  1.26123096  level1 True   mass-2 measures   199  pairs (q <= 1/2)   183  = with a zero r_n (n >= 2) 3 + WITHOUT (necklaces) 180   [twice a measure of mass 1: 12; rebuild failed 0; positive r_n 0]  nodes 981  3 s
+        necklace: theta = 2.065524  eps = -1  q = 0  r_1.. = [-1, -1, -1, -1, -1, -3, -3, -3]  P = [-1, 0, 1, 0, 0, -1, 0, 2, -1, -2, 1]
+        necklace: theta = 2.114834  eps = -1  q = 0  r_1.. = [-1, -1, -1, -2, -1, -3, -3, -3]  P = [-1, 0, 1, -1, 1, 0, -1, 2, -1, -2, 1]
+        necklace: theta = 2.184382  eps = -1  q = -1  r_1.. = [-1, -1, -1, -2, -2, -5, -6, -7]  P = [-1, 0, 1, -1, 0, -1, -1, 2, -1, -2, 1]
+  degree  8  1.28063815  level1 True   mass-2 measures    58  pairs (q <= 1/2)    57  = with a zero r_n (n >= 2) 2 + WITHOUT (necklaces) 55   [twice a measure of mass 1: 7; rebuild failed 0; positive r_n 0]  nodes 241  1 s
+        necklace: theta = 2.072363  eps = -1  q = 0  r_1.. = [-1, -1, -1, -1, -1, -3, -3, -5]  P = [-1, 0, 0, 1, 1, -1, 0, -2, 1]
+        necklace: theta = 2.208856  eps = -1  q = -1  r_1.. = [-1, -1, -1, -2, -3, -5, -6, -10]  P = [-1, 0, 0, 0, 0, -1, 0, -2, 1]
+        necklace: theta = 2.310869  eps = -1  q = 0  r_1.. = [-1, -2, -1, -1, -2, -3, -4, -6]  P = [-1, -1, 1, 1, 1, 0, -1, -2, 1]
+  degree 10  1.29348595  level1 True   mass-2 measures   202  pairs (q <= 1/2)   177  = with a zero r_n (n >= 2) 3 + WITHOUT (necklaces) 174   [twice a measure of mass 1: 13; rebuild failed 0; positive r_n 0]  nodes 1006  3 s
+        necklace: theta = 2.120513  eps = -1  q = 0  r_1.. = [-1, -1, -1, -1, -3, -3, -3, -5]  P = [-1, 0, 1, 1, -2, -1, 2, 1, -1, -2, 1]
+        necklace: theta = 2.167723  eps = -1  q = 0  r_1.. = [-1, -1, -1, -2, -3, -3, -4, -5]  P = [-1, 0, 1, 0, -1, 0, 1, 1, -1, -2, 1]
+        necklace: theta = 2.211374  eps = -1  q = 0  r_1.. = [-1, -1, -1, -3, -3, -3, -5, -5]  P = [-1, 0, 1, -1, 0, 1, 0, 1, -1, -2, 1]
+smallest of these Salem numbers with a necklace pair: 1.17628081

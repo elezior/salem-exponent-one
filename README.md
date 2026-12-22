@@ -122,6 +122,20 @@ File `ADDENDUM_2026-12-22.md`: the first proof that composing with the reflectio
 an eigenvalue outside the unit circle when the measure violates the inequality). Program
 `code/one_reflection_down.py`, log `logs/addendum/one_reflection_down.log`.
 
+## Addendum of 22 December 2026, evening (after version 3; not in the Zenodo record of version 3)
+
+File `ADDENDUM_2026-12-22_evening.md`: **the exponent 1 for the Pisot numbers below 2.** If `(P, 1)` produces
+`tau_1` and `theta` is the Pisot number of `P`, then `sum |f_n(P,1)| theta^(-n) = 1` (Lemma A). So a pair
+`(P, 1)` without vanishing coefficient `f_n`, `n >= 2`, has `theta > theta_w >= 2`, where `w = 1 + |P(0)|` and
+`theta_w = (w + sqrt(w^2 - 4w + 8))/2` (Theorem B); and for every Pisot number smaller than 2, each Salem number
+produced with the exponent 1 is also produced with an exponent at least 2, hence is at least Lehmer's number by
+Theorem 1 (Corollary C: no number in `(1, lambda_L)` for any exponent and either sign). In the other direction
+`theta - (w - 1)/theta <= w + tau_1 + 1/tau_1` (Proposition D). The question for the unit Pisot numbers larger
+than 2 stays open; Lehmer's number itself is produced there by 121 pairs `(P, 1)` without vanishing coefficient
+(with `S_1 = L` or `(z - 1)L`). Programs `code/theta_window_check.py`, `code/pisot_below_two_check.py`,
+`code/level2_probe.py`, `code/typeC_scan.py` (which produced `code/out/typeC_scan.json`); logs in
+`logs/addendum_evening/`.
+
 ## What is not proved
 
 - Nothing bounds the exponent 1 in general. The criterion is sufficient only. A number of the exponents
