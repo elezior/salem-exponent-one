@@ -1,0 +1,60 @@
+﻿Part A: tau_(m-1) < tau_m for the pairs of the lists
+   {'pairs': 615, 'm = 3': 22, 'the exponent below gives no number': 600, 'm >= 4': 17, 'the exponent below gives a number': 15, 'tau_(m-1) < tau_m': 15, 'm = 2': 576}
+   smallest difference tau_m - tau_(m-1): 0.012848 for m = 12, P = [-1, -1, 0, 1] (1.280638156 < 1.293485953)
+   EXPECT pairs of the lists with tau_(m-1) >= tau_m                         ok  (computed 0)
+   EXPECT pairs of the lists, of which the exponent below gives a number     ok  (computed (615, 15))
+   family of 5491 pairs (P, 2) of mass < 1/2: 1 < tau_1 < tau_2 for 5491 of them; smallest difference 0.047155 for P = [1, 0, -1, 0, 0, 0, 0, -1, -1, 1] (1.401268368 < 1.448423040)
+   EXPECT family: pairs, pairs with 1 < tau_1 < tau_2                        ok  (computed (5491, 5491))
+Part B: the measures which violate the inequality, supplements Phi_j, j in [2, 3, 4, 6]
+   tau = 1.2197208590 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 17  sigma = 1.2000265240  = the known number 1.2000265239
+   tau = 1.2326135485 (produced with an exponent >= 2: True ) supplement [2]      c' = -5/4    m' = 2  deg P' = 20  sigma = 1.2163916611  = the known number 1.2163916611
+   tau = 1.2356645803 (produced with an exponent >= 2: True ) supplement []       c' = -3/2    m' = 2  deg P' = 21  sigma = 1.2163916611  = the known number 1.2163916611
+   tau = 1.2363179318 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 15  sigma = 1.2163916611  = the known number 1.2163916611
+   tau = 1.2375048212 (produced with an exponent >= 2: True ) supplement []       c' = -11/2   m' = 2  deg P' = 25  sigma = 1.2303914344  = the known number 1.2303914344
+   tau = 1.2533306502 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 19  sigma = 1.2303914344  = the known number 1.2303914344
+   tau = 1.2533306502 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 19  sigma = 1.1762808183  = the known number 1.1762808182
+   tau = 1.2562211543 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 17  sigma = 1.2363179318  = the known number 1.2363179318
+   tau = 1.2562211543 (produced with an exponent >= 2: True ) supplement [6]      c' = -1/2    m' = 2  deg P' = 19  sigma = 1.2407264237  = the known number 1.2407264236
+   tau = 1.2562211543 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 17  sigma = 1.2000265240  = the known number 1.2000265239
+   tau = 1.2562211543 (produced with an exponent >= 2: True ) supplement []       c' = -3/2    m' = 2  deg P' = 17  sigma = 1.2163916611  = the known number 1.2163916611
+   tau = 1.2602842368 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 21  sigma = 1.2163916611  = the known number 1.2163916611
+   tau = 1.2630381399 (produced with an exponent >= 2: True ) supplement []       c' = -13/2   m' = 2  deg P' = 25  sigma = 1.2363179318  = the known number 1.2363179318
+   tau = 1.2630381399 (produced with an exponent >= 2: True ) supplement []       c' = -17/2   m' = 2  deg P' = 25  sigma = 1.2303914344  = the known number 1.2303914344
+   tau = 1.2767796740 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 21  sigma = 1.2026167437  = the known number 1.2026167436
+   tau = 1.2816913715 (produced with an exponent >= 2: False) supplement []       c' = -15/26  m' = 2  deg P' = 25  sigma = 1.2163916611  = the known number 1.2163916611
+   tau = 1.2824955606 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 19  sigma = 1.2407264237  = the known number 1.2407264236
+   tau = 1.2824955606 (produced with an exponent >= 2: True ) supplement [2]      c' = -5/4    m' = 2  deg P' = 20  sigma = 1.2672964425  = the known number 1.2672964425
+   tau = 1.2847468215 (produced with an exponent >= 2: True ) supplement [3]      c' = -11/6   m' = 2  deg P' = 27  sigma = 1.2824955606  = the known number 1.2824955606
+   tau = 1.2847468215 (produced with an exponent >= 2: True ) supplement [3]      c' = -11/6   m' = 2  deg P' = 27  sigma = 1.2672964425  = the known number 1.2672964425
+   tau = 1.2847468215 (produced with an exponent >= 2: True ) supplement []       c' = -3/2    m' = 2  deg P' = 25  sigma = 1.2562211544  = the known number 1.2562211543
+   tau = 1.2850993636 (produced with an exponent >= 2: True ) supplement []       c' = -31/18  m' = 2  deg P' = 29  sigma = 1.2806381563  = the known number 1.2806381562
+   tau = 1.2850993636 (produced with an exponent >= 2: True ) supplement []       c' = -17/6   m' = 2  deg P' = 29  sigma = 1.2806381563  = the known number 1.2806381562
+   tau = 1.2850993636 (produced with an exponent >= 2: True ) supplement []       c' = -61/18  m' = 2  deg P' = 29  sigma = 1.2672964425  = the known number 1.2672964425
+   tau = 1.2851215201 (produced with an exponent >= 2: True ) supplement [2]      c' = -3/4    m' = 2  deg P' = 30  sigma = 1.2163916611  = the known number 1.2163916611
+   tau = 1.2851856707 (produced with an exponent >= 2: True ) supplement []       c' = -3/10   m' = 2  deg P' = 29  sigma = 1.1883681475  = the known number 1.1883681475
+   tau = 1.2851967267 (produced with an exponent >= 2: True ) supplement []       c' = -9/2    m' = 2  deg P' = 25  sigma = 1.2672964425  = the known number 1.2672964425
+   tau = 1.2851967267 (produced with an exponent >= 2: True ) supplement []       c' = -5/2    m' = 2  deg P' = 25  sigma = 1.2303914344  = the known number 1.2303914344
+   tau = 1.2863959668 (produced with an exponent >= 2: True ) supplement [2]      c' = -3/4    m' = 2  deg P' = 18  sigma = 1.2612309611  = the known number 1.2612309611
+   tau = 1.2863959668 (produced with an exponent >= 2: True ) supplement [2]      c' = -3/4    m' = 2  deg P' = 18  sigma = 1.2527759374  = the known number 1.2527759374
+   tau = 1.2867301820 (produced with an exponent >= 2: True ) supplement []       c' = -7/2    m' = 2  deg P' = 25  sigma = 1.2672964425  = the known number 1.2672964425
+   tau = 1.2867301820 (produced with an exponent >= 2: True ) supplement []       c' = -25/2   m' = 2  deg P' = 25  sigma = 1.2407264237  = the known number 1.2407264236
+   tau = 1.2917414257 (produced with an exponent >= 2: True ) supplement [4]      c' = -7/4    m' = 2  deg P' = 25  sigma = 1.2303914344  = the known number 1.2303914344
+   tau = 1.2920391060 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 19  sigma = 1.2612309611  = the known number 1.2612309611
+   tau = 1.2920391060 (produced with an exponent >= 2: True ) supplement []       c' = -3/2    m' = 2  deg P' = 19  sigma = 1.2303914344  = the known number 1.2303914344
+   tau = 1.2934859531 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' =  9  sigma = 1.2806381563  = the known number 1.2806381562
+   tau = 1.2956753719 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 17  sigma = 1.2806381563  = the known number 1.2806381562
+   tau = 1.2956753719 (produced with an exponent >= 2: True ) supplement []       c' = -3/2    m' = 2  deg P' = 17  sigma = 1.2672964425  = the known number 1.2672964425
+   tau = 1.2956753719 (produced with an exponent >= 2: True ) supplement []       c' = -1/2    m' = 2  deg P' = 17  sigma = 1.2000265240  = the known number 1.2000265239
+   tau = 1.2956753719 (produced with an exponent >= 2: True ) supplement []       c' = -3/2    m' = 2  deg P' = 17  sigma = 1.2612309611  = the known number 1.2612309611
+   tau = 1.2956753719 (produced with an exponent >= 2: True ) supplement []       c' = -5/2    m' = 2  deg P' = 17  sigma = 1.2407264237  = the known number 1.2407264236
+   tau = 1.2962106595 (produced with an exponent >= 2: False) supplement [6]      c' = -3/2    m' = 2  deg P' = 35  sigma = 1.2672964425  = the known number 1.2672964425
+   tau = 1.2964213651 (produced with an exponent >= 2: True ) supplement []       c' = -5/2    m' = 2  deg P' = 21  sigma = 1.2612309611  = the known number 1.2612309611
+   tau = 1.2964213651 (produced with an exponent >= 2: True ) supplement [2, 4]   c' = -31/8   m' = 2  deg P' = 24  sigma = 1.2672964425  = the known number 1.2672964425
+   tau = 1.2964213651 (produced with an exponent >= 2: True ) supplement [2]      c' = -23/4   m' = 2  deg P' = 22  sigma = 1.2527759374  = the known number 1.2527759374
+   tau = 1.2968213737 (produced with an exponent >= 2: True ) supplement []       c' = -37/6   m' = 2  deg P' = 27  sigma = 1.2934859531  = the known number 1.2934859531
+   tau = 1.2984298354 (produced with an exponent >= 2: False) supplement []       c' = -3/2    m' = 2  deg P' = 35  sigma = 1.2000265240  = the known number 1.2000265239
+   tau = 1.2997448694 (produced with an exponent >= 2: True ) supplement []       c' = -3/2    m' = 2  deg P' = 25  sigma = 1.2806381563  = the known number 1.2806381562
+   tau = 1.2997448694 (produced with an exponent >= 2: True ) supplement [4]      c' = -2      m' = 2  deg P' = 27  sigma = 1.2527759374  = the known number 1.2527759374
+   {'measures': 49, "m' = 2": 49, 's_rho g has one eigenvalue outside the unit circle': np.int64(49), 'sigma < tau': np.int64(49), 'sigma is one of the 41 numbers': 49, 'sigma above the first number which no exponent >= 2 produces': np.int64(2)}
+   EXPECT measures, with m' = 2, with a number sigma, sigma < tau, sigma among the 41, not forced ok  (computed (49, 49, 49, 49, 49, 2))
+ALL CHECKS PASSED

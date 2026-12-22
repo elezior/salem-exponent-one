@@ -79,6 +79,14 @@ polynomials `z^m P(z) ± P*(z)`.
      cyclotomic polynomials of degree at most 4, nor with the supplements of small degree which are tied to the
      number by a resultant (Lemma 21).
 
+## Addendum of 22 December 2026 (after version 2)
+
+File `ADDENDUM_2026-12-22.md` (in this repository only, not in the Zenodo record of version 2). Remark 23 says
+"I do not know whether the inequality is general". It is: if the axis of an isometry `g` crosses the mirror of
+a vector `rho` of positive norm, the spectral radius of `s_rho g` is smaller than that of `g` (a triangle
+inequality in hyperbolic space). The addendum also records what was computed for the 49 measures which violate
+the inequality (program `code/one_reflection_down.py`, log `logs/addendum/one_reflection_down.log`).
+
 ## What is not proved
 
 - Nothing bounds the exponent 1 in general. The criterion is sufficient only. A number of the exponents
