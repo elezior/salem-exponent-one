@@ -6,7 +6,7 @@ record of version 3. Author: Timothy Alec Salem, with the assistance of an AI sy
 **Version 4 of the note (22 December 2026, doi:10.5281/zenodo.25525497) contains this addendum as Section 12**
 (Lemma A = Lemma 33, Theorem B = Theorem 34, Corollary C = Corollary 35, Proposition D = Proposition 36).
 
-**Corrections and additions of 22 December 2026, 22:10 (+09:00), after a message of S. Chen, whom I thank.**
+**Corrections and additions of 22 December 2026, 22:02 (+09:00), after a message of S. Chen, whom I thank.**
 
 1. *A convention which this file forgot to repeat.* As in the note, a Pisot polynomial is not of the form
    `z^2 - a z + 1`. For such a polynomial `S_1 = (z + 1)P`, the pole `1/theta` cancels in `G`, and
