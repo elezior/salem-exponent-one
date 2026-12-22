@@ -1,0 +1,49 @@
+=== Part A: the base pair (z^3 - z - 1, 8) and the polynomials P_k
+   EXPECT S0 is Lehmer's polynomial                                          ok  (computed [1, 1, 0, -1, -1, -1, -1, -1, 0, 1, 1])
+   EXPECT determinant of Lambda_0 (even unimodular of signature (9,1))       ok  (computed (1, 10))
+   EXPECT crossed roots of (Lambda_0, U_0) in one period, all with (c)       ok  (computed (10, True))
+   kappa_0 = [1, 1, 0, 0, 0, 0, 0, -1, 0, 1]    |N(kappa)| = 1     <f,f> = -4   pair: m' = 4, P' = [-1, -1, -1, -1, -1, -1, 0, 1]
+   kappa_1 = [1, 1, 1, 1, 1]                    |N(kappa)| = 1     <f,f> = -20  pair: m' = 2, P' = [-1, -2, -3, -4, -4, -3, -3, -2, 0, 1]
+   kappa_2 = [0, 1, 2, 2, 2, 2, 1, 0, -1, -1]   |N(kappa)| = 1     <f,f> = -42  pair: m' = 2, P' = [-2, -5, -7, -7, -7, -7, -6, -3, 0, 1]
+   kappa_3 = [0, 1, 1, 1]                       |N(kappa)| = 1     <f,f> = -6   pair: m' = 2, P' = [-1, -2, -1, 1, 1, -1, -3, -2, 0, 1]
+   kappa_4 = [0, 0, 1]                          |N(kappa)| = 1     <f,f> = 0    pair: m' = 8, P' = [-1, -1, 0, 1]
+   kappa_5 = [0, 0, 1, 1, 1, 1, 1, 0, 0, -1]    |N(kappa)| = 1     <f,f> = -10  pair: m' = 3, P' = [-1, -2, -2, -2, -2, -2, -1, 0, 1]
+   kappa_6 = [0, 1, 1, 1, 1]                    |N(kappa)| = 9     <f,f> = -12  pair: m' = 2, P' = [-1, -2, -2, -1, -1, -2, -3, -2, 0, 1]
+   kappa_7 = [0, 1, 1, 1, 1, 1, 1, 0, -1]       |N(kappa)| = 1     <f,f> = -18  pair: m' = 2, P' = [-1, -2, -3, -3, -3, -3, -3, -2, 0, 1]
+   kappa_8 = [1, 1, 1, 1, 1, 1]                 |N(kappa)| = 1     <f,f> = -30  pair: m' = 2, P' = [-1, -3, -5, -6, -6, -5, -4, -2, 0, 1]
+   kappa_9 = [0, 0, 1, 1]                       |N(kappa)| = 1     <f,f> = -2   pair: m' = 2, P' = [-1, -1, 0, 1, 1, 0, -2, -2, 0, 1]
+   omega_j = +-z^i kappa: {1: 'kappa_4 (i = -2)', 2: 'kappa_9 (i = -2)', 3: 'kappa_3 (i = -1)', 4: 'kappa_6 (i = -1)', 5: 'kappa_1 (i = 0)', 6: 'kappa_8 (i = 0)', 7: 'kappa_2 (i = 1)'}
+   EXPECT omega_1, ..., omega_7 are among the ten roots (up to powers of z), omega_8 is not ok  (computed [1, 2, 3, 4, 5, 6, 7])
+   EXPECT nine roots are units of Z[z]/(L), the tenth is z omega_4 (norm 9)  ok  (computed ([1, 1, 1, 1, 1, 1, 1, 1, 1, 9], [0, 1, 1, 1, 1], 9))
+   number of crossed roots predicted for 2 <= n <= 400: {0: 373, 1: 5, 10: 21}
+       1 roots: n = [4, 8, 16, 20, 40]
+      10 roots: n = [2, 3, 5, 6, 7, 9, 10, 11, 13, 17, 18, 21, 23, 27, 29, 34, 37, 47, 63, 65, 74]
+   the root which remains when there is one: [(6, (2, (-1, -2, -2, -1, -1, -2, -3, -2, 0, 1)))]
+   EXPECT prediction = direct enumeration for 2 <= n <= 38 (number of roots and pairs) ok  (computed 37)
+=== Part B: base pairs (P_0, 2) of mass >= 1/2 from the list of 576, 2 <= n <= 40
+   base pairs                                                         399
+   crossed roots of the base lattices                                 1795
+   ... without (c)                                                    130
+   cases (base pair, n)                                               15561
+   cases with a crossed root predicted                                4674
+   enumerations                                                       3443
+   enumeration = prediction                                           3443
+   base pairs skipped (rank > 22)                                     167
+   cases with crossed roots and NO hidden root predicted              13
+   (138 s)
+   EXPECT enumeration = prediction in all the cases enumerated               ok  (computed 3443)
+   EXAMPLE crossed roots but no hidden root: base pair 99, P_0 = [-1, -1, -1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, -1, -2, -1, 1], n = 3, roots (coordinates, <f,f>): [([0, 0, 1, 0, -1, 0, 0, 0, -1, 0, 0, -1, 1, 1, 0, 0, 0, 1, -1, 0], '6')]
+   EXAMPLE crossed roots but no hidden root: base pair 99, P_0 = [-1, -1, -1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, -1, -2, -1, 1], n = 9, roots (coordinates, <f,f>): [([0, 0, 1, 0, -1, 0, 0, 0, -1, 0, 0, -1, 1, 1, 0, 0, 0, 1, -1, 0], '6')]
+   EXAMPLE crossed roots but no hidden root: base pair 99, P_0 = [-1, -1, -1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0, -1, -2, -1, 1], n = 39, roots (coordinates, <f,f>): [([0, 0, 1, 0, -1, 0, 0, 0, -1, 0, 0, -1, 1, 1, 0, 0, 0, 1, -1, 0], '6')]
+   EXAMPLE crossed roots but no hidden root: base pair 103, P_0 = [-1, -1, -2, -1, -1, 0, 1, 2, 2, 3, 1, 2, 0, 0, -1, -2, -2, -1, -1, 1], n = 2, roots (coordinates, <f,f>): [([1, -1, 1, -1, 1, -1, 0, -1, 0, -1, 1, 0, 2, -1, 1, -1, 0, 0, 0, 0], '4')]
+   EXAMPLE crossed roots but no hidden root: base pair 103, P_0 = [-1, -1, -2, -1, -1, 0, 1, 2, 2, 3, 1, 2, 0, 0, -1, -2, -2, -1, -1, 1], n = 4, roots (coordinates, <f,f>): [([1, -1, 1, -1, 1, -1, 0, -1, 0, -1, 1, 0, 2, -1, 1, -1, 0, 0, 0, 0], '4')]
+   EXAMPLE crossed roots but no hidden root: base pair 103, P_0 = [-1, -1, -2, -1, -1, 0, 1, 2, 2, 3, 1, 2, 0, 0, -1, -2, -2, -1, -1, 1], n = 8, roots (coordinates, <f,f>): [([1, -1, 1, -1, 1, -1, 0, -1, 0, -1, 1, 0, 2, -1, 1, -1, 0, 0, 0, 0], '4')]
+   EXAMPLE crossed roots but no hidden root: base pair 103, P_0 = [-1, -1, -2, -1, -1, 0, 1, 2, 2, 3, 1, 2, 0, 0, -1, -2, -2, -1, -1, 1], n = 16, roots (coordinates, <f,f>): [([1, -1, 1, -1, 1, -1, 0, -1, 0, -1, 1, 0, 2, -1, 1, -1, 0, 0, 0, 0], '4')]
+   EXAMPLE crossed roots but no hidden root: base pair 103, P_0 = [-1, -1, -2, -1, -1, 0, 1, 2, 2, 3, 1, 2, 0, 0, -1, -2, -2, -1, -1, 1], n = 22, roots (coordinates, <f,f>): [([1, -1, 1, -1, 1, -1, 0, -1, 0, -1, 1, 0, 2, -1, 1, -1, 0, 0, 0, 0], '4')]
+   EXAMPLE crossed roots but no hidden root: base pair 374, P_0 = [-1, -1, -1, 0, 1, 2, 1, 0, -2, -1, -1, 2, 2, 2, 0, -1, -2, -1, -1, 1], n = 2, roots (coordinates, <f,f>): [([0, -1, 1, 0, 1, 0, 0, 0, 1, 0, 0, -1, 0, -1, 1, 0, 0, 0, 0, 0], '4')]
+   EXAMPLE crossed roots but no hidden root: base pair 374, P_0 = [-1, -1, -1, 0, 1, 2, 1, 0, -2, -1, -1, 2, 2, 2, 0, -1, -2, -1, -1, 1], n = 4, roots (coordinates, <f,f>): [([0, -1, 1, 0, 1, 0, 0, 0, 1, 0, 0, -1, 0, -1, 1, 0, 0, 0, 0, 0], '4')]
+   EXAMPLE crossed roots but no hidden root: base pair 374, P_0 = [-1, -1, -1, 0, 1, 2, 1, 0, -2, -1, -1, 2, 2, 2, 0, -1, -2, -1, -1, 1], n = 8, roots (coordinates, <f,f>): [([0, -1, 1, 0, 1, 0, 0, 0, 1, 0, 0, -1, 0, -1, 1, 0, 0, 0, 0, 0], '4')]
+   EXAMPLE crossed roots but no hidden root: base pair 374, P_0 = [-1, -1, -1, 0, 1, 2, 1, 0, -2, -1, -1, 2, 2, 2, 0, -1, -2, -1, -1, 1], n = 16, roots (coordinates, <f,f>): [([0, -1, 1, 0, 1, 0, 0, 0, 1, 0, 0, -1, 0, -1, 1, 0, 0, 0, 0, 0], '4')]
+raised pairs with crossed roots and no hidden root (predicted): 13
+time: 141 s
+ALL CHECKS PASSED

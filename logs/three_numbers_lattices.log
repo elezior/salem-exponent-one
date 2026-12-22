@@ -1,0 +1,4 @@
+degree 26: rank 26, S0 = M: True, even: True, determinant -454597, signature (25, 1), z is an isometry: True, <v0,v0> = 2, S0(1) = -13, <f,f> = 28/13 = 1 - 2c': True, A = 0.031549  -> ok
+degree 36: rank 36, S0 = M: True, even: True, determinant -343, signature (35, 1), z is an isometry: True, <v0,v0> = 2, S0(1) = -7, <f,f> = 4 = 1 - 2c': True, A = 0.058698  -> ok
+degree 34: rank 36, S0 = M Phi_6: True, even: True, determinant -30603, signature (35, 1), z is an isometry: True, <v0,v0> = 2, S0(1) = -1, <f,f> = 4 = 1 - 2c': True, A = 0.017188  -> ok
+ALL CHECKS PASSED

@@ -1,0 +1,11 @@
+the 47 polynomials of the list: reciprocal, irreducible, one root outside the unit circle, values as printed
+distinct numbers produced with the exponent 2 by the 576 pairs: 41
+known numbers produced with the exponent 2: 41; not produced: 6
+   degree 26  1.281691371528  [1, 0, 0, 0, 0, 0, -1, -1, -1, -1, -1, -1, -1, -1]
+   degree 44  1.285199179205  [1, -1, 0, 0, 0, 0, 0, -1, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+   degree 40  1.292418657582  [1, 0, 0, -1, 0, -1, 0, -1, 0, -1, 0, -1, 0, 0, 1, 0, 1, 0, 1, 0, 1]
+   degree 46  1.292900721780  [1, 0, 0, 0, -1, -1, -1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1]
+   degree 34  1.296210659593  [1, -1, 0, -1, 0, 1, 0, 1, -2, 0, 0, 1, 1, -1, -1, -1, 1, 1]
+   degree 36  1.298429835475  [1, 1, 0, -1, -2, -2, -1, 0, 1, 1, 0, -1, -1, 0, 1, 1, 0, -1, -1]
+numbers of the 576 pairs which are not in the list of 47: 0
+ALL CHECKS PASSED

@@ -1,0 +1,4 @@
+degree 26  1.281691371528  supplement [1, 2, 3, 4, 5, 6, 8, 10, 12]  degree of Q 26: measures 1  (nodes 64339, largest level 10732, 75 s)
+   FOUND: supplement used [], atom at 2: False, A = 0.031548625, c' = -15/26, pair: None, m' = 2, P' = [-1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 4, 4, 4, 3, 2, 1, 0, -1, -2, -1, -1, -1, -1, -1, 1]
+time: 75 s
+ALL CHECKS PASSED

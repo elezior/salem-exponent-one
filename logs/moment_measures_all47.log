@@ -1,0 +1,54 @@
+the 47 known Salem numbers below 1.3, measures carried by the roots of R alone (no supplement)
+   degree 10  1.1762808182  level 1: True  measures: 10  pairs: 10 (lists: 10, equal: True)  c' < 0: []  nodes 75
+   degree 18  1.1883681475  level 1: True  measures: 10  pairs: 10 (lists: 10, equal: True)  c' < 0: []  nodes 606
+   degree 14  1.2000265239  level 1: True  measures:  5  pairs:  5 (lists:  5, equal: True)  c' < 0: []  nodes 257
+   degree 14  1.2026167436  level 1: True  measures:  3  pairs:  3 (lists:  3, equal: True)  c' < 0: []  nodes 257
+   degree 10  1.2163916611  level 1: True  measures: 11  pairs: 11 (lists: 11, equal: True)  c' < 0: []  nodes 75
+   degree 18  1.2197208590  level 1: True  measures: 11  pairs: 10 (lists: 10, equal: True)  c' < 0: ['-1/2']  nodes 649
+   degree 10  1.2303914344  level 1: True  measures:  6  pairs:  6 (lists:  6, equal: True)  c' < 0: []  nodes 75
+   degree 20  1.2326135485  level 1: True  measures:  4  pairs:  4 (lists:  4, equal: True)  c' < 0: []  nodes 940
+   degree 22  1.2356645803  level 1: True  measures:  5  pairs:  4 (lists:  4, equal: True)  c' < 0: ['-3/2']  nodes 1308
+   degree 16  1.2363179318  level 1: True  measures: 10  pairs:  9 (lists:  9, equal: True)  c' < 0: ['-1/2']  nodes 437
+   degree 26  1.2375048212  level 1: True  measures:  2  pairs:  1 (lists:  1, equal: True)  c' < 0: ['-11/2']  nodes 2379
+   degree 12  1.2407264236  level 1: True  measures:  6  pairs:  6 (lists:  6, equal: True)  c' < 0: []  nodes 144
+   degree 18  1.2527759374  level 1: True  measures:  4  pairs:  4 (lists:  4, equal: True)  c' < 0: []  nodes 691
+   degree 20  1.2533306502  level 1: True  measures:  5  pairs:  3 (lists:  3, equal: True)  c' < 0: ['-1/2', '-1/2']  nodes 988
+   degree 14  1.2550935167  level 1: True  measures:  3  pairs:  3 (lists:  3, equal: True)  c' < 0: []  nodes 268
+   degree 18  1.2562211543  level 1: True  measures: 12  pairs:  9 (lists:  9, equal: True)  c' < 0: ['-1/2', '-1/2', '-3/2']  nodes 694
+   degree 24  1.2601035403  level 1: True  measures:  1  pairs:  1 (lists:  1, equal: True)  c' < 0: []  nodes 1934
+   degree 22  1.2602842368  level 1: True  measures:  3  pairs:  2 (lists:  2, equal: True)  c' < 0: ['-1/2']  nodes 1410
+   degree 10  1.2612309611  level 1: True  measures: 12  pairs: 12 (lists: 12, equal: True)  c' < 0: []  nodes 76
+   degree 26  1.2630381399  level 1: True  measures:  4  pairs:  2 (lists:  2, equal: True)  c' < 0: ['-13/2', '-17/2']  nodes 2710
+   degree 14  1.2672964425  level 1: True  measures: 11  pairs: 11 (lists: 11, equal: True)  c' < 0: []  nodes 273
+   degree 22  1.2767796740  level 1: True  measures:  2  pairs:  1 (lists:  1, equal: True)  c' < 0: ['-1/2']  nodes 1514
+   degree  8  1.2806381562  level 1: True  measures:  7  pairs:  7 (lists:  7, equal: True)  c' < 0: []  nodes 35
+   degree 26  1.2816913715  level 1: False measures:  1  pairs:  0 (lists:  0, equal: True)  c' < 0: ['-15/26']  nodes 2994
+   degree 20  1.2824955606  level 1: True  measures:  3  pairs:  2 (lists:  2, equal: True)  c' < 0: ['-1/2']  nodes 1113
+   degree 18  1.2846165509  level 1: True  measures:  4  pairs:  4 (lists:  4, equal: True)  c' < 0: []  nodes 763
+   degree 26  1.2847468215  level 1: True  measures:  2  pairs:  1 (lists:  1, equal: True)  c' < 0: ['-3/2']  nodes 3053
+   degree 30  1.2850993636  level 1: True  measures:  6  pairs:  3 (lists:  3, equal: True)  c' < 0: ['-31/18', '-17/6', '-61/18']  nodes 5633
+   degree 30  1.2851215201  level 1: True  measures:  0  pairs:  0 (lists:  0, equal: True)  c' < 0: []  nodes 5633
+   degree 30  1.2851856707  level 1: True  measures:  1  pairs:  0 (lists:  0, equal: True)  c' < 0: ['-3/10']  nodes 5638
+   degree 26  1.2851967267  level 1: True  measures:  3  pairs:  1 (lists:  1, equal: True)  c' < 0: ['-9/2', '-5/2']  nodes 3061
+   degree 44  1.2851991792  level 1: False measures:  0  pairs:  0 (lists:  0, equal: True)  c' < 0: []  nodes 31152
+   degree 30  1.2852354362  level 1: True  measures:  0  pairs:  0 (lists:  0, equal: True)  c' < 0: []  nodes 5639
+   degree 34  1.2854090647  level 1: True  measures:  1  pairs:  1 (lists:  1, equal: True)  c' < 0: []  nodes 9864
+   degree 18  1.2863959668  level 1: True  measures:  1  pairs:  1 (lists:  1, equal: True)  c' < 0: []  nodes 764
+   degree 26  1.2867301820  level 1: True  measures:  4  pairs:  2 (lists:  2, equal: True)  c' < 0: ['-7/2', '-25/2']  nodes 3077
+   degree 24  1.2917414257  level 1: True  measures:  2  pairs:  2 (lists:  2, equal: True)  c' < 0: []  nodes 2274
+   degree 20  1.2920391060  level 1: True  measures:  5  pairs:  3 (lists:  3, equal: True)  c' < 0: ['-1/2', '-3/2']  nodes 1140
+   degree 40  1.2924186575  level 1: False measures:  0  pairs:  0 (lists:  0, equal: True)  c' < 0: []  nodes 22004
+   degree 46  1.2929007217  level 1: False measures:  0  pairs:  0 (lists:  0, equal: True)  c' < 0: []  nodes 42937
+   degree 10  1.2934859531  level 1: True  measures: 14  pairs: 13 (lists: 13, equal: True)  c' < 0: ['-1/2']  nodes 76
+   degree 18  1.2956753719  level 1: True  measures: 13  pairs:  8 (lists:  8, equal: True)  c' < 0: ['-1/2', '-3/2', '-1/2', '-3/2', '-5/2']  nodes 774
+   degree 34  1.2962106595  level 1: False measures:  0  pairs:  0 (lists:  0, equal: True)  c' < 0: []  nodes 10850
+   degree 22  1.2964213651  level 1: True  measures:  4  pairs:  3 (lists:  3, equal: True)  c' < 0: ['-5/2']  nodes 1666
+   degree 28  1.2968213737  level 1: True  measures:  3  pairs:  2 (lists:  2, equal: True)  c' < 0: ['-37/6']  nodes 4481
+   degree 36  1.2984298354  level 1: False measures:  1  pairs:  0 (lists:  0, equal: True)  c' < 0: ['-3/2']  nodes 14474
+   degree 26  1.2997448694  level 1: True  measures:  2  pairs:  1 (lists:  1, equal: True)  c' < 0: ['-3/2']  nodes 3297
+   {'numbers': 47, 'measures': 217, "measures with c' >= 0 (pairs)": 181, "measures with c' < 0": 36, 'numbers for which the pairs found = the pairs of the lists with S0 = M': 47, 'numbers of level 1 (41)': 41, 'measures for the six numbers outside': 2}  (52 s)
+   EXPECT for the 47 numbers, the pairs found = the pairs of the lists with S0 = M ok  (computed 47)
+   EXPECT measures without supplement: total, with c' >= 0 (pairs), with c' < 0 ok  (computed (217, 181, 36))
+   EXPECT measures without supplement for the six numbers which no exponent >= 2 produces ok  (computed 2)
+time: 52 s
+ALL CHECKS PASSED

@@ -1,8 +1,9 @@
 # Salem's construction with exponent one: reflections hidden in the lattice of a pair
 
-Preprint of 22 December 2026, **not refereed**. This repository: https://github.com/elezior/salem-exponent-one .
+Preprint, **version 2 of 22 December 2026**, **not refereed**. This repository:
+https://github.com/elezior/salem-exponent-one .
 Zenodo, all versions: [doi:10.5281/zenodo.25514173](https://doi.org/10.5281/zenodo.25514173) (version 1:
-doi:10.5281/zenodo.25514174).
+doi:10.5281/zenodo.25514174; version 2: doi:10.5281/zenodo.25515964).
 
 Author: Timothy Alec Salem (independent researcher). Written with the assistance of an AI system (Claude,
 Anthropic), under the author's direction.
@@ -19,7 +20,7 @@ polynomials `z^m P(z) ± P*(z)`.
   for Salem numbers. **This note does not solve it.** It gives a criterion which settles some pairs `(P, 1)`,
   and it shows exactly where the criterion stops.
 
-## What is proved
+## What is proved (version 1)
 
 1. **Theorem 2 (a dictionary).** The numbers obtained with an exponent `m >= 2` are exactly the spectral radii of
    the isometries `g` of even Lorentzian lattices for which some root `rho` (a vector of norm 2) satisfies:
@@ -38,55 +39,106 @@ polynomials `z^m P(z) ± P*(z)`.
    `(P_0, m_0)`. It exists exactly when a resultant is `±1`.
 4. **Example 8.** With Lehmer's polynomial `L` and `C = z (z+1)(z^2+z+1)(1 - z^5)`, the polynomials `P_k` defined
    by `z P_k = z^(k-9) L + (z^(k-9) - 1) C`, `k >= 11`, are Pisot polynomials, and `(P_k, 1)` gives Lehmer's
-   number. For `k >= 17` no coefficient `f_j(P_k, 1)` vanishes, so the level lowering never applies. The hidden
-   root of Proposition 7 exists for `k - 9 = 2, 3, 5, 6, 7, 9, 10, 11, 13, 17, 18, 21, 23, 27, 29, 34, 37, 47,
-   63, 65, 74` (the values up to 200). For `k = 21, 23, 24` and thirteen other values of `k <= 47` the axis
-   crosses no mirror of a root: there the method says nothing, although the number is Lehmer's number.
+   number. For `k >= 17` no coefficient `f_j(P_k, 1)` vanishes, so the level lowering never applies.
+
+## What version 2 adds
+
+5. **Proposition 16 (the roots crossed in the lattice of a raised pair).** When the mass of `(P_0, m_0)` is at
+   least 1/2, the roots crossed by the axis of `V` in the lattice of the raised pair are exactly the images of
+   the roots crossed in the lattice of `(P_0, m_0)` which are divisible by `1 + z + ... + z^(n-1)`; and such a
+   root is a hidden root exactly when the root it comes from satisfies (c).
+   **Corollary 17:** for the polynomials `P_k` the number of crossed roots in one period is 10, 1 or 0, with an
+   explicit rule (10 when `1 + z + ... + z^(n-1)` is a unit modulo `L`, `n = k - 9`; 1 when it generates the
+   ideal `(1 + z^2)`; 0 otherwise). For `2 <= n <= 400`: 10 roots for 21 values of `n`, one root for
+   `n = 4, 8, 16, 20, 40`, none for the other 373 values.
+6. **Example 18: a crossed root does not imply a hidden root.** For
+   `P = z^8 - 4z^7 + z^6 - 2z^5 + 2z^4 - 3z^3 - z - 1` the pair `(P, 1)` gives 2.225867...; in the lattice of
+   `(P, 2)` (rank 9) the axis of `V` crosses the mirror of exactly one root, and this root fails (iii). Version 1
+   asked whether this can happen.
+7. **Corollary 19 (the dictionary for measures).** The pairs with `m >= 2` which give `tau` are the probability
+   measures `mu` with finite support in `[-2, 2) ∪ {tau + 1/tau}`, with integral moments and a mass at
+   `tau + 1/tau`, such that `∫ d mu/(2 - y) <= 1/2`. **Proposition 20:** a measure which violates the
+   inequality is Salem's construction applied to a polynomial with exactly two roots outside the unit circle,
+   both real, one on each side of `tau`.
+8. **An exact search of these measures** (tree of integral moments, exact arithmetic) for the 47 known Salem
+   numbers below 1.3 (list of M. J. Mossinghoff):
+   - without cyclotomic supplement: 217 measures; 181 satisfy the inequality, and they are **exactly** the pairs
+     of the lists of doi:10.5281/zenodo.25092717 whose polynomial is the minimal polynomial of the number, for
+     each of the 47 numbers (a check of those lists by an unrelated method); 36 violate it;
+   - with all the cyclotomic polynomials of degree at most 4 as possible supplements (and the point 1): 517
+     measures; 377 are pairs, and for each of the 47 numbers they are again **exactly** the pairs of those lists
+     whose polynomial is the minimal polynomial times distinct cyclotomic polynomials of degree at most 4; of
+     the 140 others, 62 have a mass at the point 1 and 78 violate the inequality;
+   - **Example 22:** of the six known numbers which no exponent `>= 2` gives, three carry a measure (which
+     violates the inequality): 1.281691... (degree 26), 1.298429... (degree 36), and 1.296210... (degree 34,
+     with the cyclotomic supplement of order 6). So these three numbers are spectral radii of lattice isometries
+     whose axis crosses the mirror of a root, and condition (c) of Theorem 2 cannot be dropped even if one only
+     asks which numbers are obtained. For each of them, the exponent 1 of the same polynomial gives a number
+     which *is* obtained with an exponent `>= 2` (Remark 23);
+   - for the three other numbers (degrees 44, 40, 46) no measure was found with any supplement made of
+     cyclotomic polynomials of degree at most 4, nor with the supplements of small degree which are tied to the
+     number by a resultant (Lemma 21).
 
 ## What is not proved
 
 - Nothing bounds the exponent 1 in general. The criterion is sufficient only. A number of the exponents
   `>= 2` can have representations `(P, 1)` without hidden root (2431 of the 2975 pairs of the test family;
-  the `P_k` above), and a Salem number which is not given by an exponent `>= 2` has no hidden root at all.
+  the `P_k` above; Example 18), and a Salem number which is not given by an exponent `>= 2` has no hidden root
+  at all.
 - The inequalities with Lehmer's number rest on doi:10.5281/zenodo.25512688 and on the preprints behind it,
-  none of them refereed.
+  none of them refereed. So does the statement that the six numbers above are not given by an exponent `>= 2`.
 - Theorem A of S. Chen's preprint asserts the inequality under condition (a) alone. It has not been verified
-  here and it is not used. If it is correct, what this note adds is that the number is given by an exponent at
-  least 2, by a determined pair, and the exact conditions (b), (c) for this.
+  here and it is not used. If it is correct, it applies to the three numbers of Example 22, to which nothing
+  proved here applies.
+- The searches with supplements cover the supplements stated, not all of them.
 - Nothing here is formalised (no Lean file).
 
 ## The programs
 
-Python 3 with `numpy` and `python-flint`. One command, about one minute:
+Python 3 with `numpy` and `python-flint`.
 
     cd code
-    python run_all.py
+    python run_all.py            (about twelve minutes)
+    python run_all.py --long     (also the four long searches with supplements, in parallel, one of them on many
+                                  cores; about twenty minutes more on a machine with 28 threads)
 
-It runs the two programs below and writes `logs/exponent_one_checks.log`, `logs/exponent_one_raising.log` and
-`logs/status.txt`. Every count quoted in the note is compared with the value computed (lines `EXPECT`): 51 and
-27 comparisons, all passed; both logs end with `ALL CHECKS PASSED`.
+Logs are written to `logs/` and `logs/long_runs/`. The logs of this repository are those of one run with
+`--long` (22 December 2026): `logs/status_long.txt` lists the ten standard runs (95 comparisons) and the four
+long ones, and ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the value computed
+(lines `EXPECT`). `logs/long_runs/` also holds the logs of six earlier runs
+`moment_measures.py one <i> 1,2,3,4,5,6,8,10,12` (the six numbers one at a time, same program); the run on the
+47 numbers now contains them.
 
-- `exponent_one_checks.py` — for a lattice and an isometry, lists all the roots whose mirror is crossed by the
-  axis in one period (program of doi:10.5281/zenodo.25377800), computes for each the integers
-  `<rho, g^k rho>`, recovers the rational function, tests the polynomial `P'`, and compares the number exactly.
-  Part 1: the 22 known pairs `(P, 2)` of mass less than 1/2 with a number up to 33/25 (145 roots, all hidden
-  roots). Part 2: a family of 2975 pairs (1265 crossed roots; 1221 orthogonal to the fixed vector, of which 1180
-  satisfy (iii) and give pairs, 41 do not and give no pair; 544 pairs with a hidden root, 109 of them without
-  vanishing coefficient). Part 3: the lattices of 538 pairs with the isometry `U` (2040 roots, 1874 with (c)).
-  Part 4: the examples of the note. In all, 3406 roots: `P'` is a Pisot polynomial exactly when (c) holds.
-- `exponent_one_raising.py` — Proposition 7 on 370 cases (75 pairs, `n = 2..6`), and Example 8 for
-  `11 <= k <= 56` (identities, Pisot test, coefficients up to index 3000, the root `h`), with the complete list
-  of the crossed roots for `11 <= k <= 47`: 10 roots for 17 values of `k`, one root for 4 values, none for 16.
+- `known47.py` — the 47 known Salem numbers below 1.3 (rows in `out/known47_rows.json`, copied from
+  M. J. Mossinghoff's list "Small Salem numbers", web page last modified 5 June 2009, copy of 23 February 2021
+  in the Internet Archive); every polynomial is checked (reciprocal, irreducible, one root outside the unit
+  circle, value); 41 of them are given by the 576 pairs with exponent 2, six are not.
+- `exponent_one_checks.py` — all the roots crossed by the axis in one period (program of
+  doi:10.5281/zenodo.25377800), for the 22 known pairs of mass less than 1/2, a family of 2975 pairs, and the
+  lattices of 538 pairs; 3406 roots: `P'` is a Pisot polynomial exactly when (c) holds.
+- `exponent_one_raising.py` — Proposition 7 on 370 cases and Example 8 for `11 <= k <= 56`.
+- `crossed_roots_raising.py` — Proposition 16 and Corollary 17: the ten roots of the lattice of
+  `(z^3 - z - 1, 8)`; prediction against direct enumeration for `n <= 38` and for 3443 other cases.
+- `no_hidden_root_examples.py` — Example 18 and thirteen other pairs with a crossed root and no hidden root.
+- `moment_measures.py` — the search of the measures: `lehmer` (ten measures), `all47` (the 47 numbers without
+  supplement, against the lists of pairs), `all47supp <j,j,...> <processes>` (the 47 numbers with supplements,
+  against the lists of pairs), `one <i> <j,j,...>` (one of the six numbers with a supplement).
+- `outside_measures_details.py` — the polynomials `P'` of the measures which violate the inequality, and the
+  three numbers of Example 22.
+- `three_numbers_lattices.py` — the lattices of the three numbers of Example 22 built directly from the
+  polynomials `P'` (even, signature (r-1, 1), isometry, norm of `f`), without the search.
 - `hidden_roots_axis.py`, `views_lib.py`, `lattice_view.py`, `reduction.py`, `two_exponents.py`, `salem_m.py`,
   `check_levels_of_powers.py` — modules (the last six are those of the repository
   https://github.com/elezior/salem-exponent-two, unchanged).
-- `code/out/` — the lists of pairs used: the 576 pairs with exponent 2 up to 13/10 of
-  doi:10.5281/zenodo.25092717 and the 159 pairs between 13/10 and 33/25 of doi:10.5281/zenodo.25512688.
+- `code/out/` — data: the 576 pairs with exponent 2 up to 13/10 and the pairs with exponent at least 3 of
+  doi:10.5281/zenodo.25092717, the 159 pairs between 13/10 and 33/25 of doi:10.5281/zenodo.25512688, the 47
+  rows of the list of known numbers, and the results of the searches with supplements.
 
 ## Files
 
-- `salem_exponent_one.pdf`, `salem_exponent_one.tex` — the note (12 pages).
-- `code/`, `logs/` — programs, data and the logs of the run of 22 December 2026.
+- `salem_exponent_one.pdf`, `salem_exponent_one.tex` — the note, version 2.
+- `code/`, `logs/` — programs, data and logs.
+- Version 1 is the commit 11cfc5f of this repository and the Zenodo record 25514174.
 
 ## Licence
 

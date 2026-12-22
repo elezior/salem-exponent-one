@@ -111,5 +111,5 @@
    EXPECT degree 5: crossed roots (pairs, orthogonal to f without (iii), not orthogonal to f) ok  (computed (3, 3, 2))
    EXPECT degree 5: norms <f_rho,f_rho> of the roots without (iii)           ok  (computed ['2', '3', '3'])
 total: 145 + 1221 + 2040 = 3406 roots with (a) and (b)
-time: 36 s
+time: 38 s
 ALL CHECKS PASSED

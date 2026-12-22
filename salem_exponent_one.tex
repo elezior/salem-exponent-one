@@ -29,7 +29,7 @@
 reflections hidden in the lattice of a pair}
 \author{Timothy Alec Salem}
 \address{Independent researcher}
-\date{22 December 2026}
+\date{22 December 2026 (version 2)}
 \subjclass[2020]{11R06, 11H56, 20F55}
 \keywords{Salem numbers, Pisot numbers, Salem's construction, Lehmer's problem, Lorentzian lattices, reflections}
 \dedicatory{To the memory of my great-grandfather Rapha\"el Salem (1898--1963)}
@@ -52,8 +52,24 @@ Lehmer's polynomial $L$, the polynomials $P_k$ defined by
 $zP_k=z^{k-9}L+(z^{k-9}-1)\,z(z+1)(z^2+z+1)(1-z^5)$, $k\ge11$, are Pisot polynomials for which the exponent $1$
 gives Lehmer's number; for $k\ge17$ the earlier criterion never applies to them, the new one applies for
 $k=17,18,19,20,22,25,26,\dots$, and for $k=21,23,24,\dots$ the axis crosses no mirror of a root. None of this
-bounds the exponent $1$ in general. The statements were tested on $3406$ roots. This note is a preprint and has not been
-refereed.
+bounds the exponent $1$ in general. The statements were tested on $3406$ roots.
+
+Version~2 adds three things. (4)~When the pair one raises has a mass at least $\frac12$ at the point $1$, the
+roots crossed in the lattice of the raised pair are exactly the crossed roots of the lattice one started from
+which are divisible by $1+z+\dots+z^{n-1}$; this explains the numbers found for the polynomials $P_k$, and it
+gives pairs $(P,1)$ with a crossed root and no hidden root, which answers in the negative a question of
+version~1. (5)~Statement~(1) in terms of measures: the pairs with exponent at least $2$ are the finitely
+supported probability measures $\mu$ on $[-2,2)\cup\{\tau+1/\tau\}$ with integral moments and a mass at
+$\tau+1/\tau$, such that $\int d\mu/(2-y)\le\frac12$. (6)~An exact search of these measures
+for the $47$ known Salem numbers below $13/10$: without cyclotomic supplement it finds $217$ measures, of
+which $181$ satisfy the inequality and are exactly the known pairs (with the cyclotomic polynomials of degree
+at most $4$ as supplements: $517$ measures and $377$ pairs, again exactly the known ones); and three of the six
+known numbers which
+no exponent at least $2$ produces ($1.281691\ldots$, $1.296210\ldots$ and $1.298429\ldots$) carry a measure
+which violates the inequality. So they are spectral radii of lattice isometries whose axis crosses the mirror
+of a root, and the norm condition of~(1) cannot be dropped, even if one only asks which numbers are obtained.
+Such a measure is always Salem's construction applied to a polynomial with two real roots outside the unit
+circle. This note is a preprint and has not been refereed.
 \end{abstract}
 
 \maketitle
@@ -253,6 +269,33 @@ has representations $(P,1)$ without any hidden root.
 \end{itemize}
 \end{example}
 
+\subsection*{Added in version 2}
+Sections~\ref{sec:structure} and~\ref{sec:measures} are new; the statements of version~1 and their numbers are
+unchanged.
+\begin{itemize}
+\item Proposition~\ref{prop:structure} describes all the roots crossed in the lattice of a raised pair, when
+the mass of the pair one starts from is at least $\frac12$: they come from the roots crossed in the lattice of
+that pair which are divisible by $1+z+\dots+z^{n-1}$. Corollary~\ref{cor:familycount} deduces the exact number
+of crossed roots for the polynomials $P_k$ ($10$, $1$ or $0$), which version~1 had only observed.
+\item Example~\ref{ex:nohidden} is a pair $(P,1)$, with $P$ of degree $8$, for which the axis of $V$ crosses
+the mirror of a root and there is no hidden root. Version~1 asked whether this can happen
+(Remark~\ref{rem:question}).
+\item Corollary~\ref{cor:measure} states Theorem~\ref{thm:dict} for measures: the pairs with $m\ge2$ which
+produce $\tau$ are the probability measures with integral moments carried by $[-2,2)\cup\{\tau+1/\tau\}$, with
+a mass at $\tau+1/\tau$, such that $\int d\mu/(2-y)\le\frac12$.
+\item Proposition~\ref{prop:tworoots}: a root which satisfies (a) and (b) and not (c) is Salem's construction
+applied to a polynomial with exactly two roots outside the unit circle, both real, one on each side of $\tau$.
+\item These measures are listed by an exact search for the $47$ known Salem numbers below $13/10$
+(Section~\ref{sec:measures}). Without cyclotomic supplement there are $217$ measures; the $181$ which satisfy
+the inequality are exactly the known pairs with these numbers. With the cyclotomic polynomials of degree at
+most $4$ as supplements there are $517$ measures, and $377$ pairs, again exactly the known ones. This is a
+check of the lists of \cite{SalemExp3} by an unrelated method. Example~\ref{ex:two} gives three Salem numbers
+which are not produced with an exponent at least $2$ and nevertheless carry a measure, that is, a root whose
+mirror is crossed by the axis. So the conditions of Theorem~\ref{thm:dict} do not only select roots: they
+select numbers. For the three other known numbers which no exponent at least $2$ produces, no measure was found
+with the cyclotomic supplements which were tried.
+\end{itemize}
+
 \subsection*{What is not proved}
 Theorem~\ref{thm:one} gives a sufficient condition. It does not bound the numbers of the exponent $1$ in
 general, and it cannot: a number produced with an exponent at least $2$ may have representations $(P,1)$
@@ -261,7 +304,10 @@ family of Section~\ref{sec:data}), and a Salem number which is not produced with
 no hidden root in any of its representations. The tests of Section~\ref{sec:data} are tests; the proofs do not
 depend on them, except for the statements of Example~\ref{ex:family} which are marked as computations.
 Theorem~\ref{thm:known}, on which the inequalities with $\lam$ rest, is a preprint with a chain of earlier
-preprints behind it, none of them refereed. Nothing in this note is formalised.
+preprints behind it, none of them refereed; the statement that six of the known numbers below $13/10$ are not
+produced with an exponent at least $2$ rests on the same preprint. The searches of Section~\ref{sec:measures}
+are complete for the supports which are stated, and say nothing on larger cyclotomic supplements. Nothing in
+this note is formalised.
 
 I searched arXiv, Zenodo and GitHub (repositories, code, and the pull requests of the project
 \texttt{lefttosolve2/open-math-agents}) on 22 December 2026 for the statements of this note and did not find
@@ -274,7 +320,11 @@ arithmetic a list of conditions, among which are the absence of the factor $z-1$
 $1$ --- in the terms used here, (b) and (c) --- and deduces by a winding number argument that the recovered
 polynomial is a Pisot polynomial. What is added here is the general statement that (b) and (c) are exactly the
 conditions under which a crossed root comes from a pair (Theorem~\ref{thm:dict}), its application to the
-isometry $V$ (Theorem~\ref{thm:one}), and Proposition~\ref{prop:raise}.
+isometry $V$ (Theorem~\ref{thm:one}), and Proposition~\ref{prop:raise}. For version~2 the search was repeated
+on the same day for the statements of Sections~\ref{sec:structure} and~\ref{sec:measures}; measures with
+integral moments attached to Salem numbers are studied in \cite{Huang} and \cite{ChenTransverse}, and I did
+not find there, or elsewhere, the inequality of Corollary~\ref{cor:measure}, Proposition~\ref{prop:tworoots},
+or the facts of Example~\ref{ex:two}.
 
 \section{The objects}\label{sec:recall}
 
@@ -419,7 +469,8 @@ with $F=\frac12-x^{m'}P'/(x^{m'}P'+\eps'P'^*)$, the polynomials $x^{m'}P'$ and $
 not a Pisot polynomial with $\eps'=\operatorname{sgn}P'(0)$: otherwise $(P',m')$ would be a pair which produces
 $\tau$ and, by Lemma~\ref{lem:P}(a), the coefficient $c'$ of $P_1$ in $F$ would be at least $0$. In all the
 cases computed in Section~\ref{sec:data} ($207$ roots) $P'$ has exactly two roots outside the unit circle; they
-are real, one smaller and one larger than $\tau$. When
+are real, one smaller and one larger than $\tau$. (This is general: Proposition~\ref{prop:tworoots}, added in
+version~2.) When
 (b) fails, the sequence $r_k$ defined by $r_0=1$, $r_1=0$ and \eqref{eq:second} contains a term in $k^2$, and
 its series has a triple pole at $1$.
 \end{remark}
@@ -702,7 +753,7 @@ agrees with Theorem~\ref{thm:dict} and Remark~\ref{rem:c}: $P'$ is a Pisot polyn
 
 \section{Remarks and questions}
 
-\begin{remark}
+\begin{remark}\label{rem:chenquestion}
 In the terms of \cite{ChenTransverse}, a root which satisfies (a) is a transverse integral mirror, and
 Theorem~A of that preprint, if its proof is correct, gives $\tau_1\ge\lam$ as soon as the axis of $V$ crosses
 the mirror of one root. Its last section asks whether every Salem polynomial has a strict integral interlacer
@@ -710,15 +761,17 @@ after a cyclotomic supplement, which by its Theorem~C means a realisation with a
 The lattice of $(P,2)$ with the isometry $V$ is a realisation of the Salem number $\tau_1$ produced by
 $(P,1)$, and every Salem number has infinitely many of them; but Section~\ref{sec:data} shows that the axis of
 $V$ often crosses no mirror of a root (a vector of norm $2$; the other vectors whose reflection preserves the
-lattice were not examined), even when the number is $\lam$.
+lattice were not examined), even when the number is $\lam$. (Version~2: Section~\ref{sec:measures} looks for
+such realisations directly, for the known numbers below $13/10$.)
 \end{remark}
 
-\begin{remark}
-In all the cases computed --- the $22$ pairs, the family of $2975$ pairs and the polynomials $P_k$ --- a pair
-$(P,1)$ for which the axis of $V$ crosses the mirror of some root has a hidden root. I do not know whether
-this is general. For the polynomials $P_k$, $11\le k\le47$, the number of roots crossed in one period was
-$10$, $1$ or $0$ according as the resultant of $L$ and $z^{k-9}-1$ was $\pm1$, $\pm9$ or larger in absolute
-value; I have no proof of this.
+\begin{remark}\label{rem:question}
+In all the cases computed for version~1 --- the $22$ pairs, the family of $2975$ pairs and the polynomials
+$P_k$ --- a pair $(P,1)$ for which the axis of $V$ crosses the mirror of some root has a hidden root, and
+version~1 asked whether this is general. It is not: see Example~\ref{ex:nohidden}. Version~1 also observed
+that for the polynomials $P_k$, $11\le k\le47$, the number of roots crossed in one period is $10$, $1$ or $0$
+according as the resultant of $L$ and $z^{k-9}-1$ is $\pm1$, $\pm9$ or larger in absolute value; this is now
+Corollary~\ref{cor:familycount}.
 \end{remark}
 
 \begin{remark}
@@ -734,6 +787,340 @@ Theorem~\ref{thm:dict}: the axis of $V$ does not cross the mirror of $v_0$, and 
 fixed vector $f$. What Theorem~\ref{thm:one} looks for is another root of the same lattice which does better.
 \end{remark}
 
+\section{The roots crossed in the lattice of a raised pair}\label{sec:structure}
+
+This section and the next one were added in version~2. Let $(P_0,m_0)$, $m_0\ge2$, produce $\tau$, with the
+notation of Proposition~\ref{prop:raise}; let $\Lambda_0=\Z[z,z^{-1}]/(S_0^\circ)$ be its lattice, with the
+isometry $U_0$ and the form $\ip\cdot\cdot_0$. Let $n\ge2$ with $c_0\ge\frac12-\frac1{2n}$, let $(P,1)$ be the
+raised pair, and $\Lambda$, $V$, $\alpha_j$, $\psi$ as in Theorem~\ref{thm:one} for the pair $(P,2)$. Put
+$\omega=1+z+\dots+z^{n-1}$.
+
+\begin{proposition}\label{prop:structure}
+\emph{(a)} There is exactly one map $\iota:\omega\Lambda_0\to\Lambda$ such that
+$\iota(\omega t)=(V^n-1)\,t(V)v_0$ for all $t\in\Z[z,z^{-1}]$. It is an isometry of the sublattice
+$\omega\Lambda_0$ of $\Lambda_0$ onto the sublattice $(V^n-1)\Lambda$ of $\Lambda$, and $\iota U_0=V\iota$.
+
+\emph{(b)} Suppose that $c_0\ge\frac12$. Then every root of $\Lambda$ whose mirror is crossed by the axis of $V$
+lies in $(V^n-1)\Lambda$. So these roots are the vectors $\iota(\kappa)$, where $\kappa$ runs over the roots of
+$\Lambda_0$ which lie in $\omega\Lambda_0$ and whose mirror is crossed by the axis of $U_0$.
+
+\emph{(c)} For such a $\kappa$, the root $\iota(\kappa)$ is a hidden root of $(P,1)$ if and only if $\kappa$
+satisfies condition \emph{(c)} of Theorem~\ref{thm:dict} in $\Lambda_0$; the two roots then give the same pair.
+\end{proposition}
+
+So, when $c_0\ge\frac12$, everything about the roots crossed in the lattice of the raised pair is read in the
+lattice one started from: one looks at the roots crossed there, and keeps those which are divisible by
+$\omega$.
+
+\begin{proof}
+We use the notation of the proof of Proposition~\ref{prop:raise}: $\psi(j)=r^0(j)+u(j)$,
+$r^0(j)=\sum_{x\in Y}\gamma_xx^j$ and $u(j)=\frac1n\sum_{\zeta^n=1}\zeta^j$. For $a,a'\in\Z[z,z^{-1}]$ this
+gives
+\begin{equation}\label{eq:twoparts}
+\ip{a(V)v_0}{a'(V)v_0}=\sum_{x\in Y}\gamma_x\,a(x)a'(1/x)+\frac1n\sum_{\zeta^n=1}a(\zeta)a'(\bar\zeta),
+\end{equation}
+while in $\Lambda_0$, since $\varphi_0(j)=2r^0(j)-r^0(j+1)-r^0(j-1)$,
+$\ip b{b'}_0=\sum_{x\in Y}\gamma_x\,(2-x-x^{-1})\,b(x)b'(1/x)$.
+
+(a) Let $a=(z^n-1)t$ and $a'=(z^n-1)t'$. The second sum of \eqref{eq:twoparts} vanishes, and
+$(x^n-1)(x^{-n}-1)=(2-x-x^{-1})\,\omega(x)\omega(1/x)$; so
+\begin{equation}\label{eq:iso}
+\ip{a(V)v_0}{a'(V)v_0}=\ip{\omega t}{\omega t'}_0 .
+\end{equation}
+The space $\Lambda\otimes\Q$ is the orthogonal sum of the kernel and of the image of $V^n-1$, so the form is
+non-degenerate on the image. If $\omega t=\omega t_1$ in $\Lambda_0$, the vector $(V^n-1)(t-t_1)(V)v_0$ of this
+image is orthogonal to the image by \eqref{eq:iso}, so it is $0$: $\iota$ is well defined. It is isometric by
+\eqref{eq:iso}, hence injective (the form of $\Lambda_0$ is non-degenerate on the image of $\omega$, for the
+same reason); its image is $(V^n-1)\Lambda$, and $\iota U_0=V\iota$.
+
+(b) Let $\rho=a(V)v_0$ be a root whose mirror is crossed by the axis of $V$. The number
+$e=\frac1n\sum_{\zeta^n=1}|a(\zeta)|^2$ is the sum of the squares of the $n$ integers
+$a_{(i)}=\sum_{j\equiv i\,(n)}a_j$; it is a non-negative integer, and $a(1)=\sum_ia_{(i)}$. In
+\eqref{eq:twoparts} with $a'=a$, the two points $\tau^{\pm1}$ of $Y$ contribute $2\gamma_\tau a(\tau)a(1/\tau)$,
+which is positive, because $\gamma_\tau=-2\varrho\tau<0$ and $a(\tau)a(1/\tau)<0$
+(Section~\ref{sec:proof2}); the points $\zeta\ne1$ of $Z$ contribute $\gamma_\zeta|a(\zeta)|^2\ge0$, and the
+point $1$ contributes $2c_0\,a(1)^2\ge a(1)^2$. Hence $2=\ip\rho\rho>a(1)^2+e$. If $e\ge2$ this is impossible.
+If $e=1$, one of the integers $a_{(i)}$ is $\pm1$ and the others are $0$, so $a(1)^2=1$ and $a(1)^2+e=2$:
+impossible. So $e=0$: $a$ vanishes at the $n$-th roots of unity, $z^n-1$ divides $a$, and
+$\rho\in(V^n-1)\Lambda$. Write $\rho=\iota(\kappa)$; $\kappa$ is a root of $\Lambda_0$. The isotropic
+eigenvectors of $U_0$ lie in the real span of $\omega\Lambda_0$, and $\iota$, extended to real coefficients,
+carries them to the isotropic eigenvectors of $V$; so the axis of $U_0$ crosses the mirror of $\kappa$ if and
+only if the axis of $V$ crosses the mirror of $\iota(\kappa)$.
+
+(c) The vector $\iota(\kappa)$ lies in $(V^n-1)\Lambda$, which is orthogonal to $f$, and
+$\ip{\iota(\kappa)}{V^j\iota(\kappa)}=\ip\kappa{U_0^j\kappa}_0$ for all $j$. So the functions $F$ attached in
+Section~\ref{sec:proof1} to $(V,\iota(\kappa))$ and to $(U_0,\kappa)$ are the same, with the same number $c'$;
+by \eqref{eq:normf} condition (c) holds for both or for none, and for $\iota(\kappa)$ it is condition (iii) of
+Theorem~\ref{thm:one}. When it holds, the pair is the pair of $F$ in both cases.
+\end{proof}
+
+\begin{corollary}\label{cor:familycount}
+Let $P_k$, $k\ge11$, be the polynomials of Example~\ref{ex:family}, $n=k-9$ and $\omega_n=1+z+\dots+z^{n-1}$.
+In the lattice of $(P_k,2)$ the axis of $V$ crosses, in one period, the mirrors of
+\begin{itemize}
+\item ten roots, if $\omega_n$ is a unit of the ring $\Z[z]/(L)$, that is, if the resultant of $L$ and
+$\omega_n$ is $\pm1$;
+\item one root, if $\omega_n$ generates the ideal $(1+z^2)$ of $\Z[z]/(L)$, which is a maximal ideal with $9$
+elements in the quotient;
+\item no root in the other cases.
+\end{itemize}
+All these roots are hidden roots of $(P_k,1)$. For $2\le n\le400$ the first case occurs for the $21$ values
+$n\ge2$ of the list of Example~\ref{ex:family} (the largest one is $74$), the second one for
+$n=4,8,16,20,40$, and the third one for the $373$ other values.
+\end{corollary}
+
+\begin{proof}
+For the pair $(z^3-z-1,8)$ we have $c_0=\frac12$ and $\Lambda_0=\Z[z]/(L)$, an even unimodular lattice of
+signature $(9,1)$. By a computation (Section~\ref{sec:data}) the axis of $U_0$ crosses in one period the
+mirrors of ten roots; all of them satisfy (c), and they give the ten pairs $(P',m')$ with
+$z^{m'}P'-P'^*=(z-1)L$. Up to powers of $z$, seven of them are $\omega_1,\dots,\omega_7$ (indeed
+$\ip{\omega_j}{\omega_j}_0=2-2f^0_j=2$ for $j\le7$), and the three others are
+\[
+1+z-z^7+z^9,\qquad z^2+z^3+z^4+z^5+z^6-z^9,\qquad z+z^2+z^3+z^4+z^5+z^6-z^8 .
+\]
+Nine of the ten are units of the ring $\Z[z]/(L)$ (their norm is $\pm1$); the tenth is $\omega_4=(1+z)(1+z^2)$,
+of norm $9$, where $1+z$ is a unit and $\Z[z]/(L,1+z^2)=\Z[i]/(3)$ is a field with $9$ elements. A unit lies
+in $\omega_n\Lambda_0$ only if $\omega_n$ is a unit, and $\omega_4$ lies in $\omega_n\Lambda_0$ if and only if
+$\omega_n$ divides $\omega_4$, that is, $\omega_n$ is a unit or generates the maximal ideal $(1+z^2)$. Now apply
+Proposition~\ref{prop:structure}. The last assertion is a computation of resultants and of divisions in
+$\Z[z]/(L)$.
+\end{proof}
+
+For $n\le38$ the corollary agrees with the direct enumeration of Section~\ref{sec:data}. It explains the
+numbers $10$, $1$, $0$ found there, and it shows that the polynomials $P_k$ without any crossed root are the
+rule, not the exception.
+
+\begin{example}[crossed roots, and no hidden root]\label{ex:nohidden}
+Let $P_0=z^5-4z^4+2z^3-z^2+2z-3$. The pair $(P_0,2)$ produces $\tau=2.225867\ldots$, the root of
+$S_0^\circ=z^6-3z^5+2z^4-z^3+2z^2-3z+1$, with mass $c_0=\frac32$. Its lattice $\Lambda_0$ has rank $6$, and the
+axis of $U_0$ crosses in one period the mirrors of five roots: three satisfy (c), two do not (for them
+$\ip{f_\kappa}{f_\kappa}=2$). The only one which is divisible by $\omega=1+z+z^2$ is
+$\kappa=2-4z-z^3+3z^4-z^5$, and it does not satisfy (c). The raised pair with $n=3$ is $(P,1)$ with
+\[
+P=z^8-4z^7+z^6-2z^5+2z^4-3z^3-z-1,\qquad zP-P^*=(z^3-1)\,S_0^\circ ,
+\]
+and the mass of $(P,2)$ is $\frac7{20}$. By Proposition~\ref{prop:structure}, in the lattice of $(P,2)$, of
+rank $9$, the axis of $V$ crosses in one period the mirror of exactly one root, $\rho=\sum h_i\alpha_i$ with
+\[
+h=(z^3-1)(1-2z-z^2+3z^3-z^4);
+\]
+it is orthogonal to $f$, $b=h/(z-1)$ has $b(1)=0$ and $N(b)=2>1$: condition (iii) fails. So \emph{the pair
+$(P,1)$ has a crossed root and no hidden root}, although its number is produced with the exponent $2$. The
+direct enumeration confirms it. The polynomial $P'$ of Remark~\ref{rem:c} for this root is
+$z^5-4z^4+3z^3+3z-2$, with the roots $1.494211\ldots$ and $2.846434\ldots$ outside the unit circle. This
+answers a question asked in version~1 (see Remark~\ref{rem:question}).
+\end{example}
+
+\section{Measures with integral moments, and the known numbers below $13/10$}\label{sec:measures}
+
+Let $D_k$ be the polynomial with $D_k(x+1/x)=x^k+x^{-k}$: $D_0=2$, $D_1=y$, $D_{k+1}=yD_k-D_{k-1}$; for $k\ge1$
+it is monic of degree $k$ with integer coefficients. For $\tau>1$ put $y_\tau=\tau+1/\tau$.
+
+\begin{corollary}[Theorem~\ref{thm:dict} in terms of measures]\label{cor:measure}
+Let $\tau>1$. The pairs $(P,m)$ with $m\ge2$ which produce $\tau$ correspond bijectively to the probability
+measures $\mu$ with finite support in $[-2,2)\cup\{y_\tau\}$ such that
+\begin{itemize}
+\item[(1)] all the moments $s_k=\int y^k\,d\mu$ are integers;
+\item[(2)] $\mu(\{y_\tau\})>0$;
+\item[(3)] $\displaystyle\int\frac{d\mu(y)}{2-y}\le\frac12$ .
+\end{itemize}
+The sequence \eqref{eq:phi} of the pair is $\varphi(k)=\int D_k\,d\mu$, the mass of $\mu$ at $y_\tau$ is the
+number $A$, and $\frac12-\int d\mu/(2-y)$ is the mass of the pair at $1$.
+
+More generally, the probability measures with finite support in $[-2,2]\cup\{y_\tau\}$ which satisfy
+\emph{(1)} and \emph{(2)} correspond bijectively, by $\ip\rho{g^k\rho}=\int D_k\,d\mu$, to the triples
+$(\Lambda,g,\rho)$ of Theorem~\ref{thm:dict} with $\Lambda=\Z[g,g^{-1}]\rho$ which satisfy \emph{(a)}, up to
+isometry. Condition \emph{(b)} means that $\mu$ has no atom at $2$, and then \emph{(c)} is \emph{(3)}.
+\end{corollary}
+
+\begin{proof}
+Let $(\Lambda,g,\rho)$ satisfy (a), with $\Lambda=\Z[g,g^{-1}]\rho$. In \eqref{eq:spectral} group the terms of
+$\zeta$ and $\bar\zeta$: $\ip\rho{g^k\rho}=\int D_k\,d\mu$ for the measure $\mu$ with the mass $A$ at $y_\tau$,
+$\nu_\zeta$ at $\zeta+\bar\zeta$ for $\zeta\ne\pm1$, and $\frac12\nu_{\pm1}$ at $\pm2$. Its total mass is
+$\frac12\ip\rho\rho=1$; the numbers $\int D_k\,d\mu$ are integers, hence so are the moments; (2) is (a); and
+(b) means $1\notin Z$. With the notation of Section~\ref{sec:proof1}, $2\varrho\tau=A\tau/(\tau-1)^2=-A/(2-y_\tau)$
+and $m_\zeta+m_{\bar\zeta}=\nu_\zeta/(2-\zeta-\bar\zeta)$, so $c'=\frac12-\int d\mu/(2-y)$, and (c) is (3) by
+\eqref{eq:normf}.
+
+Conversely let $\mu$ satisfy (1) and (2). The $\Z$-span of the functions $y^k$ in $L^2(\mu)$ is a subgroup of a
+finite dimensional space on which a positive definite form has integer values; so it is a lattice, it is stable
+under multiplication by $y$, and the monic polynomial $p$ whose roots are the atoms of $\mu$ has integer
+coefficients. Let $S^\flat$ be the product of the polynomials $z^2-yz+1$ over the atoms $y\ne\pm2$ and of
+$z\mp1$ for the atoms $\pm2$; it is monic, with integer coefficients and constant term $\pm1$. On
+$\Z[z,z^{-1}]$ the form $\ip{z^i}{z^j}=\int D_{i-j}\,d\mu$ is even, and its radical is the ideal $(S^\flat)$. So
+$\Lambda_\mu=\Z[z,z^{-1}]/(S^\flat)$ is an even lattice; its signature is $(r-1,1)$, because the atoms in
+$[-2,2]$ give positive definite planes or lines and the atom $y_\tau$ a hyperbolic plane; multiplication by $z$
+is an isometry $g$ with the eigenvalue $\tau$, and $\rho=1$ is a root with $\Lambda_\mu=\Z[g,g^{-1}]\rho$ and
+$\ip\rho{g^k\rho}=\int D_k\,d\mu$. The two constructions are inverse to each other. The first assertion now
+follows from Theorem~\ref{thm:dict}.
+\end{proof}
+
+Constructions of Salem numbers from rational functions whose zeros and poles interlace go back to McKee and
+Smyth \cite{MSInter}, who obtain every Salem number in this way; a measure as above is the same thing as a
+quotient $h/Q$ of polynomials with interlacing real roots, with the requirement that the moments are integers.
+Measures with integral moments on real points, one of which lies outside $[-2,2]$, are the subject of
+\cite{Huang}; they are another form of the functions of \cite{SalemLevel} recalled in
+Section~\ref{sec:recall}. In the terms of \cite{ChenTransverse} the measures with (1) and (2) are the strict
+integral interlacers (its Theorem~C), and Section~8 of that preprint attaches such a measure to every pair with
+$m\ge2$. Both preprints use inequalities on the first moments, to bound these measures or to list them, and the
+search described below is of this kind; I have not compared the programs. What Corollary~\ref{cor:measure}
+adds is the converse: the inequality (3), with no atom at $2$, is exactly what singles out the pairs. The
+measures which violate (3) also come from Salem's construction, applied to a polynomial which is not a Pisot
+polynomial:
+
+\begin{proposition}\label{prop:tworoots}
+Let $(\Lambda,g,\rho)$ satisfy \emph{(a)} and \emph{(b)} and not \emph{(c)}, and let $P'$, $m'$, $\eps'$ be as
+in Remark~\ref{rem:c}, so that $z^{m'}P'+\eps'P'^*$ has the root $\tau$ and no other root outside the unit
+circle. Then $P'$ has no root on the unit circle and exactly two roots outside it, counted with multiplicity;
+they are real, one in $(1,\tau)$ and one larger than $\tau$.
+\end{proposition}
+
+\begin{proof}
+Let $F=2\varrho e_a+\sum_{\zeta\in Z}m_\zeta P_\zeta+c'P_1$ be the function of $\rho$, with $c'<0$, and
+$G=(2F-1)/(2F+1)=-\eps'x^{m'}P'/P'^*$, a fraction in lowest terms; so $P'$ has no root on $\T$, and the poles
+of $G$ in the unit disc are the zeros of $F+\frac12$ there, which are the inverses of the roots of $P'$ outside
+the unit circle. On the interval $(0,1)$ the function $F$ is real, with the only pole $a=1/\tau$; $F(0)=\frac12$,
+$F\to-\infty$ at $a^-$, $F\to+\infty$ at $a^+$, and $F\to-\infty$ at $1^-$ because $c'<0$ (the other terms are
+bounded there). So $F+\frac12$ has a zero in $(0,a)$ and a zero in $(a,1)$: $P'$ has a root larger than $\tau$
+and a root in $(1,\tau)$.
+
+On $\T$ we have $|G|=1$; write $G(e^{it})=e^{i\Phi(t)}$ with $\Phi$ continuous. If $P'$, of degree $k'$, has $q$
+roots outside the unit circle, $G$ has $m'+k'-q$ zeros and $q$ poles in the disc, so
+$\Phi(2\pi)-\Phi(0)=2\pi(m'+k'-2q)$. The points of $\T$ where $G=1$ are the poles of $F$ on $\T$, that is the
+$m'+k'-2$ roots of $z^{m'}P'+\eps'P'^*$ other than $\tau^{\pm1}$; they are simple, and at such a point
+$e^{it_0}$ the mass of $F$ is $1/(2\Phi'(t_0))$ (as in \cite[Section~2]{SalemLattices}). So $\Phi$ crosses the
+levels $2\pi\Z$ upwards at the $m'+k'-3$ points of $Z$ and downwards at $t=0$, and
+$m'+k'-2q=(m'+k'-3)-1$: $q=2$.
+\end{proof}
+
+The same count with $c'\ge0$ gives $q=1$: this is the case of a pair.
+
+\subsection*{A search}
+Let $Q$ be a monic polynomial with integer coefficients whose roots are simple and lie in $[-2,2]$, except one
+root $y_\tau>2$. The probability measures carried by the roots of $Q$ which satisfy (1) and (2) are finitely
+many, and they can be listed as follows. Fix a rational $\beta>y_\tau$. If $s_0=1,s_1,\dots,s_{n-1}$ are the
+first moments of a measure on $[-2,\beta]$, the next moment $s_n$ lies in an interval $[s_n^-,s_n^+]$ whose
+ends are rational functions of the earlier moments: they express that the matrices
+$(s_{i+j})$ and $(\int y^{i+j}w\,d\mu)$, for the weights $w=y+2$, $\beta-y$, $(y+2)(\beta-y)$, are positive
+semi-definite \cite{KreinNudelman}. The program tries all the integers of this interval, in
+exact arithmetic. For a measure with $N'$ atoms none of which is $\beta$, the inequalities are strict up to
+$n=2N'$, where $s_n=s_n^-$ and the polynomial which vanishes at the atoms is read off the matrix $(s_{i+j})$;
+when $-2$ is an atom this happens at $n=2N'-1$ with the weight $y+2$. A branch is closed when it reaches such
+an equality or when $n=\deg Q$; in both cases the measure is then determined, and it is kept if it is carried
+by the roots of $Q$, is positive (the matrix $(s_{i+j})$ of its size is positive definite) and has a mass at
+$y_\tau$. Every measure found is verified in this way, so the completeness of the list rests only on the fact
+that the moments of a measure on $[-2,\beta]$ satisfy the inequalities.
+
+For a Salem number $\tau$ with minimal polynomial $M$ let $R$ be its trace polynomial
+($M(z)=z^{\deg R}R(z+1/z)$), and $\Psi_j$ that of the cyclotomic polynomial $\Phi_j$, with $\Psi_1=y-2$ and
+$\Psi_2=y+2$. With $Q=R$ one finds the measures which correspond to the cyclic lattices on which the isometry
+has the characteristic polynomial $M$; with $Q=R\prod_{j\in J}\Psi_j$ one finds those whose characteristic
+polynomial is $M$ times some of the $\Phi_j$, $j\in J$ (``cyclotomic supplements''). A supplement must be tied
+to $R$ by resultants:
+
+\begin{lemma}\label{lem:glue}
+Let $Q=Q_1Q_2$ with $Q_1$, $Q_2$ monic with integer coefficients and $Q_1(y_\tau)=0$, and suppose that the
+resultant of $Q_1$ and $Q_2$ is $\pm1$. Then every probability measure with \emph{(1)} and \emph{(2)} carried by
+the roots of $Q$ is carried by the roots of $Q_1$.
+\end{lemma}
+
+\begin{proof}
+There are $u,v\in\Z[y]$ with $uQ_1+vQ_2=1$. The polynomial $uQ_1$ is $0$ at the roots of $Q_1$ and $1$ at the
+roots of $Q_2$, so $\int uQ_1\,d\mu$ is the mass of the roots of $Q_2$; it is an integer by (1), and it is less
+than $1$ by (2). So it is $0$.
+\end{proof}
+
+For instance a single factor $\Psi_j$ can be added only if the resultant of $M$ and $\Phi_j$ is not $\pm1$.
+
+\subsection*{The 47 known numbers, without supplement}
+There are $47$ known Salem numbers below $13/10$, and the list is complete up to the degree $44$
+\cite{FGR,MRW,MossinghoffList}. By \cite{SalemExpTwo} exactly $41$ of them are produced with an exponent at
+least $2$. The search with $Q=R$ was run for the $47$ numbers.
+\begin{itemize}
+\item It finds $217$ measures. For $181$ of them (3) holds, and they are pairs; for each of the $47$ numbers
+they are exactly the pairs $(P,m)$, $m\ge2$, of the lists of \cite{SalemExp3} for which $z^mP+\eps P^*$ is $M$
+or $(z-1)M$. This is a check of these lists by a method which has nothing in common with the search which
+produced them. (For Lehmer's number the ten measures are the ten pairs of Corollary~\ref{cor:familycount};
+\cite{ChenTransverse} also finds ten.)
+\item For the $36$ other measures (3) fails: they are crossed roots which do not come from a pair, and the
+polynomial $P'$ has two real roots outside the unit circle, as Proposition~\ref{prop:tworoots} says.
+\item Three of the $41$ numbers have no pair without supplement ($1.285121\ldots$, $1.285185\ldots$ and
+$1.285235\ldots$, of degree $30$): they are produced only by pairs for which $z^mP+\eps P^*$ has other
+cyclotomic factors than $z-1$.
+\end{itemize}
+
+\subsection*{The 47 known numbers, with the cyclotomic polynomials of degree at most 4}
+The search was then run for the $47$ numbers with $Q=R\prod_{j\in J}\Psi_j$, $J=\{1,2,3,4,5,6,8,10,12\}$: these
+are the cyclotomic polynomials of degree at most $4$, and the search then finds every measure whose supplement
+is made of some of them (the point $y=2$ included).
+\begin{itemize}
+\item It finds $517$ measures. For $377$ of them (3) holds and the point $y=2$ has no mass: they are pairs, and
+for each of the $47$ numbers they are exactly the pairs $(P,m)$, $m\ge2$, of the lists of \cite{SalemExp3} for
+which $z^mP+\eps P^*$ is $M$ or $(z-1)M$ times a product of distinct polynomials $\Phi_j$ with $j\in J$,
+$j\ge2$.
+\item Of the $140$ other measures, $62$ have a mass at the point $y=2$ (then (b) fails) and $78$ have no mass
+there and violate (3).
+\item For the six numbers which no exponent at least $2$ produces no pair appears, as \cite{SalemExpTwo}
+predicts.
+\end{itemize}
+
+\subsection*{The six numbers which no exponent at least two produces}
+They have the degrees $26$, $44$, $40$, $46$, $34$, $36$:
+\[
+1.281691\ldots,\quad 1.285199\ldots,\quad 1.292418\ldots,\quad 1.292900\ldots,\quad 1.296210\ldots,\quad
+1.298429\ldots
+\]
+The search with $J=\{1,2,3,4,5,6,8,10,12\}$ gives the following for them.
+
+\begin{example}[three numbers which no exponent at least two produces]\label{ex:two}
+For three of the six numbers the search finds a measure, exactly one in each case.
+\begin{itemize}
+\item $\tau=1.2816913715\ldots$ (degree $26$), without supplement: $c'=-\frac{15}{26}$ and $A=0.0315\ldots$ The
+measure is the function $\frac12-x^2P'/(x^2P'-P'^*)$ of a monic polynomial $P'$ of degree $25$ with $P'(0)=-1$
+and $z^2P'-P'^*=(z-1)M$, which has two roots outside the unit circle, $1.174260\ldots$ and $2.000562\ldots$
+\item $\tau=1.2984298354\ldots$ (degree $36$), without supplement: $c'=-\frac32$, $A=0.0586\ldots$, $P'$ of
+degree $35$ with $z^2P'-P'^*=(z-1)M$ and the roots $1.166035\ldots$ and $2.032412\ldots$ outside the unit
+circle.
+\item $\tau=1.2962106595\ldots$ (degree $34$), with the supplement $\Phi_6$: $c'=-\frac32$, $A=0.0171\ldots$,
+$P'$ of degree $35$ with $z^2P'-P'^*=(z-1)(z^2-z+1)M$ and the roots $1.251717\ldots$ and $2.000143\ldots$
+outside the unit circle.
+\end{itemize}
+The three polynomials $P'$ are in the repository. So each of these three numbers is the spectral radius of an
+isometry of an even Lorentzian lattice (of rank $26$, $36$ and $36$) whose axis crosses the mirror of a root
+which satisfies (a) and (b) and not (c): $\ip{f_\rho}{f_\rho}=1-2c'$ is $\frac{28}{13}$, $4$ and $4$. By
+Theorem~\ref{thm:dict} these roots do not come from a pair, and by \cite{SalemExpTwo} no other root can: the
+three numbers are not produced with an exponent at least $2$. \emph{So condition \emph{(c)} cannot be dropped,
+even if one only asks which numbers are obtained.} For these three numbers the inequality $\tau\ge\lam$ would
+follow from Theorem~A of \cite{ChenTransverse}; it does not follow from anything proved here or in
+\cite{SalemExpTwo} (it is of course true, the numbers being known).
+\end{example}
+
+\begin{remark}\label{rem:onestep}
+For the three polynomials $P'$ of Example~\ref{ex:two}, the polynomial $zP'-P'^*$ has exactly one root outside
+the unit circle: $1.216391\ldots$, $1.200026\ldots$ and $1.267296\ldots$ for the numbers of degree $26$, $36$
+and $34$ respectively. These are three of the $41$ numbers produced with an exponent at least $2$. The
+computation of \cite[Proposition~9(b)]{SalemLattices} is algebraic and does not use that the polynomial is a
+Pisot polynomial; so in the lattice of each of the three exceptional numbers, the isometry $g$ is the product
+of the reflection in $\rho$ and of an isometry $s_\rho g$ whose spectral radius is one of the $41$ numbers.
+Each exceptional number is thus one reflection away from a number of the exponents at least $2$, as the number
+of a pair $(P,2)$ is one reflection away from the number of $(P,1)$; but here the polynomial has two roots
+outside the unit circle. Part of this is forced: in the three cases the number of $zP'-P'^*$ is smaller than
+$\tau$, and all the known Salem numbers below $1.2816$ are produced with an exponent at least $2$ (the list of
+known numbers is complete for the degrees which occur here). I do not know whether the inequality is general.
+\end{remark}
+
+For the three other numbers, $1.285199\ldots$, $1.292418\ldots$ and $1.292900\ldots$ (degrees $44$, $40$, $46$),
+the search with $J=\{1,2,3,4,5,6,8,10,12\}$ finds no measure. In view of Lemma~\ref{lem:glue} it was run again
+with $J$ made of $1$ and of the indices $j$ with $\varphi(j)\le8$ for which the resultant of $M$ and $\Phi_j$ is
+not $\pm1$: $J=\{1,2,5,14,20,30\}$ for the first number, $\{1,2,8,9,24,30\}$ for the second and
+$\{1,8,12,18,30\}$ for the third. No measure was found. So for these three numbers I know no lattice in which
+the axis of an isometry with this spectral radius crosses the mirror of a root; they are the natural test for
+the question of \cite{ChenTransverse} recalled in Remark~\ref{rem:chenquestion}. A larger supplement is not
+excluded.
+
+In all these searches no measure with (3) was found for any of the six numbers, as \cite{SalemExpTwo}
+predicts.
+
 \subsection*{Acknowledgements} The computations and the writing were carried out with the assistance of an AI
 system (Claude, Anthropic), under my direction; I take responsibility for the content. The work has not been
 refereed. Code, data and logs: \url{\thisrepo}. \thisdoi
@@ -742,8 +1129,20 @@ refereed. Code, data and logs: \url{\thisrepo}. \thisdoi
 \bibitem{BoydDuke} D. W. Boyd, \emph{Small Salem numbers}, Duke Math. J. \textbf{44} (1977), 315--328.
 \bibitem{ChenTransverse} S. Chen, \emph{One transverse integral reflection and the small Salem spectrum},
 preprint, Zenodo (19 December 2026), doi:10.5281/zenodo.25412357.
+\bibitem{FGR} V. Flammang, M. Grandcolas and G. Rhin, \emph{Small Salem numbers}, in: Number Theory in Progress,
+Vol.~1, de Gruyter, 1999, 165--168.
+\bibitem{Huang} Z. Huang, \emph{Integral moments and the degree of Salem trace representations}, preprint,
+Zenodo (2026), doi:10.5281/zenodo.25201628.
+\bibitem{KreinNudelman} M. G. Kre\u{\i}n and A. A. Nudel'man, \emph{The Markov moment problem and extremal
+problems}, Transl. Math. Monographs \textbf{50}, Amer. Math. Soc., 1977.
 \bibitem{Lehmer} D. H. Lehmer, \emph{Factorization of certain cyclotomic functions}, Ann. of Math. (2)
 \textbf{34} (1933), 461--479.
+\bibitem{MSInter} J. McKee and C. Smyth, \emph{Salem numbers and Pisot numbers via interlacing}, Canad. J.
+Math. \textbf{64} (2012), 345--367.
+\bibitem{MossinghoffList} M. J. Mossinghoff, \emph{Small Salem numbers}, list on a web page (last modified
+5 June 2009), copy of 23 February 2021 in the Internet Archive.
+\bibitem{MRW} M. J. Mossinghoff, G. Rhin and Q. Wu, \emph{Minimal Mahler measures}, Experiment. Math.
+\textbf{17} (2008), 451--458.
 \bibitem{Salem45} R. Salem, \emph{Power series with integral coefficients}, Duke Math. J. \textbf{12} (1945),
 153--172.
 \bibitem{SalemLevel} T. A. Salem, \emph{Salem's construction at a bounded level: limit points and the gap at
