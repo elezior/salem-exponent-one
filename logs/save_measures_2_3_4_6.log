@@ -45,6 +45,6 @@ degree 22  1.2964213651  measures   6  nodes 6092
 degree 28  1.2968213737  measures   3  nodes 14266
 degree 36  1.2984298354  measures   1  nodes 37526
 degree 26  1.2997448694  measures   4  nodes 11168
-measures: 307, written to measures47_2_3_4_6.json  (87 s)
+measures: 307, written to measures47_2_3_4_6.json  (103 s)
    EXPECT number of measures                                                       ok  (computed 307)
 ALL CHECKS PASSED

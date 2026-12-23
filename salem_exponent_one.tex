@@ -29,7 +29,7 @@
 reflections hidden in the lattice of a pair}
 \author{Timothy Alec Salem}
 \address{Independent researcher}
-\date{22 December 2026 (version 4)}
+\date{23 December 2026 (version 5)}
 \subjclass[2020]{11R06, 11H56, 20F55}
 \keywords{Salem numbers, Pisot numbers, Salem's construction, Lehmer's problem, Lorentzian lattices, reflections}
 \dedicatory{To the memory of my great-grandfather Rapha\"el Salem (1898--1963)}
@@ -89,7 +89,13 @@ pair $(P,1)$ none of whose coefficients $f_n$, $n\ge2$, vanishes has $\theta>2$;
 smaller than $2$, each number produced with the exponent $1$ is also produced with an exponent at least $2$.
 So Salem's construction, applied to a Pisot number smaller than $2$, gives nothing below Lehmer's number, for
 every exponent and either sign. For the unit Pisot numbers larger than $2$ the question stays open, and
-Lehmer's number is attained there. This note is a preprint and has not been refereed.
+Lehmer's number is attained there.
+
+Version~5 adds one thing. (10)~If $|P(0)|=1$ and all the $f_n$ are odd, that is, $P\equiv P^*$ modulo $2$,
+the pair $(P,1)$ is the \emph{double} of a pair with an exponent at least $2$, and its number is at least
+Lehmer's number. This covers $10$ of the $121$ pairs found in version~4 which produce Lehmer's number, and
+not the other $111$. Three points are corrected after remarks of S.~Chen. This note is a preprint and has not
+been refereed.
 \end{abstract}
 
 \maketitle
@@ -120,7 +126,8 @@ This statement was first announced, in a stronger form and for a more general ob
 present note relies. Both are preprints which have not been refereed, and so are the notes
 \cite{SalemLevel,SalemExp3,SalemLattices,SalemTwist,SalemTwoExp} used below. Nothing of the kind is known for
 $m=1$ in general: this is Lehmer's problem for Salem numbers. (Version~4 treats the Pisot numbers smaller than
-$2$, in Section~\ref{sec:below2}.)
+$2$, in Section~\ref{sec:below2}; version~5 adds a class of pairs with $|P(0)|=1$, in
+Section~\ref{sec:doubles}.)
 
 The proof in \cite{SalemExpTwo} uses a lattice. A pair $(P,m)$ with $m\ge2$ which produces $\tau$ has an even
 lattice $\Lambda$ of signature $(r-1,1)$ with an isometry $U$ of spectral radius $\tau$ and a vector $v_0$ of
@@ -360,6 +367,19 @@ a question at $\lam$ exactly: Lehmer's number is produced there by $121$ pairs $
 coefficient.
 \end{itemize}
 
+\subsection*{Added in version 5}
+Section~\ref{sec:doubles} is new; the earlier statements and their numbers are unchanged. Three points
+were corrected after remarks of S.~Chen, whom I thank: the wording of Remark~\ref{rem:coeffs}; the case of a
+measure with a single atom in Theorem~\ref{thm:interlacer}; and, after Corollary~\ref{cor:below2}, the
+sharper conclusion which his Theorem~D gives. Remark~\ref{rem:below2} has a fourth part, and
+Section~\ref{sec:measures} quotes computations of S.~Chen on the three numbers for which no measure is known.
+\begin{itemize}
+\item Proposition~\ref{prop:doubles}: for $|P(0)|=1$, all the coefficients $f_n(P,1)$ are odd exactly when
+$P\equiv P^*$ modulo $2$; such a pair is the double of a pair with an exponent at least $2$ whose mass at $1$
+is at least $\frac14$, and conversely; so its number is at least $\lam$. Of the $121$ pairs of
+Remark~\ref{rem:below2}, $10$ are of this kind.
+\end{itemize}
+
 \subsection*{What is not proved}
 Theorem~\ref{thm:one} gives a sufficient condition. It does not bound the numbers of the exponent $1$ in
 general, and it cannot: a number produced with an exponent at least $2$ may have representations $(P,1)$
@@ -376,7 +396,10 @@ theorem of McKee and Smyth \cite{McKeeSmythISM}, which is published; I use its s
 values, I have not checked its proof. In Section~\ref{sec:below2} the inequality with $\lam$ rests on
 Theorem~\ref{thm:known} again; what the section proves by itself is the reduction of the exponent $1$ to the
 exponents at least $2$ for the Pisot numbers below $2$. The number $127$ of Remark~\ref{rem:below2} is the
-result of a program whose completeness I have not proved. Nothing in this note is formalised.
+result of a program whose completeness I have not proved. Proposition~\ref{prop:doubles} rests on
+Theorem~\ref{thm:known} too, and it concerns a small class: for the pairs with $|P(0)|=1$ which have an even
+coefficient nothing is proved here. The computations of S.~Chen quoted in Section~\ref{sec:measures} are his,
+are not published, and I have not verified them. Nothing in this note is formalised.
 
 I searched arXiv, Zenodo and GitHub (repositories, code, and the pull requests of the project
 \texttt{lefttosolve2/open-math-agents}) on 22 December 2026 for the statements of this note and did not find
@@ -404,7 +427,10 @@ as the link with integer symmetric matrices, or the comparison with the fourteen
 evening of the same day for the statements of Section~\ref{sec:below2}, with the same result. Lemma
 \ref{lem:pole} is elementary and I do not claim that it is new. I have not gone through the printed literature
 on Pisot numbers, where a statement like Corollary~\ref{cor:below2}(i) for $m=1$ could exist in another form;
-its conclusion depends on Theorem~\ref{thm:known}, which dates from December 2026.
+its conclusion depends on Theorem~\ref{thm:known}, which dates from December 2026. For version~5 the search
+was repeated on 23 December 2026 for Proposition~\ref{prop:doubles} (Zenodo, GitHub, and a web search for
+arXiv), with the same result; the proposition is elementary once Lemma~\ref{lem:P} is known, and its starting
+point, the parity of the coefficients of one example, is a remark of S.~Chen.
 
 \section{The objects}\label{sec:recall}
 
@@ -856,10 +882,11 @@ Corollary~\ref{cor:familycount}.
 
 \begin{remark}\label{rem:coeffs}
 By Corollary~\ref{cor:exception}, Lehmer's conjecture for Salem numbers is equivalent to the following
-statement: \emph{if all the coefficients of the power series $xP/(xP+\eps P^*)$ are at least $1$, the number
-produced by $(P,1)$, if any, is at least $\lam$.} Indeed these coefficients are the integers $|f_n(P,1)|$, and
-every Salem number is produced by some pair $(P,1)$. I do not know how to use this. (Added in version~4: a
-first use is in Section~\ref{sec:below2}.)
+statement: \emph{if the coefficients of $x^n$, $n\ge1$, in the power series $xP/(xP+\eps P^*)$ are all at
+least $1$, the number produced by $(P,1)$, if any, is at least $\lam$.} Indeed these coefficients are the
+integers $|f_n(P,1)|$, and every Salem number is produced by some pair $(P,1)$. I do not know how to use this.
+(Added in version~4: a first use is in Section~\ref{sec:below2}. Version~5: the wording was made exact, after
+a remark of S.~Chen.)
 \end{remark}
 
 \begin{remark}
@@ -1204,6 +1231,13 @@ the axis of an isometry with this spectral radius crosses the mirror of a root; 
 the question of \cite{ChenTransverse} recalled in Remark~\ref{rem:chenquestion}. A larger supplement is not
 excluded.
 
+(Added in version~5.) S.~Chen tells me, in a private communication of 22 December 2026 which he allows me to
+quote, that a search of his own which does not fix the support excludes, for each of these three numbers, every
+support with at most $86$ trace nodes, so that a cyclotomic supplement would have a trace polynomial of degree
+at least $65$, $67$ and $64$ respectively, and also every supplement made of cyclotomic polynomials $\Phi_j$
+with $\varphi(j)\le16$; and that he knows no obstruction which would exclude all supplements. These
+computations are his, they are not published, and I have not verified them.
+
 In all these searches no measure with (3) was found for any of the six numbers, as \cite{SalemExpTwo}
 predicts.
 
@@ -1263,6 +1297,9 @@ $s_\rho g$ is hyperbolic. In the cases of Example~\ref{ex:two} this was an obser
 (Remark~\ref{rem:onestep}).
 
 \begin{proof}
+(When $N=1$ the measure is a single mass at an integer $y_\tau\ge3$, $h=1$, there is no $\eta_1$ and no $y_2$,
+$q=1/(2-y_\tau)<0$, and the statements hold with $h_0=1$ and $I$ empty; I owe this remark to S.~Chen. Let
+$N\ge2$.)
 (i) The number $h(y_i)=w_i\prod_{j\ne i}(y_i-y_j)$ has the sign of $(-1)^{i-1}$. So $h$ has a root in each of
 the $N-1$ intervals $(y_{i+1},y_i)$, and these are all its roots; its leading coefficient is $\sum w_i=1$. As
 $p$ is monic with integer coefficients and the moments $s_k$ are integers, the polynomial part $h$ of
@@ -1622,8 +1659,10 @@ $k=\deg P$. A polynomial $z^mP\pm P^*$ has at most one root outside the unit cir
 $\theta>\lam$, since no Pisot number is smaller than $1.3247$ \cite{Siegel}.
 \end{proof}
 
-Part (ii) and its proof hold for every Pisot polynomial. In the other direction the Pisot number is bounded in
-terms of the number produced.
+Part (ii) and its proof hold for every Pisot polynomial. (Version~5: S.~Chen pointed out to me that with
+Theorem~D of \cite{ChenTransverse}, which is stronger than Theorem~\ref{thm:known}, the root of part (i) is
+$\lam$ or is larger than $20/17$. I have not verified the proof of that theorem.) In the other direction the
+Pisot number is bounded in terms of the number produced.
 
 \begin{proposition}\label{prop:upper}
 Let $(P,1)$ produce $\tau_1=e^l$, with the notation above. Then
@@ -1670,6 +1709,19 @@ finds $127$ pairs $(P,1)$ with $|P(0)|=1$ and $S_1=L$ or $(z-1)L$, of which $121
 $f_n$, $2\le n\le400$ (I have not written the proof that this list is complete). So the absence of a vanishing
 coefficient does not make the number larger, and the question for the unit Pisot numbers larger than $2$ is
 again a question at $\lam$ exactly. It is open.
+
+(4) \emph{Added in version~5.} S.~Chen observed that for the polynomial displayed in (3) one has
+$P\equiv L\pmod2$, hence $G\equiv x/(1-x)\pmod 2$: all its coefficients $f_n$ are odd, so none vanishes. More is
+true: a pair all of whose coefficients are odd is the \emph{double} of a pair with an exponent at least $2$
+(Proposition~\ref{prop:doubles}), so that example was not typical. Of the $121$ pairs, $10$ have only odd
+coefficients and $111$ have not; one of the $111$ is
+\[
+P=z^{10}-z^9-2z^8-z^7+z^6+z^3-z-1,\qquad \theta=2.07563\ldots,\qquad zP-P^*=(z-1)L(z),
+\]
+with $|f_n|=1,1,1,1,2,2,2,5,5,6,7,10,\dots$ For the $121$ pairs $S_1=(z-1)L$, and none of their coefficients
+vanishes, for any $n$ (version~4 had checked $n\le400$): by \eqref{eq:r}
+and $2\sum_\zeta m_\zeta=1+4\varrho\tau$ one has $|f_n|\ge4\varrho\tau(\cosh nl-1)-1$ with $l=\log\lam$, which is
+larger than $1$ for $n\ge10$ in the $121$ cases, and the first ten coefficients were computed.
 \end{remark}
 
 \subsection*{Checks} Three programs of the package (logs in \texttt{logs/addendum\_evening}). On the $5491$
@@ -1683,6 +1735,60 @@ degree at most $9$ with coefficients in $[-2,2]$ and of degree $10$ to $12$ with
 $256$ Pisot polynomials with $\theta<2$; for $107$ of them $(P,1)$ produces a number, which is at least $\lam$
 (with equality $3$ times) and has a vanishing coefficient at some $n\le N_0$; for all of them $zP-\eps P^*$ has
 a real root larger than $\theta$.
+
+\section{Pairs with $|P(0)|=1$ whose coefficients are all odd}\label{sec:doubles}
+
+This section is new in version~5. Section~\ref{sec:below2} left open the Pisot numbers larger than $2$. Here
+is a class of pairs $(P,1)$ with $|P(0)|=1$, defined by a congruence, for which the exponent $1$ reduces to the
+exponents at least $2$.
+
+\begin{proposition}[doubles]\label{prop:doubles}
+Let $(P,1)$ be a pair with $|P(0)|=1$ which produces a number $\tau_1$, and $F=F_{P,1}$.
+
+\emph{(a)} All the coefficients $f_n(P,1)$, $n\ge1$, are odd if and only if $P\equiv P^*\pmod2$.
+
+\emph{(b)} In that case $F'=\frac12\bigl(F+\frac12P_1\bigr)$ belongs to $\PP$, with the pole $\tau_1$, the
+weight $1$ and a mass at least $\frac14$ at the point $1$. So $\tau_1$ is produced by a pair with an exponent
+at least $2$, and $\tau_1\ge\lam$.
+
+\emph{(c)} Conversely, if $(P',m')$, $m'\ge2$, produces $\tau$ and its mass at $1$ is at least $\frac14$, then
+$2F_{P',m'}-\frac12P_1=F_{P,1}$ for a pair $(P,1)$ with $|P(0)|=1$, which produces $\tau$ and all of whose
+coefficients are odd; in particular none of them vanishes.
+\end{proposition}
+\begin{proof}
+(a) Modulo $2$, $G=xP/(xP+\eps P^*)$, and $P$ is invertible in $\mathbb F_2[[x]]$ because $P(0)=\pm1$. If
+$P\equiv P^*$, then $G\equiv x/(1+x)=x+x^2+\cdots$. Conversely, if $G\equiv x/(1+x)$, then
+$xP(1+x)\equiv x(xP+P^*)$, that is, $P\equiv P^*$.
+
+(b) With \eqref{eq:F}, $F'=\varrho\,e_a+\sum_\zeta\frac{m_\zeta}2P_\zeta+\frac14P_1$ is of the same form, and
+$F'-\frac12=\sum_{n\ge1}\frac{f_n+1}2x^n$ has integer coefficients. So $F'\in\PP$; its weight is
+$1-(f_1+1)/2=1$, because $f_1=-|P(0)|=-1$. By Lemma~\ref{lem:P}(b), $F'=F_{P',m'}$ for a pair of level $1$,
+that is, with $m'\ge2$, which produces $\tau_1$; and Theorem~\ref{thm:known} applies.
+
+(c) Let $F'=F_{P',m'}$. The function $F=2F'-\frac12P_1$ is of the form \eqref{eq:F}, the mass at $1$ being
+$2m_1'-\frac12\ge0$, and $F-\frac12=\sum_{n\ge1}(2r'_n-1)x^n$, where $r'_n\le0$ are the coefficients of $F'$
+(Section~\ref{sec:recall}). So $F\in\PP$, with the weight $1-(2r_1'-1)=2$, since $r_1'=0$ for $m'\ge2$; by
+Lemma~\ref{lem:P}(b) it is $F_{P,m}$ for a pair of level $2$, that is, $m=1$ and $|P(0)|=1$. Its
+coefficients $2r'_n-1$ are odd and at most $-1$.
+\end{proof}
+
+So the pairs $(P,1)$ with $|P(0)|=1$ and only odd coefficients are the doubles of the pairs with an
+exponent at least $2$ whose mass at $1$ is at least $\frac14$, and the exponent $1$ gives nothing below $\lam$
+for them. I owe the observation that the coefficients of the example of version~4 are odd to S.~Chen
+(Remark~\ref{rem:below2}(4)). For the other pairs with $|P(0)|=1$, for instance $111$ of the $121$ pairs of
+Remark~\ref{rem:below2}, the question is open.
+
+\subsection*{Checks} The program \texttt{doubles\_check.py} of the package takes the $775$ pairs $(P,1)$ with
+$|P(0)|=1$ and $S_1=M$ or $(z-1)M$ of the six known Salem numbers of degree at most $10$, $M$ being the
+minimal polynomial of the number (they are found as measures of total mass $2$, as in
+Remark~\ref{rem:below2}). For all of them the coefficients $f_n$, $n<400$, are all odd exactly when
+$P\equiv P^*$ modulo $2$; this happens for $10$, $11$, $6$, $12$, $7$ and $13$ pairs, $59$ in all. For each of
+these $59$ pairs the pair $(P',m')$ of Proposition~\ref{prop:doubles}(b) is rebuilt from the series
+$\sum\frac{f_n+1}2x^n$ alone and then tested directly: $m'\ge2$, $P'$ has exactly one root outside the unit
+circle, $M$ divides $S_{m'}$, the coefficients of $F_{P',m'}$ are the numbers $\frac{f_n+1}2$, and the mass at
+$1$ given by the formula of Section~\ref{sec:recall} is half that of $(P,1)$ plus $\frac14$. For instance the
+polynomial displayed in Remark~\ref{rem:below2}(3) is the double of the pair $(z^3-z-1,\,8)$, whose mass is
+$\frac12$.
 
 \subsection*{Acknowledgements} The computations and the writing were carried out with the assistance of an AI
 system (Claude, Anthropic), under my direction; I take responsibility for the content. The work has not been

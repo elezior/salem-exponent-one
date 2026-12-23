@@ -1,10 +1,10 @@
 # Salem's construction with exponent one: reflections hidden in the lattice of a pair
 
-Preprint, **version 4 of 22 December 2026**, **not refereed**. This repository:
+Preprint, **version 5 of 23 December 2026**, **not refereed**. This repository:
 https://github.com/elezior/salem-exponent-one .
 Zenodo, all versions: [doi:10.5281/zenodo.25514173](https://doi.org/10.5281/zenodo.25514173) (version 1:
 doi:10.5281/zenodo.25514174; version 2: doi:10.5281/zenodo.25515964; version 3: doi:10.5281/zenodo.25520832; version 4:
-doi:10.5281/zenodo.25525497).
+doi:10.5281/zenodo.25525497; version 5: doi:10.5281/zenodo.25551891).
 
 Author: Timothy Alec Salem (independent researcher). Written with the assistance of an AI system (Claude,
 Anthropic), under the author's direction.
@@ -19,8 +19,10 @@ polynomials `z^m P(z) ± P*(z)`.
   (22 December 2026). Both are preprints, not refereed.
 - For `m = 1` one gets every Salem number (Boyd 1977), and nothing of the kind is known in general: this is
   Lehmer's problem for Salem numbers. **This note does not solve it.** It gives a criterion which settles some
-  pairs `(P, 1)`, it shows exactly where the criterion stops, and (version 4) it settles `m = 1` for all the
-  Pisot numbers smaller than 2, by a reduction to the exponents at least 2.
+  pairs `(P, 1)`, it shows exactly where the criterion stops, (version 4) it settles `m = 1` for all the
+  Pisot numbers smaller than 2, by a reduction to the exponents at least 2, and (version 5) for the pairs with
+  `|P(0)| = 1` whose coefficients are all odd, by the same kind of reduction. The other pairs with
+  `|P(0)| = 1` and a Pisot number larger than 2 stay open.
 
 ## What is proved (version 1)
 
@@ -130,6 +132,27 @@ polynomials `z^m P(z) ± P*(z)`.
     again a question at Lehmer's number exactly: Lehmer's number is produced by 121 pairs `(P, 1)` with
     `|P(0)| = 1` and no vanishing coefficient (a count by program; its completeness is not proved).
 
+## What version 5 adds
+
+14. **Section 13, Proposition 38 (doubles).** Let `(P, 1)` be a pair with `|P(0)| = 1` which produces a number
+    `tau_1`. All its coefficients `f_n` are odd exactly when `P = P*` modulo 2. In that case, with `F` the
+    function of the pair and `P_1 = (1 + x)/(1 - x)`, the function `(F + P_1/2)/2` is the function of a pair
+    `(P', m')` with `m' >= 2` which produces the same number and whose mass at 1 is at least 1/4; so
+    `tau_1 >= lambda_L` by Theorem 1. Conversely every pair with an exponent at least 2 and a mass at least 1/4
+    at 1 has such a double. Of the 121 pairs of Remark 37, 10 are doubles and 111 are not; the polynomial
+    displayed in version 4 was a double (of the pair `(z^3 - z - 1, 8)`), and Remark 37(4) now gives one which
+    is not. For the 111 others, and for the pairs with `|P(0)| = 1` in general, the question stays open.
+15. **Corrections after remarks of S. Chen**, whom I thank: the wording of Remark 14 (the coefficients of `x^n`,
+    `n >= 1`); the case of a measure with a single atom in Theorem 24; after Corollary 35, the sharper
+    conclusion which his Theorem D gives (the root is Lehmer's number or is larger than 20/17; not verified
+    here). His remark that the coefficients of the example of version 4 are all odd is the starting point of
+    Proposition 38. Remark 37(4) also shows that none of the coefficients of the 121 pairs vanishes, for any
+    `n` (version 4 had checked `n <= 400`).
+16. **A private communication of S. Chen (22 December 2026), quoted with his permission** in Section 9: for the
+    three numbers of degrees 44, 40 and 46 for which no measure is known, a search of his own excludes every
+    support with at most 86 trace nodes and every supplement made of cyclotomic polynomials `Phi_j` with
+    `phi(j) <= 16`. These computations are his, are not published, and have not been verified here.
+
 ## Addendum of 22 December 2026 (after version 2; now contained in version 3)
 
 File `ADDENDUM_2026-12-22.md`: the first proof that composing with the reflection lowers the spectral radius
@@ -155,7 +178,9 @@ Corollary C = Corollary 35, Proposition D = Proposition 36).
 
 ## What is not proved
 
-- Nothing bounds the exponent 1 in general (Section 12 treats only the Pisot numbers smaller than 2). The criterion is sufficient only. A number of the exponents
+- Nothing bounds the exponent 1 in general (Section 12 treats only the Pisot numbers smaller than 2, and
+  Section 13 only the pairs with `|P(0)| = 1` whose coefficients are all odd: 10 of the 121 pairs which produce
+  Lehmer's number). The criterion is sufficient only. A number of the exponents
   `>= 2` can have representations `(P, 1)` without hidden root (2431 of the 2975 pairs of the test family;
   the `P_k` above; Example 18), and a Salem number which is not given by an exponent `>= 2` has no hidden root
   at all.
@@ -179,9 +204,10 @@ Python 3 with `numpy` and `python-flint`.
                                   many cores, then two analyses; about half an hour more on a machine with 28
                                   threads)
 
-Logs are written to `logs/` and `logs/long_runs/`. The logs of this repository are those of one run with
-`--long` (22 December 2026, version 4): `logs/status_long.txt` lists the standard runs and the long ones, and
-ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the value computed (lines
+Logs are written to `logs/` and `logs/long_runs/`. `logs/status.txt` is the standard run of 23 December 2026
+(version 5, seventeen runs); `logs/status_long.txt` and `logs/long_runs/` are the run with `--long` of
+22 December 2026 (version 4; the long searches were not run again for version 5, which changes none of them).
+Both end with `ALL RUNS PASSED`. Every count quoted in the note is compared with the value computed (lines
 `EXPECT`). `logs/long_runs/` also holds the logs of six earlier runs
 `moment_measures.py one <i> 1,2,3,4,5,6,8,10,12` (the six numbers one at a time, same program); the run on the
 47 numbers contains them.
@@ -218,6 +244,10 @@ ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the
   `theta < 2` (cyclotomic factors removed exactly).
 - `level2_probe.py <supplement or -> <degree>` (version 4) — the pairs `(P, 1)` with `|P(0)| = 1` of the known
   numbers of small degree, found as measures of total mass 2; each `P` is rebuilt and tested (Remark 37).
+- `doubles_check.py` (version 5) — Proposition 38 and Remark 37(4) on the 775 pairs `(P, 1)` with
+  `|P(0)| = 1` of the six known numbers of degree at most 10: the coefficients are all odd exactly when
+  `P = P*` modulo 2 (59 pairs); for each of these the pair `(P', m')` is rebuilt from the halved series and
+  tested directly (exponent at least 2, one root outside, same Salem polynomial, same coefficients, mass at 1).
 - `typeC_scan.py` — the scan of 18 December 2026 which produced `out/typeC_scan.json` (not run by
   `run_all.py`).
 - `hidden_roots_axis.py`, `views_lib.py`, `lattice_view.py`, `reduction.py`, `two_exponents.py`, `salem_m.py`,
@@ -229,10 +259,11 @@ ends with `ALL RUNS PASSED`. Every count quoted in the note is compared with the
 
 ## Files
 
-- `salem_exponent_one.pdf`, `salem_exponent_one.tex` — the note, version 4 (28 pages).
+- `salem_exponent_one.pdf`, `salem_exponent_one.tex` — the note, version 5 (29 pages).
 - `code/`, `logs/` — programs, data and logs.
 - Version 1 is the commit 11cfc5f of this repository and the Zenodo record 25514174; version 2 is the commit
-  4491075 and the Zenodo record 25515964; version 3 is the commit b5c4e7c and the Zenodo record 25520832.
+  4491075 and the Zenodo record 25515964; version 3 is the commit b5c4e7c and the Zenodo record 25520832;
+  version 4 is the commit 019cf2e and the Zenodo record 25525497.
 
 ## Licence
 

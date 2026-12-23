@@ -1,5 +1,5 @@
 """Runs the test programs of the note "Salem's construction with exponent one: reflections hidden in the
-lattice of a pair" (version 4) and writes their outputs to ../logs.
+lattice of a pair" (version 5) and writes their outputs to ../logs.
 
     python run_all.py            about twenty minutes
     python run_all.py --long     also the long searches of measures with cyclotomic supplements (five runs in
@@ -30,6 +30,8 @@ Needs Python 3 with numpy and python-flint.
   pisot_below_two_check.py          Corollary 35 by brute force on 256 Pisot polynomials with theta < 2
   level2_probe.py - 10              Remark 37: the pairs (P, 1) with |P(0)| = 1 of the known Salem numbers of
                                     degree at most 10, found as measures of total mass 2
+  doubles_check.py                  Section 13 (version 5): Proposition 38 on these 775 pairs (odd coefficients,
+                                    P = P* mod 2, the pair (P', m') of which each is the double); Remark 37(4)
 with --long:
   moment_measures.py all47supp 1,2,3,4,5,6,8,10,12 N   the 47 numbers with all the cyclotomic polynomials of
                                     degree at most 4 (N processes), against the lists of pairs
@@ -65,7 +67,8 @@ RUNS = [('known47', ['known47.py']),
         ('interlacer_analysis_2_3_4_6', ['interlacer_analysis.py', os.path.join('out', 'measures47_2_3_4_6.json')]),
         ('theta_window_check', ['theta_window_check.py']),
         ('pisot_below_two_check', ['pisot_below_two_check.py']),
-        ('level2_probe_deg10', ['level2_probe.py', '-', '10'])]
+        ('level2_probe_deg10', ['level2_probe.py', '-', '10']),
+        ('doubles_check', ['doubles_check.py'])]
 WORKERS = str(max(2, ((os.cpu_count() or 4) - 6) // 2))
 # two phases; (name of the log, arguments, number of measures expected or None when the program compares itself)
 LONG_A = [('moment_measures_all47supp_1_2_3_4_5_6_8_10_12', ['moment_measures.py', 'all47supp', J0, WORKERS], None),

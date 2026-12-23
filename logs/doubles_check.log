@@ -1,0 +1,20 @@
+  1.17628081 (degree 10): pairs (P, 1) with |P(0)| = 1: 127, without vanishing coefficient: 121, with only odd coefficients: 10
+        example: P = [-1, -1, 0, 1, 1, 1, 1, -1, -2, -1, 1] (eps = -1) is the double of (P', m') = ([-1, -1, 0, 1], 8), eps' = -1, mass at 1: 1/2
+  1.21639166 (degree 10): pairs (P, 1) with |P(0)| = 1: 131, without vanishing coefficient: 127, with only odd coefficients: 11
+        example: P = [-1, 0, 0, 0, 1, 1, -1, 0, 0, -2, 1] (eps = -1) is the double of (P', m') = ([-1, 0, 0, -1, 1], 7), eps' = -1, mass at 1: 1/2
+  1.23039143 (degree 10): pairs (P, 1) with |P(0)| = 1: 100, without vanishing coefficient: 99, with only odd coefficients: 6
+        example: P = [-1, 0, 0, -1, 0, -1, 0, -1, 0, -2, 1] (eps = -1) is the double of (P', m') = ([-1, 0, -1, 0, -1, 0, -1, 1], 4), eps' = -1, mass at 1: 3/2
+  1.26123096 (degree 10): pairs (P, 1) with |P(0)| = 1: 183, without vanishing coefficient: 180, with only odd coefficients: 12
+        example: P = [-1, 0, 1, 0, 0, -1, 0, 2, -1, -2, 1] (eps = -1) is the double of (P', m') = ([-1, 0, 1, -1, -1, 1], 6), eps' = -1, mass at 1: 1/2
+  1.28063815 (degree 8): pairs (P, 1) with |P(0)| = 1: 57, without vanishing coefficient: 55, with only odd coefficients: 7
+        example: P = [-1, 0, 0, 1, 1, -1, 0, -2, 1] (eps = -1) is the double of (P', m') = ([-1, 0, -1, 1], 6), eps' = -1, mass at 1: 1/2
+  1.29348595 (degree 10): pairs (P, 1) with |P(0)| = 1: 177, without vanishing coefficient: 174, with only odd coefficients: 13
+        example: P = [-1, 0, 1, 1, -2, -1, 2, 1, -1, -2, 1] (eps = -1) is the double of (P', m') = ([-1, 0, 1, 0, -1, -1, 1], 5), eps' = -1, mass at 1: 1/2
+   EXPECT pairs (P, 1) examined                                                                ok  (computed 775)
+   EXPECT (a) all coefficients odd <=> P = P* mod 2: failures                                  ok  (computed 0)
+   EXPECT (b) the double is a pair (P', m') with m' >= 2, the same number, mass at 1 >= 1/4: failures ok  (computed 0)
+   EXPECT (number, pairs, without vanishing coefficient, with only odd coefficients)           ok  (computed [('1.17628', 127, 121, 10), ('1.21639', 131, 127, 11), ('1.23039', 100, 99, 6), ('1.26123', 183, 180, 12), ('1.28063', 57, 55, 7), ('1.29348', 177, 174, 13)])
+   EXPECT Lehmer: (pairs without vanishing coefficient for n < 400, of which with only odd coefficients) ok  (computed (121, 10))
+   EXPECT Lehmer: of these, pairs with a vanishing coefficient at some n (by the bound)        ok  (computed 0)
+   EXPECT Lehmer: largest n needed in the bound                                                ok  (computed 10)
+ALL CHECKS PASSED
